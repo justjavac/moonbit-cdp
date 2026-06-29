@@ -5,8 +5,8 @@ version = "0.1.7"
 readme = "README.mbt.md"
 
 import {
-  "moonbitlang/async@0.19.2",
-  "moonbitlang/x@0.4.45",
+  "moonbitlang/async@0.20.0",
+  "moonbitlang/x@0.4.46",
 }
 
 repository = "https://github.com/justjavac/moonbit-cdp"

@@ -1,12 +1,12 @@
 name = "justjavac/cdp"
 
-version = "0.1.8"
+version = "0.1.9"
 
 readme = "README.mbt.md"
 
 import {
-  "moonbitlang/async@0.20.0",
-  "moonbitlang/x@0.4.46",
+  "moonbitlang/async@0.20.3",
+  "moonbitlang/x@0.4.47",
 }
 
 repository = "https://github.com/justjavac/moonbit-cdp"
@@ -25,6 +25,4 @@ description = "MoonBit Chrome DevTools Protocol library"
 
 preferred_target = "native"
 
-options(
-  source: "src",
-)
+source = "src"

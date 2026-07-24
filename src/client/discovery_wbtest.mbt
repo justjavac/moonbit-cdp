@@ -160,7 +160,7 @@ test "discovery target parser and selector diagnostics cover optional branches" 
   inspect(target_selection_description(), content="any target")
 
   let required : Result[String, Error] = try_result_client_discovery_wbtest(() => {
-    discovery_required_string({}, "Browser")
+    discovery_required_string(Map([]), "Browser")
   })
   guard required is Err(DiscoveryError::InvalidVersionResponse) else {
     fail("expected missing required discovery string")

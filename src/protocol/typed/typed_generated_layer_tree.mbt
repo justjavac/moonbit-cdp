@@ -32,7 +32,7 @@ pub(all) struct LayerTreeLayer {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn LayerTreeLayer::to_json(self : LayerTreeLayer) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["layerId"] = self.layer_id.to_json()
   if self.parent_layer_id is Some(value) {
     fields["parentLayerId"] = value.to_json()
@@ -222,7 +222,7 @@ pub(all) struct LayerTreePictureTile {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn LayerTreePictureTile::to_json(self : LayerTreePictureTile) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   fields["picture"] = Json::string(self.picture)
@@ -263,7 +263,7 @@ pub(all) struct LayerTreeScrollRect {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn LayerTreeScrollRect::to_json(self : LayerTreeScrollRect) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["rect"] = self.rect.to_json()
   fields["type"] = Json::string(self.type_)
   Json::object(fields)
@@ -340,7 +340,7 @@ pub(all) struct LayerTreeStickyPositionConstraint {
 pub fn LayerTreeStickyPositionConstraint::to_json(
   self : LayerTreeStickyPositionConstraint,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["stickyBoxRect"] = self.sticky_box_rect.to_json()
   fields["containingBlockRect"] = self.containing_block_rect.to_json()
   if self.nearest_layer_shifting_sticky_box is Some(value) {
@@ -400,7 +400,7 @@ pub(all) struct LayerTreeCompositingReasonsParams {
 pub fn LayerTreeCompositingReasonsParams::to_json(
   self : LayerTreeCompositingReasonsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["layerId"] = self.layer_id.to_json()
   Json::object(fields)
 }
@@ -544,7 +544,7 @@ pub(all) struct LayerTreeLoadSnapshotParams {
 pub fn LayerTreeLoadSnapshotParams::to_json(
   self : LayerTreeLoadSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["tiles"] = Json::array(self.tiles.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -626,7 +626,7 @@ pub(all) struct LayerTreeMakeSnapshotParams {
 pub fn LayerTreeMakeSnapshotParams::to_json(
   self : LayerTreeMakeSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["layerId"] = self.layer_id.to_json()
   Json::object(fields)
 }
@@ -711,7 +711,7 @@ pub(all) struct LayerTreeProfileSnapshotParams {
 pub fn LayerTreeProfileSnapshotParams::to_json(
   self : LayerTreeProfileSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["snapshotId"] = self.snapshot_id.to_json()
   if self.min_repeat_count is Some(value) {
     fields["minRepeatCount"] = Json::number(value.to_double())
@@ -805,7 +805,7 @@ pub(all) struct LayerTreeReleaseSnapshotParams {
 pub fn LayerTreeReleaseSnapshotParams::to_json(
   self : LayerTreeReleaseSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["snapshotId"] = self.snapshot_id.to_json()
   Json::object(fields)
 }
@@ -855,7 +855,7 @@ pub(all) struct LayerTreeReplaySnapshotParams {
 pub fn LayerTreeReplaySnapshotParams::to_json(
   self : LayerTreeReplaySnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["snapshotId"] = self.snapshot_id.to_json()
   if self.from_step is Some(value) {
     fields["fromStep"] = Json::number(value.to_double())
@@ -946,7 +946,7 @@ pub(all) struct LayerTreeSnapshotCommandLogParams {
 pub fn LayerTreeSnapshotCommandLogParams::to_json(
   self : LayerTreeSnapshotCommandLogParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["snapshotId"] = self.snapshot_id.to_json()
   Json::object(fields)
 }
@@ -1063,7 +1063,7 @@ pub(all) struct LayerTreeLayerPaintedEventParams {
 pub fn LayerTreeLayerPaintedEventParams::to_json(
   self : LayerTreeLayerPaintedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["layerId"] = self.layer_id.to_json()
   fields["clip"] = self.clip.to_json()
   Json::object(fields)
@@ -1129,7 +1129,7 @@ pub(all) struct LayerTreeLayerTreeDidChangeEventParams {
 pub fn LayerTreeLayerTreeDidChangeEventParams::to_json(
   self : LayerTreeLayerTreeDidChangeEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.layers is Some(value) {
     fields["layers"] = Json::array(value.map(item => item.to_json()))
   }

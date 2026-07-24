@@ -17,7 +17,7 @@ pub(all) struct TetheringBindParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TetheringBindParams::to_json(self : TetheringBindParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["port"] = Json::number(self.port.to_double())
   Json::object(fields)
 }
@@ -62,7 +62,7 @@ pub(all) struct TetheringUnbindParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TetheringUnbindParams::to_json(self : TetheringUnbindParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["port"] = Json::number(self.port.to_double())
   Json::object(fields)
 }
@@ -110,7 +110,7 @@ pub(all) struct TetheringAcceptedEventParams {
 pub fn TetheringAcceptedEventParams::to_json(
   self : TetheringAcceptedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["port"] = Json::number(self.port.to_double())
   fields["connectionId"] = Json::string(self.connection_id)
   Json::object(fields)

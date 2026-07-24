@@ -20,14 +20,14 @@ test "remote schema private helpers reject malformed primitive fields" {
   }
 
   let missing : Result[Json, Error] = try_result_protocol_remote_schema_wbtest(() => {
-    required_json({}, "version")
+    required_json(Map([]), "version")
   })
   guard missing is Err(ProtocolSchemaDiffError::MissingField("version")) else {
     fail("expected missing field")
   }
 
   let bad_array : Result[Array[Json], Error] = try_result_protocol_remote_schema_wbtest(() => {
-      json_array({}, "domains")
+      json_array(Json::empty_object(), "domains")
     },
   )
   guard bad_array is Err(ProtocolSchemaDiffError::InvalidField("domains")) else {
@@ -35,7 +35,7 @@ test "remote schema private helpers reject malformed primitive fields" {
   }
 
   let bad_optional_array : Result[Array[Json], Error] = try_result_protocol_remote_schema_wbtest(() => {
-      optional_json_array({ "items": {} }, "items")
+      optional_json_array({ "items": Json::empty_object() }, "items")
     },
   )
   guard bad_optional_array
@@ -44,7 +44,7 @@ test "remote schema private helpers reject malformed primitive fields" {
   }
 
   let missing_string : Result[String, Error] = try_result_protocol_remote_schema_wbtest(() => {
-      schema_required_string({}, "domain")
+      schema_required_string(Map([]), "domain")
     },
   )
   guard missing_string is Err(ProtocolSchemaDiffError::MissingField("domain")) else {
@@ -79,7 +79,7 @@ test "remote schema private helpers reject malformed primitive fields" {
 
 ///|
 test "remote schema private helpers cover kind and enum edge cases" {
-  inspect(value_kind({}), content="any")
+  inspect(value_kind(Map([])), content="any")
 
   let bad_items : Result[String, Error] = try_result_protocol_remote_schema_wbtest(() => {
       array_item_kind({ "items": false })
@@ -146,19 +146,19 @@ test "protocol schema diff reports bundled schema as compatible" {
 ///|
 fn bundled_remote_schema() -> Json {
   let manifest = protocol_manifest()
-  let commands_by_domain : Map[String, Array[ProtocolCommand]] = {}
+  let commands_by_domain : Map[String, Array[ProtocolCommand]] = Map([])
   for command in protocol_commands() {
     let items = commands_by_domain.get(command.domain).unwrap_or([])
     items.push(command)
     commands_by_domain[command.domain] = items
   }
-  let events_by_domain : Map[String, Array[ProtocolEvent]] = {}
+  let events_by_domain : Map[String, Array[ProtocolEvent]] = Map([])
   for event in protocol_events() {
     let items = events_by_domain.get(event.domain).unwrap_or([])
     items.push(event)
     events_by_domain[event.domain] = items
   }
-  let types_by_domain : Map[String, Array[ProtocolType]] = {}
+  let types_by_domain : Map[String, Array[ProtocolType]] = Map([])
   for type_ in protocol_types() {
     let items = types_by_domain.get(type_.domain).unwrap_or([])
     items.push(type_)
@@ -271,7 +271,7 @@ fn apply_remote_kind(fields : Map[String, Json], kind : String) -> Unit {
       match rest.strip_suffix(">") {
         Some(item_kind) => {
           fields["type"] = "array"
-          let item_fields : Map[String, Json] = {}
+          let item_fields : Map[String, Json] = Map([])
           apply_remote_kind(item_fields, item_kind.to_owned())
           fields["items"] = Json::object(item_fields)
         }

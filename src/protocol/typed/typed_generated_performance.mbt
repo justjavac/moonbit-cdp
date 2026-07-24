@@ -18,7 +18,7 @@ pub(all) struct PerformanceMetric {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PerformanceMetric::to_json(self : PerformanceMetric) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::number(self.value)
   Json::object(fields)
@@ -78,7 +78,7 @@ pub(all) struct PerformanceEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PerformanceEnableParams::to_json(self : PerformanceEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.time_domain is Some(value) {
     fields["timeDomain"] = Json::string(value)
   }
@@ -187,7 +187,7 @@ pub(all) struct PerformanceSetTimeDomainParams {
 pub fn PerformanceSetTimeDomainParams::to_json(
   self : PerformanceSetTimeDomainParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timeDomain"] = Json::string(self.time_domain)
   Json::object(fields)
 }
@@ -235,7 +235,7 @@ pub(all) struct PerformanceMetricsEventParams {
 pub fn PerformanceMetricsEventParams::to_json(
   self : PerformanceMetricsEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["metrics"] = Json::array(self.metrics.map(item => item.to_json()))
   fields["title"] = Json::string(self.title)
   Json::object(fields)

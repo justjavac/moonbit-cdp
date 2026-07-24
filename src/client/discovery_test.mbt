@@ -278,7 +278,7 @@ fn sample_discovered_targets() -> Array[@client.CdpDiscoveredTarget] {
       web_socket_debugger_url: Some(
         "ws://127.0.0.1:9222/devtools/browser/browser-1",
       ),
-      raw: {},
+      raw: Json::empty_object(),
     },
     {
       target_id: "worker-1",
@@ -290,7 +290,7 @@ fn sample_discovered_targets() -> Array[@client.CdpDiscoveredTarget] {
       web_socket_debugger_url: Some(
         "ws://127.0.0.1:9222/devtools/page/worker-1",
       ),
-      raw: {},
+      raw: Json::empty_object(),
     },
     {
       target_id: "page-1",
@@ -302,7 +302,7 @@ fn sample_discovered_targets() -> Array[@client.CdpDiscoveredTarget] {
         "/devtools/inspector.html?ws=127.0.0.1:9222/devtools/page/page-1",
       ),
       web_socket_debugger_url: Some("ws://127.0.0.1:9222/devtools/page/page-1"),
-      raw: {},
+      raw: Json::empty_object(),
     },
     {
       target_id: "page-2",
@@ -312,7 +312,7 @@ fn sample_discovered_targets() -> Array[@client.CdpDiscoveredTarget] {
       description: "",
       devtools_frontend_url: None,
       web_socket_debugger_url: None,
-      raw: {},
+      raw: Json::empty_object(),
     },
   ]
 }
@@ -336,7 +336,7 @@ test "build devtools frontend url from browser websocket endpoint" {
 ///|
 test "reject /json/version response without websocket url" {
   let result : Result[String, @client.DiscoveryError] = try_result_client_discovery_test(() => {
-      @client.web_socket_url_from_version_json({})
+      @client.web_socket_url_from_version_json(Json::empty_object())
     },
   )
   guard result is Err(MissingWebSocketDebuggerUrl) else {

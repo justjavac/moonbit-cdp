@@ -90,7 +90,7 @@ pub(all) struct DOMStorageStorageId {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMStorageStorageId::to_json(self : DOMStorageStorageId) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -141,7 +141,7 @@ pub(all) struct DOMStorageClearParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMStorageClearParams::to_json(self : DOMStorageClearParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   Json::object(fields)
 }
@@ -232,7 +232,7 @@ pub(all) struct DOMStorageGetDOMStorageItemsParams {
 pub fn DOMStorageGetDOMStorageItemsParams::to_json(
   self : DOMStorageGetDOMStorageItemsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   Json::object(fields)
 }
@@ -322,7 +322,7 @@ pub(all) struct DOMStorageRemoveDOMStorageItemParams {
 pub fn DOMStorageRemoveDOMStorageItemParams::to_json(
   self : DOMStorageRemoveDOMStorageItemParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   fields["key"] = Json::string(self.key)
   Json::object(fields)
@@ -376,7 +376,7 @@ pub(all) struct DOMStorageSetDOMStorageItemParams {
 pub fn DOMStorageSetDOMStorageItemParams::to_json(
   self : DOMStorageSetDOMStorageItemParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   fields["key"] = Json::string(self.key)
   fields["value"] = Json::string(self.value)
@@ -431,7 +431,7 @@ pub(all) struct DOMStorageDomStorageItemAddedEventParams {
 pub fn DOMStorageDomStorageItemAddedEventParams::to_json(
   self : DOMStorageDomStorageItemAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   fields["key"] = Json::string(self.key)
   fields["newValue"] = Json::string(self.new_value)
@@ -500,7 +500,7 @@ pub(all) struct DOMStorageDomStorageItemRemovedEventParams {
 pub fn DOMStorageDomStorageItemRemovedEventParams::to_json(
   self : DOMStorageDomStorageItemRemovedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   fields["key"] = Json::string(self.key)
   Json::object(fields)
@@ -566,7 +566,7 @@ pub(all) struct DOMStorageDomStorageItemsClearedEventParams {
 pub fn DOMStorageDomStorageItemsClearedEventParams::to_json(
   self : DOMStorageDomStorageItemsClearedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   Json::object(fields)
 }
@@ -633,7 +633,7 @@ pub(all) struct DOMStorageDomStorageItemUpdatedEventParams {
 pub fn DOMStorageDomStorageItemUpdatedEventParams::to_json(
   self : DOMStorageDomStorageItemUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageId"] = self.storage_id.to_json()
   fields["key"] = Json::string(self.key)
   fields["oldValue"] = Json::string(self.old_value)

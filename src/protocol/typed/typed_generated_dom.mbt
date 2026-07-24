@@ -19,7 +19,7 @@ pub(all) struct DOMBackendNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMBackendNode::to_json(self : DOMBackendNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeType"] = Json::number(self.node_type.to_double())
   fields["nodeName"] = Json::string(self.node_name)
   fields["backendNodeId"] = self.backend_node_id.to_json()
@@ -108,7 +108,7 @@ pub(all) struct DOMBoxModel {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMBoxModel::to_json(self : DOMBoxModel) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["content"] = self.content.to_json()
   fields["padding"] = self.padding.to_json()
   fields["border"] = self.border.to_json()
@@ -206,7 +206,7 @@ pub(all) struct DOMCSSComputedStyleProperty {
 pub fn DOMCSSComputedStyleProperty::to_json(
   self : DOMCSSComputedStyleProperty,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -245,7 +245,7 @@ pub(all) struct DOMDetachedElementInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMDetachedElementInfo::to_json(self : DOMDetachedElementInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["treeNode"] = self.tree_node.to_json()
   fields["retainedNodeIds"] = Json::array(
     self.retained_node_ids.map(item => item.to_json()),
@@ -360,7 +360,7 @@ pub(all) struct DOMNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMNode::to_json(self : DOMNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   if self.parent_id is Some(value) {
     fields["parentId"] = value.to_json()
@@ -776,7 +776,7 @@ pub(all) struct DOMRect {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMRect::to_json(self : DOMRect) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   fields["width"] = Json::number(self.width)
@@ -821,7 +821,7 @@ pub(all) struct DOMRGBA {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMRGBA::to_json(self : DOMRGBA) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["r"] = Json::number(self.r.to_double())
   fields["g"] = Json::number(self.g.to_double())
   fields["b"] = Json::number(self.b.to_double())
@@ -935,7 +935,7 @@ pub(all) struct DOMShapeOutsideInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMShapeOutsideInfo::to_json(self : DOMShapeOutsideInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bounds"] = self.bounds.to_json()
   fields["shape"] = self.shape
   fields["marginShape"] = self.margin_shape
@@ -1013,7 +1013,7 @@ pub(all) struct DOMCollectClassNamesFromSubtreeParams {
 pub fn DOMCollectClassNamesFromSubtreeParams::to_json(
   self : DOMCollectClassNamesFromSubtreeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -1106,7 +1106,7 @@ pub(all) struct DOMCopyToParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMCopyToParams::to_json(self : DOMCopyToParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["targetNodeId"] = self.target_node_id.to_json()
   if self.insert_before_node_id is Some(value) {
@@ -1194,7 +1194,7 @@ pub(all) struct DOMDescribeNodeParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMDescribeNodeParams::to_json(self : DOMDescribeNodeParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -1308,7 +1308,7 @@ pub(all) struct DOMDiscardSearchResultsParams {
 pub fn DOMDiscardSearchResultsParams::to_json(
   self : DOMDiscardSearchResultsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["searchId"] = Json::string(self.search_id)
   Json::object(fields)
 }
@@ -1353,7 +1353,7 @@ pub(all) struct DOMEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMEnableParams::to_json(self : DOMEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.include_whitespace is Some(value) {
     fields["includeWhitespace"] = Json::string(value)
   }
@@ -1402,7 +1402,7 @@ pub(all) struct DOMFocusParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMFocusParams::to_json(self : DOMFocusParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -1458,7 +1458,7 @@ pub(all) struct DOMForceShowPopoverParams {
 pub fn DOMForceShowPopoverParams::to_json(
   self : DOMForceShowPopoverParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
@@ -1545,7 +1545,7 @@ pub(all) struct DOMGetAnchorElementParams {
 pub fn DOMGetAnchorElementParams::to_json(
   self : DOMGetAnchorElementParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   if self.anchor_specifier is Some(value) {
     fields["anchorSpecifier"] = Json::string(value)
@@ -1628,7 +1628,7 @@ pub(all) struct DOMGetAttributesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMGetAttributesParams::to_json(self : DOMGetAttributesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -1717,7 +1717,7 @@ pub(all) struct DOMGetBoxModelParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMGetBoxModelParams::to_json(self : DOMGetBoxModelParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -1812,7 +1812,7 @@ pub(all) struct DOMGetContainerForNodeParams {
 pub fn DOMGetContainerForNodeParams::to_json(
   self : DOMGetContainerForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   if self.container_name is Some(value) {
     fields["containerName"] = Json::string(value)
@@ -1912,7 +1912,7 @@ pub(all) struct DOMGetContentQuadsParams {
 pub fn DOMGetContentQuadsParams::to_json(
   self : DOMGetContentQuadsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -2064,7 +2064,7 @@ pub(all) struct DOMGetDocumentParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMGetDocumentParams::to_json(self : DOMGetDocumentParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.depth is Some(value) {
     fields["depth"] = Json::number(value.to_double())
   }
@@ -2152,7 +2152,7 @@ pub(all) struct DOMGetElementByRelationParams {
 pub fn DOMGetElementByRelationParams::to_json(
   self : DOMGetElementByRelationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["relation"] = Json::string(self.relation)
   Json::object(fields)
@@ -2233,7 +2233,7 @@ pub(all) struct DOMGetFileInfoParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMGetFileInfoParams::to_json(self : DOMGetFileInfoParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   Json::object(fields)
 }
@@ -2312,7 +2312,7 @@ pub(all) struct DOMGetFlattenedDocumentParams {
 pub fn DOMGetFlattenedDocumentParams::to_json(
   self : DOMGetFlattenedDocumentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.depth is Some(value) {
     fields["depth"] = Json::number(value.to_double())
   }
@@ -2400,7 +2400,7 @@ pub(all) struct DOMGetFrameOwnerParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMGetFrameOwnerParams::to_json(self : DOMGetFrameOwnerParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -2490,7 +2490,7 @@ pub(all) struct DOMGetNodeForLocationParams {
 pub fn DOMGetNodeForLocationParams::to_json(
   self : DOMGetNodeForLocationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x.to_double())
   fields["y"] = Json::number(self.y.to_double())
   if self.include_user_agent_shadow_dom is Some(value) {
@@ -2590,7 +2590,7 @@ pub(all) struct DOMGetNodesForSubtreeByStyleParams {
 pub fn DOMGetNodesForSubtreeByStyleParams::to_json(
   self : DOMGetNodesForSubtreeByStyleParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["computedStyles"] = Json::array(
     self.computed_styles.map(item => item.to_json()),
@@ -2685,7 +2685,7 @@ pub(all) struct DOMGetNodeStackTracesParams {
 pub fn DOMGetNodeStackTracesParams::to_json(
   self : DOMGetNodeStackTracesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -2769,7 +2769,7 @@ pub(all) struct DOMGetOuterHTMLParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMGetOuterHTMLParams::to_json(self : DOMGetOuterHTMLParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -2862,7 +2862,7 @@ pub(all) struct DOMGetQueryingDescendantsForContainerParams {
 pub fn DOMGetQueryingDescendantsForContainerParams::to_json(
   self : DOMGetQueryingDescendantsForContainerParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -2951,7 +2951,7 @@ pub(all) struct DOMGetRelayoutBoundaryParams {
 pub fn DOMGetRelayoutBoundaryParams::to_json(
   self : DOMGetRelayoutBoundaryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3035,7 +3035,7 @@ pub(all) struct DOMGetSearchResultsParams {
 pub fn DOMGetSearchResultsParams::to_json(
   self : DOMGetSearchResultsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["searchId"] = Json::string(self.search_id)
   fields["fromIndex"] = Json::number(self.from_index.to_double())
   fields["toIndex"] = Json::number(self.to_index.to_double())
@@ -3270,7 +3270,7 @@ pub(all) struct DOMMoveToParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMMoveToParams::to_json(self : DOMMoveToParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["targetNodeId"] = self.target_node_id.to_json()
   if self.insert_before_node_id is Some(value) {
@@ -3355,7 +3355,7 @@ pub(all) struct DOMPerformSearchParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMPerformSearchParams::to_json(self : DOMPerformSearchParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["query"] = Json::string(self.query)
   if self.include_user_agent_shadow_dom is Some(value) {
     fields["includeUserAgentShadowDOM"] = Json::boolean(value)
@@ -3444,7 +3444,7 @@ pub(all) struct DOMPushNodeByPathToFrontendParams {
 pub fn DOMPushNodeByPathToFrontendParams::to_json(
   self : DOMPushNodeByPathToFrontendParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["path"] = Json::string(self.path)
   Json::object(fields)
 }
@@ -3530,7 +3530,7 @@ pub(all) struct DOMPushNodesByBackendIdsToFrontendParams {
 pub fn DOMPushNodesByBackendIdsToFrontendParams::to_json(
   self : DOMPushNodesByBackendIdsToFrontendParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["backendNodeIds"] = Json::array(
     self.backend_node_ids.map(item => item.to_json()),
   )
@@ -3620,7 +3620,7 @@ pub(all) struct DOMQuerySelectorParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMQuerySelectorParams::to_json(self : DOMQuerySelectorParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["selector"] = Json::string(self.selector)
   Json::object(fields)
@@ -3704,7 +3704,7 @@ pub(all) struct DOMQuerySelectorAllParams {
 pub fn DOMQuerySelectorAllParams::to_json(
   self : DOMQuerySelectorAllParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["selector"] = Json::string(self.selector)
   Json::object(fields)
@@ -3809,7 +3809,7 @@ pub(all) struct DOMRemoveAttributeParams {
 pub fn DOMRemoveAttributeParams::to_json(
   self : DOMRemoveAttributeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["name"] = Json::string(self.name)
   Json::object(fields)
@@ -3855,7 +3855,7 @@ pub(all) struct DOMRemoveNodeParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMRemoveNodeParams::to_json(self : DOMRemoveNodeParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3904,7 +3904,7 @@ pub(all) struct DOMRequestChildNodesParams {
 pub fn DOMRequestChildNodesParams::to_json(
   self : DOMRequestChildNodesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   if self.depth is Some(value) {
     fields["depth"] = Json::number(value.to_double())
@@ -3955,7 +3955,7 @@ pub(all) struct DOMRequestNodeParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMRequestNodeParams::to_json(self : DOMRequestNodeParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   Json::object(fields)
 }
@@ -4038,7 +4038,7 @@ pub(all) struct DOMResolveNodeParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMResolveNodeParams::to_json(self : DOMResolveNodeParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -4134,7 +4134,7 @@ pub(all) struct DOMScrollIntoViewIfNeededParams {
 pub fn DOMScrollIntoViewIfNeededParams::to_json(
   self : DOMScrollIntoViewIfNeededParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -4198,7 +4198,7 @@ pub(all) struct DOMSetAttributesAsTextParams {
 pub fn DOMSetAttributesAsTextParams::to_json(
   self : DOMSetAttributesAsTextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["text"] = Json::string(self.text)
   if self.name is Some(value) {
@@ -4251,7 +4251,7 @@ pub(all) struct DOMSetAttributeValueParams {
 pub fn DOMSetAttributeValueParams::to_json(
   self : DOMSetAttributeValueParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
@@ -4303,7 +4303,7 @@ pub(all) struct DOMSetFileInputFilesParams {
 pub fn DOMSetFileInputFilesParams::to_json(
   self : DOMSetFileInputFilesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["files"] = Json::array(self.files.map(item => Json::string(item)))
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
@@ -4359,7 +4359,7 @@ pub(all) struct DOMSetInspectedNodeParams {
 pub fn DOMSetInspectedNodeParams::to_json(
   self : DOMSetInspectedNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -4405,7 +4405,7 @@ pub(all) struct DOMSetNodeNameParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMSetNodeNameParams::to_json(self : DOMSetNodeNameParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["name"] = Json::string(self.name)
   Json::object(fields)
@@ -4488,7 +4488,7 @@ pub(all) struct DOMSetNodeStackTracesEnabledParams {
 pub fn DOMSetNodeStackTracesEnabledParams::to_json(
   self : DOMSetNodeStackTracesEnabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -4538,7 +4538,7 @@ pub(all) struct DOMSetNodeValueParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMSetNodeValueParams::to_json(self : DOMSetNodeValueParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -4585,7 +4585,7 @@ pub(all) struct DOMSetOuterHTMLParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMSetOuterHTMLParams::to_json(self : DOMSetOuterHTMLParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["outerHTML"] = Json::string(self.outer_html)
   Json::object(fields)
@@ -4652,7 +4652,7 @@ pub(all) struct DOMAdoptedStyleSheetsModifiedEventParams {
 pub fn DOMAdoptedStyleSheetsModifiedEventParams::to_json(
   self : DOMAdoptedStyleSheetsModifiedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["adoptedStyleSheets"] = Json::array(
     self.adopted_style_sheets.map(item => item.to_json()),
@@ -4726,7 +4726,7 @@ pub(all) struct DOMAdRelatedStateUpdatedEventParams {
 pub fn DOMAdRelatedStateUpdatedEventParams::to_json(
   self : DOMAdRelatedStateUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["isAdRelated"] = Json::boolean(self.is_ad_related)
   Json::object(fields)
@@ -4795,7 +4795,7 @@ pub(all) struct DOMAffectedByStartingStylesFlagUpdatedEventParams {
 pub fn DOMAffectedByStartingStylesFlagUpdatedEventParams::to_json(
   self : DOMAffectedByStartingStylesFlagUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["affectedByStartingStyles"] = Json::boolean(
     self.affected_by_starting_styles,
@@ -4870,7 +4870,7 @@ pub(all) struct DOMAttributeModifiedEventParams {
 pub fn DOMAttributeModifiedEventParams::to_json(
   self : DOMAttributeModifiedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
@@ -4939,7 +4939,7 @@ pub(all) struct DOMAttributeRemovedEventParams {
 pub fn DOMAttributeRemovedEventParams::to_json(
   self : DOMAttributeRemovedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["name"] = Json::string(self.name)
   Json::object(fields)
@@ -5006,7 +5006,7 @@ pub(all) struct DOMCharacterDataModifiedEventParams {
 pub fn DOMCharacterDataModifiedEventParams::to_json(
   self : DOMCharacterDataModifiedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["characterData"] = Json::string(self.character_data)
   Json::object(fields)
@@ -5075,7 +5075,7 @@ pub(all) struct DOMChildNodeCountUpdatedEventParams {
 pub fn DOMChildNodeCountUpdatedEventParams::to_json(
   self : DOMChildNodeCountUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["childNodeCount"] = Json::number(self.child_node_count.to_double())
   Json::object(fields)
@@ -5145,7 +5145,7 @@ pub(all) struct DOMChildNodeInsertedEventParams {
 pub fn DOMChildNodeInsertedEventParams::to_json(
   self : DOMChildNodeInsertedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentNodeId"] = self.parent_node_id.to_json()
   fields["previousNodeId"] = self.previous_node_id.to_json()
   fields["node"] = self.node.to_json()
@@ -5216,7 +5216,7 @@ pub(all) struct DOMChildNodeRemovedEventParams {
 pub fn DOMChildNodeRemovedEventParams::to_json(
   self : DOMChildNodeRemovedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentNodeId"] = self.parent_node_id.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -5285,7 +5285,7 @@ pub(all) struct DOMDistributedNodesUpdatedEventParams {
 pub fn DOMDistributedNodesUpdatedEventParams::to_json(
   self : DOMDistributedNodesUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["insertionPointId"] = self.insertion_point_id.to_json()
   fields["distributedNodes"] = Json::array(
     self.distributed_nodes.map(item => item.to_json()),
@@ -5374,7 +5374,7 @@ pub(all) struct DOMInlineStyleInvalidatedEventParams {
 pub fn DOMInlineStyleInvalidatedEventParams::to_json(
   self : DOMInlineStyleInvalidatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeIds"] = Json::array(self.node_ids.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -5442,7 +5442,7 @@ pub(all) struct DOMPseudoElementAddedEventParams {
 pub fn DOMPseudoElementAddedEventParams::to_json(
   self : DOMPseudoElementAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentId"] = self.parent_id.to_json()
   fields["pseudoElement"] = self.pseudo_element.to_json()
   Json::object(fields)
@@ -5511,7 +5511,7 @@ pub(all) struct DOMPseudoElementRemovedEventParams {
 pub fn DOMPseudoElementRemovedEventParams::to_json(
   self : DOMPseudoElementRemovedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentId"] = self.parent_id.to_json()
   fields["pseudoElementId"] = self.pseudo_element_id.to_json()
   Json::object(fields)
@@ -5580,7 +5580,7 @@ pub(all) struct DOMScrollableFlagUpdatedEventParams {
 pub fn DOMScrollableFlagUpdatedEventParams::to_json(
   self : DOMScrollableFlagUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["isScrollable"] = Json::boolean(self.is_scrollable)
   Json::object(fields)
@@ -5649,7 +5649,7 @@ pub(all) struct DOMSetChildNodesEventParams {
 pub fn DOMSetChildNodesEventParams::to_json(
   self : DOMSetChildNodesEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentId"] = self.parent_id.to_json()
   fields["nodes"] = Json::array(self.nodes.map(item => item.to_json()))
   Json::object(fields)
@@ -5721,7 +5721,7 @@ pub(all) struct DOMShadowRootPoppedEventParams {
 pub fn DOMShadowRootPoppedEventParams::to_json(
   self : DOMShadowRootPoppedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["hostId"] = self.host_id.to_json()
   fields["rootId"] = self.root_id.to_json()
   Json::object(fields)
@@ -5790,7 +5790,7 @@ pub(all) struct DOMShadowRootPushedEventParams {
 pub fn DOMShadowRootPushedEventParams::to_json(
   self : DOMShadowRootPushedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["hostId"] = self.host_id.to_json()
   fields["root"] = self.root.to_json()
   Json::object(fields)

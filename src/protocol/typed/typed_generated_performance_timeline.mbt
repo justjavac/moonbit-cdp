@@ -24,7 +24,7 @@ pub(all) struct PerformanceTimelineLargestContentfulPaint {
 pub fn PerformanceTimelineLargestContentfulPaint::to_json(
   self : PerformanceTimelineLargestContentfulPaint,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["renderTime"] = self.render_time.to_json()
   fields["loadTime"] = self.load_time.to_json()
   fields["size"] = Json::number(self.size)
@@ -90,7 +90,7 @@ pub(all) struct PerformanceTimelineLayoutShift {
 pub fn PerformanceTimelineLayoutShift::to_json(
   self : PerformanceTimelineLayoutShift,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["value"] = Json::number(self.value)
   fields["hadRecentInput"] = Json::boolean(self.had_recent_input)
   fields["lastInputTime"] = self.last_input_time.to_json()
@@ -145,7 +145,7 @@ pub(all) struct PerformanceTimelineLayoutShiftAttribution {
 pub fn PerformanceTimelineLayoutShiftAttribution::to_json(
   self : PerformanceTimelineLayoutShiftAttribution,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["previousRect"] = self.previous_rect.to_json()
   fields["currentRect"] = self.current_rect.to_json()
   if self.node_id is Some(value) {
@@ -202,7 +202,7 @@ pub(all) struct PerformanceTimelineTimelineEvent {
 pub fn PerformanceTimelineTimelineEvent::to_json(
   self : PerformanceTimelineTimelineEvent,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["type"] = Json::string(self.type_)
   fields["name"] = Json::string(self.name)
@@ -270,7 +270,7 @@ pub(all) struct PerformanceTimelineEnableParams {
 pub fn PerformanceTimelineEnableParams::to_json(
   self : PerformanceTimelineEnableParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventTypes"] = Json::array(
     self.event_types.map(item => Json::string(item)),
   )
@@ -319,7 +319,7 @@ pub(all) struct PerformanceTimelineTimelineEventAddedEventParams {
 pub fn PerformanceTimelineTimelineEventAddedEventParams::to_json(
   self : PerformanceTimelineTimelineEventAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["event"] = self.event.to_json()
   Json::object(fields)
 }

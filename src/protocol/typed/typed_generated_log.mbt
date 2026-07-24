@@ -27,7 +27,7 @@ pub(all) struct LogLogEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn LogLogEntry::to_json(self : LogLogEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["source"] = Json::string(self.source)
   fields["level"] = Json::string(self.level)
   fields["text"] = Json::string(self.text)
@@ -116,7 +116,7 @@ pub(all) struct LogViolationSetting {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn LogViolationSetting::to_json(self : LogViolationSetting) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["threshold"] = Json::number(self.threshold)
   Json::object(fields)
@@ -210,7 +210,7 @@ pub(all) struct LogStartViolationsReportParams {
 pub fn LogStartViolationsReportParams::to_json(
   self : LogStartViolationsReportParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["config"] = Json::array(self.config.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -279,7 +279,7 @@ pub(all) struct LogEntryAddedEventParams {
 pub fn LogEntryAddedEventParams::to_json(
   self : LogEntryAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["entry"] = self.entry.to_json()
   Json::object(fields)
 }

@@ -19,7 +19,7 @@ pub(all) struct RuntimeCallArgument {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeCallArgument::to_json(self : RuntimeCallArgument) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.value is Some(value) {
     fields["value"] = value
   }
@@ -76,7 +76,7 @@ pub(all) struct RuntimeCallFrame {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeCallFrame::to_json(self : RuntimeCallFrame) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["functionName"] = Json::string(self.function_name)
   fields["scriptId"] = self.script_id.to_json()
   fields["url"] = Json::string(self.url)
@@ -129,7 +129,7 @@ pub(all) struct RuntimeCustomPreview {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeCustomPreview::to_json(self : RuntimeCustomPreview) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["header"] = Json::string(self.header)
   if self.body_getter_id is Some(value) {
     fields["bodyGetterId"] = value.to_json()
@@ -177,7 +177,7 @@ pub(all) struct RuntimeDeepSerializedValue {
 pub fn RuntimeDeepSerializedValue::to_json(
   self : RuntimeDeepSerializedValue,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.value is Some(value) {
     fields["value"] = value
@@ -228,7 +228,7 @@ pub(all) struct RuntimeEntryPreview {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeEntryPreview::to_json(self : RuntimeEntryPreview) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.key is Some(value) {
     fields["key"] = value.to_json()
   }
@@ -282,7 +282,7 @@ pub(all) struct RuntimeExceptionDetails {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeExceptionDetails::to_json(self : RuntimeExceptionDetails) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["exceptionId"] = Json::number(self.exception_id.to_double())
   fields["text"] = Json::string(self.text)
   fields["lineNumber"] = Json::number(self.line_number.to_double())
@@ -373,7 +373,7 @@ pub(all) struct RuntimeExecutionContextDescription {
 pub fn RuntimeExecutionContextDescription::to_json(
   self : RuntimeExecutionContextDescription,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   fields["origin"] = Json::string(self.origin)
   fields["name"] = Json::string(self.name)
@@ -467,7 +467,7 @@ pub(all) struct RuntimeInternalPropertyDescriptor {
 pub fn RuntimeInternalPropertyDescriptor::to_json(
   self : RuntimeInternalPropertyDescriptor,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.value is Some(value) {
     fields["value"] = value.to_json()
@@ -515,7 +515,7 @@ pub(all) struct RuntimeObjectPreview {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeObjectPreview::to_json(self : RuntimeObjectPreview) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.subtype is Some(value) {
     fields["subtype"] = Json::string(value)
@@ -589,7 +589,7 @@ pub(all) struct RuntimePrivatePropertyDescriptor {
 pub fn RuntimePrivatePropertyDescriptor::to_json(
   self : RuntimePrivatePropertyDescriptor,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.value is Some(value) {
     fields["value"] = value.to_json()
@@ -657,7 +657,7 @@ pub(all) struct RuntimePropertyDescriptor {
 pub fn RuntimePropertyDescriptor::to_json(
   self : RuntimePropertyDescriptor,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.value is Some(value) {
     fields["value"] = value.to_json()
@@ -745,7 +745,7 @@ pub(all) struct RuntimePropertyPreview {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimePropertyPreview::to_json(self : RuntimePropertyPreview) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["type"] = Json::string(self.type_)
   if self.value is Some(value) {
@@ -807,7 +807,7 @@ pub(all) struct RuntimeRemoteObject {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeRemoteObject::to_json(self : RuntimeRemoteObject) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.subtype is Some(value) {
     fields["subtype"] = Json::string(value)
@@ -972,7 +972,7 @@ pub(all) struct RuntimeSerializationOptions {
 pub fn RuntimeSerializationOptions::to_json(
   self : RuntimeSerializationOptions,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["serialization"] = Json::string(self.serialization)
   if self.max_depth is Some(value) {
     fields["maxDepth"] = Json::number(value.to_double())
@@ -1021,7 +1021,7 @@ pub(all) struct RuntimeStackTrace {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeStackTrace::to_json(self : RuntimeStackTrace) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.description is Some(value) {
     fields["description"] = Json::string(value)
   }
@@ -1085,7 +1085,7 @@ pub(all) struct RuntimeStackTraceId {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeStackTraceId::to_json(self : RuntimeStackTraceId) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   if self.debugger_id is Some(value) {
     fields["debuggerId"] = value.to_json()
@@ -1268,7 +1268,7 @@ pub(all) struct RuntimeAddBindingParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeAddBindingParams::to_json(self : RuntimeAddBindingParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.execution_context_id is Some(value) {
     fields["executionContextId"] = value.to_json()
@@ -1323,7 +1323,7 @@ pub(all) struct RuntimeAwaitPromiseParams {
 pub fn RuntimeAwaitPromiseParams::to_json(
   self : RuntimeAwaitPromiseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["promiseObjectId"] = self.promise_object_id.to_json()
   if self.return_by_value is Some(value) {
     fields["returnByValue"] = Json::boolean(value)
@@ -1429,7 +1429,7 @@ pub(all) struct RuntimeCallFunctionOnParams {
 pub fn RuntimeCallFunctionOnParams::to_json(
   self : RuntimeCallFunctionOnParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["functionDeclaration"] = Json::string(self.function_declaration)
   if self.object_id is Some(value) {
     fields["objectId"] = value.to_json()
@@ -1556,7 +1556,7 @@ pub(all) struct RuntimeCompileScriptParams {
 pub fn RuntimeCompileScriptParams::to_json(
   self : RuntimeCompileScriptParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["expression"] = Json::string(self.expression)
   fields["sourceURL"] = Json::string(self.source_url)
   fields["persistScript"] = Json::boolean(self.persist_script)
@@ -1721,7 +1721,7 @@ pub(all) struct RuntimeEvaluateParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeEvaluateParams::to_json(self : RuntimeEvaluateParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["expression"] = Json::string(self.expression)
   if self.object_group is Some(value) {
     fields["objectGroup"] = Json::string(value)
@@ -1854,7 +1854,7 @@ pub(all) struct RuntimeGetExceptionDetailsParams {
 pub fn RuntimeGetExceptionDetailsParams::to_json(
   self : RuntimeGetExceptionDetailsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["errorObjectId"] = self.error_object_id.to_json()
   Json::object(fields)
 }
@@ -2068,7 +2068,7 @@ pub(all) struct RuntimeGetPropertiesParams {
 pub fn RuntimeGetPropertiesParams::to_json(
   self : RuntimeGetPropertiesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   if self.own_properties is Some(value) {
     fields["ownProperties"] = Json::boolean(value)
@@ -2193,7 +2193,7 @@ pub(all) struct RuntimeGlobalLexicalScopeNamesParams {
 pub fn RuntimeGlobalLexicalScopeNamesParams::to_json(
   self : RuntimeGlobalLexicalScopeNamesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.execution_context_id is Some(value) {
     fields["executionContextId"] = value.to_json()
   }
@@ -2287,7 +2287,7 @@ pub(all) struct RuntimeQueryObjectsParams {
 pub fn RuntimeQueryObjectsParams::to_json(
   self : RuntimeQueryObjectsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["prototypeObjectId"] = self.prototype_object_id.to_json()
   if self.object_group is Some(value) {
     fields["objectGroup"] = Json::string(value)
@@ -2372,7 +2372,7 @@ pub(all) struct RuntimeReleaseObjectParams {
 pub fn RuntimeReleaseObjectParams::to_json(
   self : RuntimeReleaseObjectParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   Json::object(fields)
 }
@@ -2419,7 +2419,7 @@ pub(all) struct RuntimeReleaseObjectGroupParams {
 pub fn RuntimeReleaseObjectGroupParams::to_json(
   self : RuntimeReleaseObjectGroupParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectGroup"] = Json::string(self.object_group)
   Json::object(fields)
 }
@@ -2470,7 +2470,7 @@ pub(all) struct RuntimeRemoveBindingParams {
 pub fn RuntimeRemoveBindingParams::to_json(
   self : RuntimeRemoveBindingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   Json::object(fields)
 }
@@ -2544,7 +2544,7 @@ pub(all) struct RuntimeRunScriptParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn RuntimeRunScriptParams::to_json(self : RuntimeRunScriptParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   if self.execution_context_id is Some(value) {
     fields["executionContextId"] = value.to_json()
@@ -2653,7 +2653,7 @@ pub(all) struct RuntimeSetAsyncCallStackDepthParams {
 pub fn RuntimeSetAsyncCallStackDepthParams::to_json(
   self : RuntimeSetAsyncCallStackDepthParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["maxDepth"] = Json::number(self.max_depth.to_double())
   Json::object(fields)
 }
@@ -2704,7 +2704,7 @@ pub(all) struct RuntimeSetCustomObjectFormatterEnabledParams {
 pub fn RuntimeSetCustomObjectFormatterEnabledParams::to_json(
   self : RuntimeSetCustomObjectFormatterEnabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -2755,7 +2755,7 @@ pub(all) struct RuntimeSetMaxCallStackSizeToCaptureParams {
 pub fn RuntimeSetMaxCallStackSizeToCaptureParams::to_json(
   self : RuntimeSetMaxCallStackSizeToCaptureParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["size"] = Json::number(self.size.to_double())
   Json::object(fields)
 }
@@ -2830,7 +2830,7 @@ pub(all) struct RuntimeBindingCalledEventParams {
 pub fn RuntimeBindingCalledEventParams::to_json(
   self : RuntimeBindingCalledEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["payload"] = Json::string(self.payload)
   fields["executionContextId"] = self.execution_context_id.to_json()
@@ -2903,7 +2903,7 @@ pub(all) struct RuntimeConsoleAPICalledEventParams {
 pub fn RuntimeConsoleAPICalledEventParams::to_json(
   self : RuntimeConsoleAPICalledEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["args"] = Json::array(self.args.map(item => item.to_json()))
   fields["executionContextId"] = self.execution_context_id.to_json()
@@ -2992,7 +2992,7 @@ pub(all) struct RuntimeExceptionRevokedEventParams {
 pub fn RuntimeExceptionRevokedEventParams::to_json(
   self : RuntimeExceptionRevokedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["reason"] = Json::string(self.reason)
   fields["exceptionId"] = Json::number(self.exception_id.to_double())
   Json::object(fields)
@@ -3059,7 +3059,7 @@ pub(all) struct RuntimeExceptionThrownEventParams {
 pub fn RuntimeExceptionThrownEventParams::to_json(
   self : RuntimeExceptionThrownEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timestamp"] = self.timestamp.to_json()
   fields["exceptionDetails"] = self.exception_details.to_json()
   Json::object(fields)
@@ -3127,7 +3127,7 @@ pub(all) struct RuntimeExecutionContextCreatedEventParams {
 pub fn RuntimeExecutionContextCreatedEventParams::to_json(
   self : RuntimeExecutionContextCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["context"] = self.context.to_json()
   Json::object(fields)
 }
@@ -3192,7 +3192,7 @@ pub(all) struct RuntimeExecutionContextDestroyedEventParams {
 pub fn RuntimeExecutionContextDestroyedEventParams::to_json(
   self : RuntimeExecutionContextDestroyedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["executionContextId"] = self.execution_context_id.to_json()
   fields["executionContextUniqueId"] = Json::string(
     self.execution_context_unique_id,
@@ -3283,7 +3283,7 @@ pub(all) struct RuntimeInspectRequestedEventParams {
 pub fn RuntimeInspectRequestedEventParams::to_json(
   self : RuntimeInspectRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["object"] = self.object.to_json()
   fields["hints"] = self.hints
   if self.execution_context_id is Some(value) {

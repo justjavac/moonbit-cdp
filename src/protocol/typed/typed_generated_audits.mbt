@@ -18,7 +18,7 @@ pub(all) struct AuditsAdAncestry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsAdAncestry::to_json(self : AuditsAdAncestry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["adAncestryChain"] = Json::array(
     self.ad_ancestry_chain.map(item => item.to_json()),
   )
@@ -71,7 +71,7 @@ pub(all) struct AuditsAdScriptIdentifier {
 pub fn AuditsAdScriptIdentifier::to_json(
   self : AuditsAdScriptIdentifier,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["debuggerId"] = self.debugger_id.to_json()
   fields["name"] = Json::string(self.name)
@@ -117,7 +117,7 @@ pub(all) struct AuditsAffectedCookie {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsAffectedCookie::to_json(self : AuditsAffectedCookie) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["path"] = Json::string(self.path)
   fields["domain"] = Json::string(self.domain)
@@ -157,7 +157,7 @@ pub(all) struct AuditsAffectedFrame {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsAffectedFrame::to_json(self : AuditsAffectedFrame) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -196,7 +196,7 @@ pub(all) struct AuditsAffectedRequest {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsAffectedRequest::to_json(self : AuditsAffectedRequest) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.request_id is Some(value) {
     fields["requestId"] = value.to_json()
   }
@@ -244,7 +244,7 @@ pub(all) struct AuditsAttributionReportingIssueDetails {
 pub fn AuditsAttributionReportingIssueDetails::to_json(
   self : AuditsAttributionReportingIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["violationType"] = self.violation_type.to_json()
   if self.request is Some(value) {
     fields["request"] = value.to_json()
@@ -343,7 +343,7 @@ pub(all) struct AuditsBlockedByResponseIssueDetails {
 pub fn AuditsBlockedByResponseIssueDetails::to_json(
   self : AuditsBlockedByResponseIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["request"] = self.request.to_json()
   if self.parent_frame is Some(value) {
     fields["parentFrame"] = value.to_json()
@@ -437,7 +437,7 @@ pub(all) struct AuditsBounceTrackingIssueDetails {
 pub fn AuditsBounceTrackingIssueDetails::to_json(
   self : AuditsBounceTrackingIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["trackingSites"] = Json::array(
     self.tracking_sites.map(item => Json::string(item)),
   )
@@ -485,7 +485,7 @@ pub(all) struct AuditsClientHintIssueDetails {
 pub fn AuditsClientHintIssueDetails::to_json(
   self : AuditsClientHintIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sourceCodeLocation"] = self.source_code_location.to_json()
   fields["clientHintIssueReason"] = self.client_hint_issue_reason.to_json()
   Json::object(fields)
@@ -602,7 +602,7 @@ pub(all) struct AuditsConnectionAllowlistIssueDetails {
 pub fn AuditsConnectionAllowlistIssueDetails::to_json(
   self : AuditsConnectionAllowlistIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["error"] = self.error.to_json()
   fields["request"] = self.request.to_json()
   Json::object(fields)
@@ -652,7 +652,7 @@ pub(all) struct AuditsContentSecurityPolicyIssueDetails {
 pub fn AuditsContentSecurityPolicyIssueDetails::to_json(
   self : AuditsContentSecurityPolicyIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.blocked_url is Some(value) {
     fields["blockedURL"] = Json::string(value)
   }
@@ -769,7 +769,7 @@ pub(all) struct AuditsCookieDeprecationMetadataIssueDetails {
 pub fn AuditsCookieDeprecationMetadataIssueDetails::to_json(
   self : AuditsCookieDeprecationMetadataIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["allowedSites"] = Json::array(
     self.allowed_sites.map(item => Json::string(item)),
   )
@@ -872,7 +872,7 @@ pub(all) struct AuditsCookieIssueDetails {
 pub fn AuditsCookieIssueDetails::to_json(
   self : AuditsCookieIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.cookie is Some(value) {
     fields["cookie"] = value.to_json()
   }
@@ -970,7 +970,7 @@ pub(all) struct AuditsCookieIssueInsight {
 pub fn AuditsCookieIssueInsight::to_json(
   self : AuditsCookieIssueInsight,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = self.type_.to_json()
   if self.table_entry_url is Some(value) {
     fields["tableEntryUrl"] = Json::string(value)
@@ -1090,7 +1090,7 @@ pub(all) struct AuditsCorsIssueDetails {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsCorsIssueDetails::to_json(self : AuditsCorsIssueDetails) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["corsErrorStatus"] = self.cors_error_status.to_json()
   fields["isWarning"] = Json::boolean(self.is_warning)
   fields["request"] = self.request.to_json()
@@ -1167,7 +1167,7 @@ pub(all) struct AuditsDeprecationIssueDetails {
 pub fn AuditsDeprecationIssueDetails::to_json(
   self : AuditsDeprecationIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.affected_frame is Some(value) {
     fields["affectedFrame"] = value.to_json()
   }
@@ -1218,7 +1218,7 @@ pub(all) struct AuditsElementAccessibilityIssueDetails {
 pub fn AuditsElementAccessibilityIssueDetails::to_json(
   self : AuditsElementAccessibilityIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["elementAccessibilityIssueReason"] = self.element_accessibility_issue_reason.to_json()
   fields["hasDisallowedAttributes"] = Json::boolean(
@@ -1306,7 +1306,7 @@ pub(all) struct AuditsFailedRequestInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsFailedRequestInfo::to_json(self : AuditsFailedRequestInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["failureMessage"] = Json::string(self.failure_message)
   if self.request_id is Some(value) {
@@ -1355,7 +1355,7 @@ pub(all) struct AuditsFederatedAuthRequestIssueDetails {
 pub fn AuditsFederatedAuthRequestIssueDetails::to_json(
   self : AuditsFederatedAuthRequestIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["federatedAuthRequestIssueReason"] = self.federated_auth_request_issue_reason.to_json()
   Json::object(fields)
 }
@@ -1433,7 +1433,7 @@ pub(all) struct AuditsFederatedAuthUserInfoRequestIssueDetails {
 pub fn AuditsFederatedAuthUserInfoRequestIssueDetails::to_json(
   self : AuditsFederatedAuthUserInfoRequestIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["federatedAuthUserInfoRequestIssueReason"] = self.federated_auth_user_info_request_issue_reason.to_json()
   Json::object(fields)
 }
@@ -1515,7 +1515,7 @@ pub(all) struct AuditsGenericIssueDetails {
 pub fn AuditsGenericIssueDetails::to_json(
   self : AuditsGenericIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["errorType"] = self.error_type.to_json()
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
@@ -1620,7 +1620,7 @@ pub(all) struct AuditsHeavyAdIssueDetails {
 pub fn AuditsHeavyAdIssueDetails::to_json(
   self : AuditsHeavyAdIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["resolution"] = self.resolution.to_json()
   fields["reason"] = self.reason.to_json()
   fields["frame"] = self.frame.to_json()
@@ -1772,7 +1772,7 @@ pub(all) struct AuditsInspectorIssue {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AuditsInspectorIssue::to_json(self : AuditsInspectorIssue) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["code"] = self.code.to_json()
   fields["details"] = self.details.to_json()
   if self.issue_id is Some(value) {
@@ -1888,7 +1888,7 @@ pub(all) struct AuditsInspectorIssueDetails {
 pub fn AuditsInspectorIssueDetails::to_json(
   self : AuditsInspectorIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.cookie_issue_details is Some(value) {
     fields["cookieIssueDetails"] = value.to_json()
   }
@@ -2219,7 +2219,7 @@ pub(all) struct AuditsLowTextContrastIssueDetails {
 pub fn AuditsLowTextContrastIssueDetails::to_json(
   self : AuditsLowTextContrastIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["violatingNodeId"] = self.violating_node_id.to_json()
   fields["violatingNodeSelector"] = Json::string(self.violating_node_selector)
   fields["contrastRatio"] = Json::number(self.contrast_ratio)
@@ -2286,7 +2286,7 @@ pub(all) struct AuditsMixedContentIssueDetails {
 pub fn AuditsMixedContentIssueDetails::to_json(
   self : AuditsMixedContentIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.resource_type is Some(value) {
     fields["resourceType"] = value.to_json()
   }
@@ -2428,7 +2428,7 @@ pub(all) struct AuditsNavigatorUserAgentIssueDetails {
 pub fn AuditsNavigatorUserAgentIssueDetails::to_json(
   self : AuditsNavigatorUserAgentIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.location is Some(value) {
     fields["location"] = value.to_json()
@@ -2510,7 +2510,7 @@ pub(all) struct AuditsPartitioningBlobURLIssueDetails {
 pub fn AuditsPartitioningBlobURLIssueDetails::to_json(
   self : AuditsPartitioningBlobURLIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["partitioningBlobURLInfo"] = self.partitioning_blob_urlinfo.to_json()
   Json::object(fields)
@@ -2553,7 +2553,7 @@ pub(all) struct AuditsPerformanceIssueDetails {
 pub fn AuditsPerformanceIssueDetails::to_json(
   self : AuditsPerformanceIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["performanceIssueType"] = self.performance_issue_type.to_json()
   if self.source_code_location is Some(value) {
     fields["sourceCodeLocation"] = value.to_json()
@@ -2644,7 +2644,7 @@ pub(all) struct AuditsPermissionElementIssueDetails {
 pub fn AuditsPermissionElementIssueDetails::to_json(
   self : AuditsPermissionElementIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["issueType"] = self.issue_type.to_json()
   if self.type_ is Some(value) {
     fields["type"] = Json::string(value)
@@ -2761,7 +2761,7 @@ pub(all) struct AuditsPropertyRuleIssueDetails {
 pub fn AuditsPropertyRuleIssueDetails::to_json(
   self : AuditsPropertyRuleIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sourceCodeLocation"] = self.source_code_location.to_json()
   fields["propertyRuleIssueReason"] = self.property_rule_issue_reason.to_json()
   if self.property_value is Some(value) {
@@ -2851,7 +2851,7 @@ pub(all) struct AuditsQuirksModeIssueDetails {
 pub fn AuditsQuirksModeIssueDetails::to_json(
   self : AuditsQuirksModeIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isLimitedQuirksMode"] = Json::boolean(self.is_limited_quirks_mode)
   fields["documentNodeId"] = self.document_node_id.to_json()
   fields["url"] = Json::string(self.url)
@@ -2907,7 +2907,7 @@ pub(all) struct AuditsSelectivePermissionsInterventionIssueDetails {
 pub fn AuditsSelectivePermissionsInterventionIssueDetails::to_json(
   self : AuditsSelectivePermissionsInterventionIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["apiName"] = Json::string(self.api_name)
   fields["adAncestry"] = self.ad_ancestry.to_json()
   if self.stack_trace is Some(value) {
@@ -2958,7 +2958,7 @@ pub(all) struct AuditsSharedArrayBufferIssueDetails {
 pub fn AuditsSharedArrayBufferIssueDetails::to_json(
   self : AuditsSharedArrayBufferIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sourceCodeLocation"] = self.source_code_location.to_json()
   fields["isWarning"] = Json::boolean(self.is_warning)
   fields["type"] = self.type_.to_json()
@@ -3077,7 +3077,7 @@ pub(all) struct AuditsSharedDictionaryIssueDetails {
 pub fn AuditsSharedDictionaryIssueDetails::to_json(
   self : AuditsSharedDictionaryIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sharedDictionaryError"] = self.shared_dictionary_error.to_json()
   fields["request"] = self.request.to_json()
   Json::object(fields)
@@ -3124,7 +3124,7 @@ pub(all) struct AuditsSourceCodeLocation {
 pub fn AuditsSourceCodeLocation::to_json(
   self : AuditsSourceCodeLocation,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.script_id is Some(value) {
     fields["scriptId"] = value.to_json()
   }
@@ -3216,7 +3216,7 @@ pub(all) struct AuditsSRIMessageSignatureIssueDetails {
 pub fn AuditsSRIMessageSignatureIssueDetails::to_json(
   self : AuditsSRIMessageSignatureIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["error"] = self.error.to_json()
   fields["signatureBase"] = Json::string(self.signature_base)
   fields["integrityAssertions"] = Json::array(
@@ -3279,7 +3279,7 @@ pub(all) struct AuditsStylesheetLoadingIssueDetails {
 pub fn AuditsStylesheetLoadingIssueDetails::to_json(
   self : AuditsStylesheetLoadingIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sourceCodeLocation"] = self.source_code_location.to_json()
   fields["styleSheetLoadingIssueReason"] = self.style_sheet_loading_issue_reason.to_json()
   if self.failed_request_info is Some(value) {
@@ -3404,7 +3404,7 @@ pub(all) struct AuditsUnencodedDigestIssueDetails {
 pub fn AuditsUnencodedDigestIssueDetails::to_json(
   self : AuditsUnencodedDigestIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["error"] = self.error.to_json()
   fields["request"] = self.request.to_json()
   Json::object(fields)
@@ -3450,7 +3450,7 @@ pub(all) struct AuditsUserReidentificationIssueDetails {
 pub fn AuditsUserReidentificationIssueDetails::to_json(
   self : AuditsUserReidentificationIssueDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = self.type_.to_json()
   if self.request is Some(value) {
     fields["request"] = value.to_json()
@@ -3541,7 +3541,7 @@ pub(all) struct AuditsCheckContrastParams {
 pub fn AuditsCheckContrastParams::to_json(
   self : AuditsCheckContrastParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.report_aaa is Some(value) {
     fields["reportAAA"] = Json::boolean(value)
   }
@@ -3689,7 +3689,7 @@ pub(all) struct AuditsGetEncodedResponseParams {
 pub fn AuditsGetEncodedResponseParams::to_json(
   self : AuditsGetEncodedResponseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["encoding"] = Json::string(self.encoding)
   if self.quality is Some(value) {
@@ -3784,7 +3784,7 @@ pub(all) struct AuditsIssueAddedEventParams {
 pub fn AuditsIssueAddedEventParams::to_json(
   self : AuditsIssueAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["issue"] = self.issue.to_json()
   Json::object(fields)
 }

@@ -59,7 +59,7 @@ pub(all) struct InspectorDetachedEventParams {
 pub fn InspectorDetachedEventParams::to_json(
   self : InspectorDetachedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["reason"] = Json::string(self.reason)
   Json::object(fields)
 }

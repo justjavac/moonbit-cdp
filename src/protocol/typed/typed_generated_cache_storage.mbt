@@ -21,7 +21,7 @@ pub(all) struct CacheStorageCache {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CacheStorageCache::to_json(self : CacheStorageCache) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cacheId"] = self.cache_id.to_json()
   fields["securityOrigin"] = Json::string(self.security_origin)
   fields["storageKey"] = Json::string(self.storage_key)
@@ -80,7 +80,7 @@ pub(all) struct CacheStorageCachedResponse {
 pub fn CacheStorageCachedResponse::to_json(
   self : CacheStorageCachedResponse,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["body"] = Json::string(self.body)
   Json::object(fields)
 }
@@ -191,7 +191,7 @@ pub(all) struct CacheStorageDataEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CacheStorageDataEntry::to_json(self : CacheStorageDataEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestURL"] = Json::string(self.request_url)
   fields["requestMethod"] = Json::string(self.request_method)
   fields["requestHeaders"] = Json::array(
@@ -268,7 +268,7 @@ pub(all) struct CacheStorageHeader {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CacheStorageHeader::to_json(self : CacheStorageHeader) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -308,7 +308,7 @@ pub(all) struct CacheStorageDeleteCacheParams {
 pub fn CacheStorageDeleteCacheParams::to_json(
   self : CacheStorageDeleteCacheParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cacheId"] = self.cache_id.to_json()
   Json::object(fields)
 }
@@ -356,7 +356,7 @@ pub(all) struct CacheStorageDeleteEntryParams {
 pub fn CacheStorageDeleteEntryParams::to_json(
   self : CacheStorageDeleteEntryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cacheId"] = self.cache_id.to_json()
   fields["request"] = Json::string(self.request)
   Json::object(fields)
@@ -406,7 +406,7 @@ pub(all) struct CacheStorageRequestCachedResponseParams {
 pub fn CacheStorageRequestCachedResponseParams::to_json(
   self : CacheStorageRequestCachedResponseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cacheId"] = self.cache_id.to_json()
   fields["requestURL"] = Json::string(self.request_url)
   fields["requestHeaders"] = Json::array(
@@ -498,7 +498,7 @@ pub(all) struct CacheStorageRequestCacheNamesParams {
 pub fn CacheStorageRequestCacheNamesParams::to_json(
   self : CacheStorageRequestCacheNamesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -598,7 +598,7 @@ pub(all) struct CacheStorageRequestEntriesParams {
 pub fn CacheStorageRequestEntriesParams::to_json(
   self : CacheStorageRequestEntriesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cacheId"] = self.cache_id.to_json()
   if self.skip_count is Some(value) {
     fields["skipCount"] = Json::number(value.to_double())

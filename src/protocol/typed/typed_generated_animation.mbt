@@ -27,7 +27,7 @@ pub(all) struct AnimationAnimation {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AnimationAnimation::to_json(self : AnimationAnimation) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["name"] = Json::string(self.name)
   fields["pausedState"] = Json::boolean(self.paused_state)
@@ -117,7 +117,7 @@ pub(all) struct AnimationAnimationEffect {
 pub fn AnimationAnimationEffect::to_json(
   self : AnimationAnimationEffect,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["delay"] = Json::number(self.delay)
   fields["endDelay"] = Json::number(self.end_delay)
   fields["iterationStart"] = Json::number(self.iteration_start)
@@ -188,7 +188,7 @@ pub(all) struct AnimationKeyframesRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AnimationKeyframesRule::to_json(self : AnimationKeyframesRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.name is Some(value) {
     fields["name"] = Json::string(value)
   }
@@ -234,7 +234,7 @@ pub(all) struct AnimationKeyframeStyle {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AnimationKeyframeStyle::to_json(self : AnimationKeyframeStyle) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["offset"] = Json::string(self.offset)
   fields["easing"] = Json::string(self.easing)
   Json::object(fields)
@@ -278,7 +278,7 @@ pub(all) struct AnimationViewOrScrollTimeline {
 pub fn AnimationViewOrScrollTimeline::to_json(
   self : AnimationViewOrScrollTimeline,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.source_node_id is Some(value) {
     fields["sourceNodeId"] = value.to_json()
   }
@@ -384,7 +384,7 @@ pub(all) struct AnimationGetCurrentTimeParams {
 pub fn AnimationGetCurrentTimeParams::to_json(
   self : AnimationGetCurrentTimeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   Json::object(fields)
 }
@@ -523,7 +523,7 @@ pub(all) struct AnimationReleaseAnimationsParams {
 pub fn AnimationReleaseAnimationsParams::to_json(
   self : AnimationReleaseAnimationsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animations"] = Json::array(
     self.animations.map(item => Json::string(item)),
   )
@@ -576,7 +576,7 @@ pub(all) struct AnimationResolveAnimationParams {
 pub fn AnimationResolveAnimationParams::to_json(
   self : AnimationResolveAnimationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animationId"] = Json::string(self.animation_id)
   Json::object(fields)
 }
@@ -659,7 +659,7 @@ pub(all) struct AnimationSeekAnimationsParams {
 pub fn AnimationSeekAnimationsParams::to_json(
   self : AnimationSeekAnimationsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animations"] = Json::array(
     self.animations.map(item => Json::string(item)),
   )
@@ -710,7 +710,7 @@ pub(all) struct AnimationSetPausedParams {
 pub fn AnimationSetPausedParams::to_json(
   self : AnimationSetPausedParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animations"] = Json::array(
     self.animations.map(item => Json::string(item)),
   )
@@ -760,7 +760,7 @@ pub(all) struct AnimationSetPlaybackRateParams {
 pub fn AnimationSetPlaybackRateParams::to_json(
   self : AnimationSetPlaybackRateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["playbackRate"] = Json::number(self.playback_rate)
   Json::object(fields)
 }
@@ -809,7 +809,7 @@ pub(all) struct AnimationSetTimingParams {
 pub fn AnimationSetTimingParams::to_json(
   self : AnimationSetTimingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animationId"] = Json::string(self.animation_id)
   fields["duration"] = Json::number(self.duration)
   fields["delay"] = Json::number(self.delay)
@@ -858,7 +858,7 @@ pub(all) struct AnimationAnimationCanceledEventParams {
 pub fn AnimationAnimationCanceledEventParams::to_json(
   self : AnimationAnimationCanceledEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   Json::object(fields)
 }
@@ -918,7 +918,7 @@ pub(all) struct AnimationAnimationCreatedEventParams {
 pub fn AnimationAnimationCreatedEventParams::to_json(
   self : AnimationAnimationCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   Json::object(fields)
 }
@@ -978,7 +978,7 @@ pub(all) struct AnimationAnimationStartedEventParams {
 pub fn AnimationAnimationStartedEventParams::to_json(
   self : AnimationAnimationStartedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animation"] = self.animation.to_json()
   Json::object(fields)
 }
@@ -1042,7 +1042,7 @@ pub(all) struct AnimationAnimationUpdatedEventParams {
 pub fn AnimationAnimationUpdatedEventParams::to_json(
   self : AnimationAnimationUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animation"] = self.animation.to_json()
   Json::object(fields)
 }

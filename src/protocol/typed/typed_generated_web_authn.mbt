@@ -133,7 +133,7 @@ pub(all) struct WebAuthnCredential {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn WebAuthnCredential::to_json(self : WebAuthnCredential) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["credentialId"] = Json::string(self.credential_id)
   fields["isResidentCredential"] = Json::boolean(self.is_resident_credential)
   if self.rp_id is Some(value) {
@@ -267,7 +267,7 @@ pub(all) struct WebAuthnVirtualAuthenticatorOptions {
 pub fn WebAuthnVirtualAuthenticatorOptions::to_json(
   self : WebAuthnVirtualAuthenticatorOptions,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["protocol"] = self.protocol.to_json()
   if self.ctap2_version is Some(value) {
     fields["ctap2Version"] = value.to_json()
@@ -377,7 +377,7 @@ pub(all) struct WebAuthnAddCredentialParams {
 pub fn WebAuthnAddCredentialParams::to_json(
   self : WebAuthnAddCredentialParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credential"] = self.credential.to_json()
   Json::object(fields)
@@ -425,7 +425,7 @@ pub(all) struct WebAuthnAddVirtualAuthenticatorParams {
 pub fn WebAuthnAddVirtualAuthenticatorParams::to_json(
   self : WebAuthnAddVirtualAuthenticatorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["options"] = self.options.to_json()
   Json::object(fields)
 }
@@ -511,7 +511,7 @@ pub(all) struct WebAuthnClearCredentialsParams {
 pub fn WebAuthnClearCredentialsParams::to_json(
   self : WebAuthnClearCredentialsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   Json::object(fields)
 }
@@ -574,7 +574,7 @@ pub(all) struct WebAuthnEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn WebAuthnEnableParams::to_json(self : WebAuthnEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.enable_ui is Some(value) {
     fields["enableUI"] = Json::boolean(value)
   }
@@ -624,7 +624,7 @@ pub(all) struct WebAuthnGetCredentialParams {
 pub fn WebAuthnGetCredentialParams::to_json(
   self : WebAuthnGetCredentialParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credentialId"] = Json::string(self.credential_id)
   Json::object(fields)
@@ -707,7 +707,7 @@ pub(all) struct WebAuthnGetCredentialsParams {
 pub fn WebAuthnGetCredentialsParams::to_json(
   self : WebAuthnGetCredentialsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   Json::object(fields)
 }
@@ -793,7 +793,7 @@ pub(all) struct WebAuthnRemoveCredentialParams {
 pub fn WebAuthnRemoveCredentialParams::to_json(
   self : WebAuthnRemoveCredentialParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credentialId"] = Json::string(self.credential_id)
   Json::object(fields)
@@ -841,7 +841,7 @@ pub(all) struct WebAuthnRemoveVirtualAuthenticatorParams {
 pub fn WebAuthnRemoveVirtualAuthenticatorParams::to_json(
   self : WebAuthnRemoveVirtualAuthenticatorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   Json::object(fields)
 }
@@ -893,7 +893,7 @@ pub(all) struct WebAuthnSetAutomaticPresenceSimulationParams {
 pub fn WebAuthnSetAutomaticPresenceSimulationParams::to_json(
   self : WebAuthnSetAutomaticPresenceSimulationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
@@ -948,7 +948,7 @@ pub(all) struct WebAuthnSetCredentialPropertiesParams {
 pub fn WebAuthnSetCredentialPropertiesParams::to_json(
   self : WebAuthnSetCredentialPropertiesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credentialId"] = Json::string(self.credential_id)
   if self.backup_eligibility is Some(value) {
@@ -1009,7 +1009,7 @@ pub(all) struct WebAuthnSetResponseOverrideBitsParams {
 pub fn WebAuthnSetResponseOverrideBitsParams::to_json(
   self : WebAuthnSetResponseOverrideBitsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   if self.is_bogus_signature is Some(value) {
     fields["isBogusSignature"] = Json::boolean(value)
@@ -1070,7 +1070,7 @@ pub(all) struct WebAuthnSetUserVerifiedParams {
 pub fn WebAuthnSetUserVerifiedParams::to_json(
   self : WebAuthnSetUserVerifiedParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["isUserVerified"] = Json::boolean(self.is_user_verified)
   Json::object(fields)
@@ -1119,7 +1119,7 @@ pub(all) struct WebAuthnCredentialAddedEventParams {
 pub fn WebAuthnCredentialAddedEventParams::to_json(
   self : WebAuthnCredentialAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credential"] = self.credential.to_json()
   Json::object(fields)
@@ -1188,7 +1188,7 @@ pub(all) struct WebAuthnCredentialAssertedEventParams {
 pub fn WebAuthnCredentialAssertedEventParams::to_json(
   self : WebAuthnCredentialAssertedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credential"] = self.credential.to_json()
   Json::object(fields)
@@ -1257,7 +1257,7 @@ pub(all) struct WebAuthnCredentialDeletedEventParams {
 pub fn WebAuthnCredentialDeletedEventParams::to_json(
   self : WebAuthnCredentialDeletedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credentialId"] = Json::string(self.credential_id)
   Json::object(fields)
@@ -1326,7 +1326,7 @@ pub(all) struct WebAuthnCredentialUpdatedEventParams {
 pub fn WebAuthnCredentialUpdatedEventParams::to_json(
   self : WebAuthnCredentialUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["authenticatorId"] = self.authenticator_id.to_json()
   fields["credential"] = self.credential.to_json()
   Json::object(fields)

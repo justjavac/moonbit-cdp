@@ -19,7 +19,7 @@ pub(all) struct CastSink {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CastSink::to_json(self : CastSink) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["id"] = Json::string(self.id)
   if self.session is Some(value) {
@@ -79,7 +79,7 @@ pub(all) struct CastEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CastEnableParams::to_json(self : CastEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.presentation_url is Some(value) {
     fields["presentationUrl"] = Json::string(value)
   }
@@ -126,7 +126,7 @@ pub(all) struct CastSetSinkToUseParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CastSetSinkToUseParams::to_json(self : CastSetSinkToUseParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sinkName"] = Json::string(self.sink_name)
   Json::object(fields)
 }
@@ -173,7 +173,7 @@ pub(all) struct CastStartDesktopMirroringParams {
 pub fn CastStartDesktopMirroringParams::to_json(
   self : CastStartDesktopMirroringParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sinkName"] = Json::string(self.sink_name)
   Json::object(fields)
 }
@@ -224,7 +224,7 @@ pub(all) struct CastStartTabMirroringParams {
 pub fn CastStartTabMirroringParams::to_json(
   self : CastStartTabMirroringParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sinkName"] = Json::string(self.sink_name)
   Json::object(fields)
 }
@@ -269,7 +269,7 @@ pub(all) struct CastStopCastingParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CastStopCastingParams::to_json(self : CastStopCastingParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sinkName"] = Json::string(self.sink_name)
   Json::object(fields)
 }
@@ -316,7 +316,7 @@ pub(all) struct CastIssueUpdatedEventParams {
 pub fn CastIssueUpdatedEventParams::to_json(
   self : CastIssueUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["issueMessage"] = Json::string(self.issue_message)
   Json::object(fields)
 }
@@ -380,7 +380,7 @@ pub(all) struct CastSinksUpdatedEventParams {
 pub fn CastSinksUpdatedEventParams::to_json(
   self : CastSinksUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sinks"] = Json::array(self.sinks.map(item => item.to_json()))
   Json::object(fields)
 }

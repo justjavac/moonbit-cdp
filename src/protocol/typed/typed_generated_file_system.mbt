@@ -21,7 +21,7 @@ pub(all) struct FileSystemBucketFileSystemLocator {
 pub fn FileSystemBucketFileSystemLocator::to_json(
   self : FileSystemBucketFileSystemLocator,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = self.storage_key.to_json()
   if self.bucket_name is Some(value) {
     fields["bucketName"] = Json::string(value)
@@ -78,7 +78,7 @@ pub(all) struct FileSystemDirectory {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FileSystemDirectory::to_json(self : FileSystemDirectory) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["nestedDirectories"] = Json::array(
     self.nested_directories.map(item => Json::string(item)),
@@ -139,7 +139,7 @@ pub(all) struct FileSystemFile {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FileSystemFile::to_json(self : FileSystemFile) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["lastModified"] = self.last_modified.to_json()
   fields["size"] = Json::number(self.size)
@@ -185,7 +185,7 @@ pub(all) struct FileSystemGetDirectoryParams {
 pub fn FileSystemGetDirectoryParams::to_json(
   self : FileSystemGetDirectoryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bucketFileSystemLocator"] = self.bucket_file_system_locator.to_json()
   Json::object(fields)
 }

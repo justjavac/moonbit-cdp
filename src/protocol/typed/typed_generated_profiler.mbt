@@ -19,7 +19,7 @@ pub(all) struct ProfilerCoverageRange {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn ProfilerCoverageRange::to_json(self : ProfilerCoverageRange) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["startOffset"] = Json::number(self.start_offset.to_double())
   fields["endOffset"] = Json::number(self.end_offset.to_double())
   fields["count"] = Json::number(self.count.to_double())
@@ -65,7 +65,7 @@ pub(all) struct ProfilerFunctionCoverage {
 pub fn ProfilerFunctionCoverage::to_json(
   self : ProfilerFunctionCoverage,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["functionName"] = Json::string(self.function_name)
   fields["ranges"] = Json::array(self.ranges.map(item => item.to_json()))
   fields["isBlockCoverage"] = Json::boolean(self.is_block_coverage)
@@ -117,7 +117,7 @@ pub(all) struct ProfilerPositionTickInfo {
 pub fn ProfilerPositionTickInfo::to_json(
   self : ProfilerPositionTickInfo,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["line"] = Json::number(self.line.to_double())
   fields["ticks"] = Json::number(self.ticks.to_double())
   Json::object(fields)
@@ -159,7 +159,7 @@ pub(all) struct ProfilerProfile {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn ProfilerProfile::to_json(self : ProfilerProfile) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodes"] = Json::array(self.nodes.map(item => item.to_json()))
   fields["startTime"] = Json::number(self.start_time)
   fields["endTime"] = Json::number(self.end_time)
@@ -241,7 +241,7 @@ pub(all) struct ProfilerProfileNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn ProfilerProfileNode::to_json(self : ProfilerProfileNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::number(self.id.to_double())
   fields["callFrame"] = self.call_frame.to_json()
   if self.hit_count is Some(value) {
@@ -320,7 +320,7 @@ pub(all) struct ProfilerScriptCoverage {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn ProfilerScriptCoverage::to_json(self : ProfilerScriptCoverage) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["functions"] = Json::array(self.functions.map(item => item.to_json()))
@@ -465,7 +465,7 @@ pub(all) struct ProfilerSetSamplingIntervalParams {
 pub fn ProfilerSetSamplingIntervalParams::to_json(
   self : ProfilerSetSamplingIntervalParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["interval"] = Json::number(self.interval.to_double())
   Json::object(fields)
 }
@@ -536,7 +536,7 @@ pub(all) struct ProfilerStartPreciseCoverageParams {
 pub fn ProfilerStartPreciseCoverageParams::to_json(
   self : ProfilerStartPreciseCoverageParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.call_count is Some(value) {
     fields["callCount"] = Json::boolean(value)
   }
@@ -772,7 +772,7 @@ pub(all) struct ProfilerConsoleProfileFinishedEventParams {
 pub fn ProfilerConsoleProfileFinishedEventParams::to_json(
   self : ProfilerConsoleProfileFinishedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["location"] = self.location.to_json()
   fields["profile"] = self.profile.to_json()
@@ -848,7 +848,7 @@ pub(all) struct ProfilerConsoleProfileStartedEventParams {
 pub fn ProfilerConsoleProfileStartedEventParams::to_json(
   self : ProfilerConsoleProfileStartedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["location"] = self.location.to_json()
   if self.title is Some(value) {
@@ -920,7 +920,7 @@ pub(all) struct ProfilerPreciseCoverageDeltaUpdateEventParams {
 pub fn ProfilerPreciseCoverageDeltaUpdateEventParams::to_json(
   self : ProfilerPreciseCoverageDeltaUpdateEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timestamp"] = Json::number(self.timestamp)
   fields["occasion"] = Json::string(self.occasion)
   fields["result"] = Json::array(self.result.map(item => item.to_json()))

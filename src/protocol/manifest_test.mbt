@@ -338,7 +338,11 @@ test "schema-aware command builder rejects invalid params" {
     fail("expected invalid expression type")
   }
   let empty_params : Result[@protocol.CdpCommandMessage, Error] = try_result_protocol_manifest_test(() => {
-      @protocol.cdp_schema_command(id=6, method_name="Page.navigate", params={})
+      @protocol.cdp_schema_command(
+        id=6,
+        method_name="Page.navigate",
+        params=Json::empty_object(),
+      )
     },
   )
   guard empty_params
@@ -607,7 +611,12 @@ test "protocol schema errors expose stable diagnostic paths" {
 ///|
 test "remote schema command lookup rejects malformed schemas" {
   assert_true(!@protocol.protocol_remote_has_command([], "Runtime.evaluate"))
-  assert_true(!@protocol.protocol_remote_has_command({}, "Runtime.evaluate"))
+  assert_true(
+    !@protocol.protocol_remote_has_command(
+      Json::empty_object(),
+      "Runtime.evaluate",
+    ),
+  )
   assert_true(
     !@protocol.protocol_remote_has_command(
       { "domains": [[], { "domain": "Runtime", "commands": [] }] },

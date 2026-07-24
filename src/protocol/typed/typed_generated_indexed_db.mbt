@@ -21,7 +21,7 @@ pub(all) struct IndexedDBDatabaseWithObjectStores {
 pub fn IndexedDBDatabaseWithObjectStores::to_json(
   self : IndexedDBDatabaseWithObjectStores,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["version"] = Json::number(self.version)
   fields["objectStores"] = Json::array(
@@ -70,7 +70,7 @@ pub(all) struct IndexedDBDataEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IndexedDBDataEntry::to_json(self : IndexedDBDataEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = self.key.to_json()
   fields["primaryKey"] = self.primary_key.to_json()
   fields["value"] = self.value.to_json()
@@ -120,7 +120,7 @@ pub(all) struct IndexedDBKey {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IndexedDBKey::to_json(self : IndexedDBKey) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.number is Some(value) {
     fields["number"] = Json::number(value)
@@ -182,7 +182,7 @@ pub(all) struct IndexedDBKeyPath {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IndexedDBKeyPath::to_json(self : IndexedDBKeyPath) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.string is Some(value) {
     fields["string"] = Json::string(value)
@@ -237,7 +237,7 @@ pub(all) struct IndexedDBKeyRange {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IndexedDBKeyRange::to_json(self : IndexedDBKeyRange) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.lower is Some(value) {
     fields["lower"] = value.to_json()
   }
@@ -292,7 +292,7 @@ pub(all) struct IndexedDBObjectStore {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IndexedDBObjectStore::to_json(self : IndexedDBObjectStore) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["keyPath"] = self.key_path.to_json()
   fields["autoIncrement"] = Json::boolean(self.auto_increment)
@@ -348,7 +348,7 @@ pub(all) struct IndexedDBObjectStoreIndex {
 pub fn IndexedDBObjectStoreIndex::to_json(
   self : IndexedDBObjectStoreIndex,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["keyPath"] = self.key_path.to_json()
   fields["unique"] = Json::boolean(self.unique)
@@ -400,7 +400,7 @@ pub(all) struct IndexedDBClearObjectStoreParams {
 pub fn IndexedDBClearObjectStoreParams::to_json(
   self : IndexedDBClearObjectStoreParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -464,7 +464,7 @@ pub(all) struct IndexedDBDeleteDatabaseParams {
 pub fn IndexedDBDeleteDatabaseParams::to_json(
   self : IndexedDBDeleteDatabaseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -525,7 +525,7 @@ pub(all) struct IndexedDBDeleteObjectStoreEntriesParams {
 pub fn IndexedDBDeleteObjectStoreEntriesParams::to_json(
   self : IndexedDBDeleteObjectStoreEntriesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -631,7 +631,7 @@ pub(all) struct IndexedDBGetMetadataParams {
 pub fn IndexedDBGetMetadataParams::to_json(
   self : IndexedDBGetMetadataParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -735,7 +735,7 @@ pub(all) struct IndexedDBRequestDataParams {
 pub fn IndexedDBRequestDataParams::to_json(
   self : IndexedDBRequestDataParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -845,7 +845,7 @@ pub(all) struct IndexedDBRequestDatabaseParams {
 pub fn IndexedDBRequestDatabaseParams::to_json(
   self : IndexedDBRequestDatabaseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }
@@ -940,7 +940,7 @@ pub(all) struct IndexedDBRequestDatabaseNamesParams {
 pub fn IndexedDBRequestDatabaseNamesParams::to_json(
   self : IndexedDBRequestDatabaseNamesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.security_origin is Some(value) {
     fields["securityOrigin"] = Json::string(value)
   }

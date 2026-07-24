@@ -18,7 +18,7 @@ pub(all) struct OverlayBoxStyle {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn OverlayBoxStyle::to_json(self : OverlayBoxStyle) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.fill_color is Some(value) {
     fields["fillColor"] = value.to_json()
   }
@@ -103,7 +103,7 @@ pub(all) struct OverlayContainerQueryContainerHighlightConfig {
 pub fn OverlayContainerQueryContainerHighlightConfig::to_json(
   self : OverlayContainerQueryContainerHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.container_border is Some(value) {
     fields["containerBorder"] = value.to_json()
   }
@@ -154,7 +154,7 @@ pub(all) struct OverlayContainerQueryHighlightConfig {
 pub fn OverlayContainerQueryHighlightConfig::to_json(
   self : OverlayContainerQueryHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["containerQueryContainerHighlightConfig"] = self.container_query_container_highlight_config.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -243,7 +243,7 @@ pub(all) struct OverlayFlexContainerHighlightConfig {
 pub fn OverlayFlexContainerHighlightConfig::to_json(
   self : OverlayFlexContainerHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.container_border is Some(value) {
     fields["containerBorder"] = value.to_json()
   }
@@ -339,7 +339,7 @@ pub(all) struct OverlayFlexItemHighlightConfig {
 pub fn OverlayFlexItemHighlightConfig::to_json(
   self : OverlayFlexItemHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.base_size_box is Some(value) {
     fields["baseSizeBox"] = value.to_json()
   }
@@ -397,7 +397,7 @@ pub(all) struct OverlayFlexNodeHighlightConfig {
 pub fn OverlayFlexNodeHighlightConfig::to_json(
   self : OverlayFlexNodeHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["flexContainerHighlightConfig"] = self.flex_container_highlight_config.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -460,7 +460,7 @@ pub(all) struct OverlayGridHighlightConfig {
 pub fn OverlayGridHighlightConfig::to_json(
   self : OverlayGridHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.show_grid_extension_lines is Some(value) {
     fields["showGridExtensionLines"] = Json::boolean(value)
   }
@@ -628,7 +628,7 @@ pub(all) struct OverlayGridNodeHighlightConfig {
 pub fn OverlayGridNodeHighlightConfig::to_json(
   self : OverlayGridNodeHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["gridHighlightConfig"] = self.grid_highlight_config.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -688,7 +688,7 @@ pub(all) struct OverlayHighlightConfig {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn OverlayHighlightConfig::to_json(self : OverlayHighlightConfig) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.show_info is Some(value) {
     fields["showInfo"] = Json::boolean(value)
   }
@@ -855,7 +855,7 @@ pub(all) struct OverlayHingeConfig {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn OverlayHingeConfig::to_json(self : OverlayHingeConfig) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["rect"] = self.rect.to_json()
   if self.content_color is Some(value) {
     fields["contentColor"] = value.to_json()
@@ -908,7 +908,7 @@ pub(all) struct OverlayInspectedElementAnchorConfig {
 pub fn OverlayInspectedElementAnchorConfig::to_json(
   self : OverlayInspectedElementAnchorConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -993,7 +993,7 @@ pub(all) struct OverlayIsolatedElementHighlightConfig {
 pub fn OverlayIsolatedElementHighlightConfig::to_json(
   self : OverlayIsolatedElementHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isolationModeHighlightConfig"] = self.isolation_mode_highlight_config.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -1039,7 +1039,7 @@ pub(all) struct OverlayIsolationModeHighlightConfig {
 pub fn OverlayIsolationModeHighlightConfig::to_json(
   self : OverlayIsolationModeHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.resizer_color is Some(value) {
     fields["resizerColor"] = value.to_json()
   }
@@ -1096,7 +1096,7 @@ pub(all) struct OverlayLineStyle {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn OverlayLineStyle::to_json(self : OverlayLineStyle) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.color is Some(value) {
     fields["color"] = value.to_json()
   }
@@ -1146,7 +1146,7 @@ pub(all) struct OverlayScrollSnapContainerHighlightConfig {
 pub fn OverlayScrollSnapContainerHighlightConfig::to_json(
   self : OverlayScrollSnapContainerHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.snapport_border is Some(value) {
     fields["snapportBorder"] = value.to_json()
   }
@@ -1213,7 +1213,7 @@ pub(all) struct OverlayScrollSnapHighlightConfig {
 pub fn OverlayScrollSnapHighlightConfig::to_json(
   self : OverlayScrollSnapHighlightConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scrollSnapContainerHighlightConfig"] = self.scroll_snap_container_highlight_config.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -1260,7 +1260,7 @@ pub(all) struct OverlaySourceOrderConfig {
 pub fn OverlaySourceOrderConfig::to_json(
   self : OverlaySourceOrderConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentOutlineColor"] = self.parent_outline_color.to_json()
   fields["childOutlineColor"] = self.child_outline_color.to_json()
   Json::object(fields)
@@ -1306,7 +1306,7 @@ pub(all) struct OverlayWindowControlsOverlayConfig {
 pub fn OverlayWindowControlsOverlayConfig::to_json(
   self : OverlayWindowControlsOverlayConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["showCSS"] = Json::boolean(self.show_css)
   fields["selectedPlatform"] = Json::string(self.selected_platform)
   fields["themeColor"] = Json::string(self.theme_color)
@@ -1388,7 +1388,7 @@ pub(all) struct OverlayGetGridHighlightObjectsForTestParams {
 pub fn OverlayGetGridHighlightObjectsForTestParams::to_json(
   self : OverlayGetGridHighlightObjectsForTestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeIds"] = Json::array(self.node_ids.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -1474,7 +1474,7 @@ pub(all) struct OverlayGetHighlightObjectForTestParams {
 pub fn OverlayGetHighlightObjectForTestParams::to_json(
   self : OverlayGetHighlightObjectForTestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   if self.include_distance is Some(value) {
     fields["includeDistance"] = Json::boolean(value)
@@ -1568,7 +1568,7 @@ pub(all) struct OverlayGetSourceOrderHighlightObjectForTestParams {
 pub fn OverlayGetSourceOrderHighlightObjectForTestParams::to_json(
   self : OverlayGetSourceOrderHighlightObjectForTestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -1674,7 +1674,7 @@ pub(all) struct OverlayHighlightFrameParams {
 pub fn OverlayHighlightFrameParams::to_json(
   self : OverlayHighlightFrameParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   if self.content_color is Some(value) {
     fields["contentColor"] = value.to_json()
@@ -1731,7 +1731,7 @@ pub(all) struct OverlayHighlightNodeParams {
 pub fn OverlayHighlightNodeParams::to_json(
   self : OverlayHighlightNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["highlightConfig"] = self.highlight_config.to_json()
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
@@ -1792,7 +1792,7 @@ pub(all) struct OverlayHighlightQuadParams {
 pub fn OverlayHighlightQuadParams::to_json(
   self : OverlayHighlightQuadParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["quad"] = self.quad.to_json()
   if self.color is Some(value) {
     fields["color"] = value.to_json()
@@ -1850,7 +1850,7 @@ pub(all) struct OverlayHighlightRectParams {
 pub fn OverlayHighlightRectParams::to_json(
   self : OverlayHighlightRectParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x.to_double())
   fields["y"] = Json::number(self.y.to_double())
   fields["width"] = Json::number(self.width.to_double())
@@ -1909,7 +1909,7 @@ pub(all) struct OverlayHighlightSourceOrderParams {
 pub fn OverlayHighlightSourceOrderParams::to_json(
   self : OverlayHighlightSourceOrderParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sourceOrderConfig"] = self.source_order_config.to_json()
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
@@ -1970,7 +1970,7 @@ pub(all) struct OverlaySetInspectModeParams {
 pub fn OverlaySetInspectModeParams::to_json(
   self : OverlaySetInspectModeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["mode"] = self.mode.to_json()
   if self.highlight_config is Some(value) {
     fields["highlightConfig"] = value.to_json()
@@ -2020,7 +2020,7 @@ pub(all) struct OverlaySetPausedInDebuggerMessageParams {
 pub fn OverlaySetPausedInDebuggerMessageParams::to_json(
   self : OverlaySetPausedInDebuggerMessageParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.message is Some(value) {
     fields["message"] = Json::string(value)
   }
@@ -2073,7 +2073,7 @@ pub(all) struct OverlaySetShowAdHighlightsParams {
 pub fn OverlaySetShowAdHighlightsParams::to_json(
   self : OverlaySetShowAdHighlightsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2126,7 +2126,7 @@ pub(all) struct OverlaySetShowContainerQueryOverlaysParams {
 pub fn OverlaySetShowContainerQueryOverlaysParams::to_json(
   self : OverlaySetShowContainerQueryOverlaysParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["containerQueryHighlightConfigs"] = Json::array(
     self.container_query_highlight_configs.map(item => item.to_json()),
   )
@@ -2179,7 +2179,7 @@ pub(all) struct OverlaySetShowDebugBordersParams {
 pub fn OverlaySetShowDebugBordersParams::to_json(
   self : OverlaySetShowDebugBordersParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2230,7 +2230,7 @@ pub(all) struct OverlaySetShowFlexOverlaysParams {
 pub fn OverlaySetShowFlexOverlaysParams::to_json(
   self : OverlaySetShowFlexOverlaysParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["flexNodeHighlightConfigs"] = Json::array(
     self.flex_node_highlight_configs.map(item => item.to_json()),
   )
@@ -2283,7 +2283,7 @@ pub(all) struct OverlaySetShowFPSCounterParams {
 pub fn OverlaySetShowFPSCounterParams::to_json(
   self : OverlaySetShowFPSCounterParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2330,7 +2330,7 @@ pub(all) struct OverlaySetShowGridOverlaysParams {
 pub fn OverlaySetShowGridOverlaysParams::to_json(
   self : OverlaySetShowGridOverlaysParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["gridNodeHighlightConfigs"] = Json::array(
     self.grid_node_highlight_configs.map(item => item.to_json()),
   )
@@ -2383,7 +2383,7 @@ pub(all) struct OverlaySetShowHingeParams {
 pub fn OverlaySetShowHingeParams::to_json(
   self : OverlaySetShowHingeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.hinge_config is Some(value) {
     fields["hingeConfig"] = value.to_json()
   }
@@ -2432,7 +2432,7 @@ pub(all) struct OverlaySetShowHitTestBordersParams {
 pub fn OverlaySetShowHitTestBordersParams::to_json(
   self : OverlaySetShowHitTestBordersParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2483,7 +2483,7 @@ pub(all) struct OverlaySetShowInspectedElementAnchorParams {
 pub fn OverlaySetShowInspectedElementAnchorParams::to_json(
   self : OverlaySetShowInspectedElementAnchorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["inspectedElementAnchorConfig"] = self.inspected_element_anchor_config.to_json()
   Json::object(fields)
 }
@@ -2536,7 +2536,7 @@ pub(all) struct OverlaySetShowIsolatedElementsParams {
 pub fn OverlaySetShowIsolatedElementsParams::to_json(
   self : OverlaySetShowIsolatedElementsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isolatedElementHighlightConfigs"] = Json::array(
     self.isolated_element_highlight_configs.map(item => item.to_json()),
   )
@@ -2589,7 +2589,7 @@ pub(all) struct OverlaySetShowLayoutShiftRegionsParams {
 pub fn OverlaySetShowLayoutShiftRegionsParams::to_json(
   self : OverlaySetShowLayoutShiftRegionsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["result"] = Json::boolean(self.result)
   Json::object(fields)
 }
@@ -2640,7 +2640,7 @@ pub(all) struct OverlaySetShowPaintRectsParams {
 pub fn OverlaySetShowPaintRectsParams::to_json(
   self : OverlaySetShowPaintRectsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["result"] = Json::boolean(self.result)
   Json::object(fields)
 }
@@ -2691,7 +2691,7 @@ pub(all) struct OverlaySetShowScrollBottleneckRectsParams {
 pub fn OverlaySetShowScrollBottleneckRectsParams::to_json(
   self : OverlaySetShowScrollBottleneckRectsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2742,7 +2742,7 @@ pub(all) struct OverlaySetShowScrollSnapOverlaysParams {
 pub fn OverlaySetShowScrollSnapOverlaysParams::to_json(
   self : OverlaySetShowScrollSnapOverlaysParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scrollSnapHighlightConfigs"] = Json::array(
     self.scroll_snap_highlight_configs.map(item => item.to_json()),
   )
@@ -2795,7 +2795,7 @@ pub(all) struct OverlaySetShowViewportSizeOnResizeParams {
 pub fn OverlaySetShowViewportSizeOnResizeParams::to_json(
   self : OverlaySetShowViewportSizeOnResizeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2846,7 +2846,7 @@ pub(all) struct OverlaySetShowWebVitalsParams {
 pub fn OverlaySetShowWebVitalsParams::to_json(
   self : OverlaySetShowWebVitalsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["show"] = Json::boolean(self.show)
   Json::object(fields)
 }
@@ -2893,7 +2893,7 @@ pub(all) struct OverlaySetShowWindowControlsOverlayParams {
 pub fn OverlaySetShowWindowControlsOverlayParams::to_json(
   self : OverlaySetShowWindowControlsOverlayParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.window_controls_overlay_config is Some(value) {
     fields["windowControlsOverlayConfig"] = value.to_json()
   }
@@ -2946,7 +2946,7 @@ pub(all) struct OverlayInspectedElementWindowRestoredEventParams {
 pub fn OverlayInspectedElementWindowRestoredEventParams::to_json(
   self : OverlayInspectedElementWindowRestoredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["backendNodeId"] = self.backend_node_id.to_json()
   Json::object(fields)
 }
@@ -3032,7 +3032,7 @@ pub(all) struct OverlayInspectNodeRequestedEventParams {
 pub fn OverlayInspectNodeRequestedEventParams::to_json(
   self : OverlayInspectNodeRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["backendNodeId"] = self.backend_node_id.to_json()
   Json::object(fields)
 }
@@ -3096,7 +3096,7 @@ pub(all) struct OverlayInspectPanelShowRequestedEventParams {
 pub fn OverlayInspectPanelShowRequestedEventParams::to_json(
   self : OverlayInspectPanelShowRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["backendNodeId"] = self.backend_node_id.to_json()
   Json::object(fields)
 }
@@ -3160,7 +3160,7 @@ pub(all) struct OverlayNodeHighlightRequestedEventParams {
 pub fn OverlayNodeHighlightRequestedEventParams::to_json(
   self : OverlayNodeHighlightRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3224,7 +3224,7 @@ pub(all) struct OverlayScreenshotRequestedEventParams {
 pub fn OverlayScreenshotRequestedEventParams::to_json(
   self : OverlayScreenshotRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["viewport"] = self.viewport.to_json()
   Json::object(fields)
 }

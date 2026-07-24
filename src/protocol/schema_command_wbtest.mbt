@@ -6,6 +6,8 @@ test "schema command private helpers cover fallback type cases" {
   assert_true(json_matches_protocol_type(true, "Runtime", "MissingType"))
   assert_true(json_matches_protocol_kind(true, "future-kind"))
   assert_true(!remote_domain_has_command({ "commands": [false] }, "evaluate"))
-  assert_true(!remote_domain_has_command({ "commands": {} }, "evaluate"))
+  assert_true(
+    !remote_domain_has_command({ "commands": Json::empty_object() }, "evaluate"),
+  )
   assert_true(!json_is_integer("1"))
 }

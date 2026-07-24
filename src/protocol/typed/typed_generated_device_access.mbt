@@ -54,7 +54,7 @@ pub(all) struct DeviceAccessPromptDevice {
 pub fn DeviceAccessPromptDevice::to_json(
   self : DeviceAccessPromptDevice,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   fields["name"] = Json::string(self.name)
   Json::object(fields)
@@ -130,7 +130,7 @@ pub(all) struct DeviceAccessCancelPromptParams {
 pub fn DeviceAccessCancelPromptParams::to_json(
   self : DeviceAccessCancelPromptParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   Json::object(fields)
 }
@@ -222,7 +222,7 @@ pub(all) struct DeviceAccessSelectPromptParams {
 pub fn DeviceAccessSelectPromptParams::to_json(
   self : DeviceAccessSelectPromptParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   fields["deviceId"] = self.device_id.to_json()
   Json::object(fields)
@@ -271,7 +271,7 @@ pub(all) struct DeviceAccessDeviceRequestPromptedEventParams {
 pub fn DeviceAccessDeviceRequestPromptedEventParams::to_json(
   self : DeviceAccessDeviceRequestPromptedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   fields["devices"] = Json::array(self.devices.map(item => item.to_json()))
   Json::object(fields)

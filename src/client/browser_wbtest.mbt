@@ -77,7 +77,10 @@ test "browser response helpers classify result shapes" {
     error: None,
     session_id: None,
   }
-  json_inspect(cdp_response_result_json(empty_response), content={})
+  json_inspect(
+    cdp_response_result_json(empty_response),
+    content=Json::empty_object(),
+  )
   let missing_result : Result[Map[String, Json], Error] = try_result_client_browser_wbtest(() => {
       response_result(empty_response)
     },
@@ -222,7 +225,7 @@ async test "browser target helpers send schema commands" {
 ///|
 test "browser target info list parser rejects invalid target list shape" {
   let result : Result[Array[CdpTargetInfo], Error] = try_result_client_browser_wbtest(() => {
-      parse_target_infos({ "targetInfos": {} })
+      parse_target_infos({ "targetInfos": Json::empty_object() })
     },
   )
   guard result is Err(BrowserError::InvalidField("targetInfos")) else {

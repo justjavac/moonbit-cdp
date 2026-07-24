@@ -19,7 +19,7 @@ pub(all) struct InputDragData {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn InputDragData::to_json(self : InputDragData) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["items"] = Json::array(self.items.map(item => item.to_json()))
   if self.files is Some(value) {
     fields["files"] = Json::array(value.map(item => Json::string(item)))
@@ -81,7 +81,7 @@ pub(all) struct InputDragDataItem {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn InputDragDataItem::to_json(self : InputDragDataItem) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["mimeType"] = Json::string(self.mime_type)
   fields["data"] = Json::string(self.data)
   if self.title is Some(value) {
@@ -239,7 +239,7 @@ pub(all) struct InputTouchPoint {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn InputTouchPoint::to_json(self : InputTouchPoint) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   if self.radius_x is Some(value) {
@@ -345,7 +345,7 @@ pub(all) struct InputDispatchDragEventParams {
 pub fn InputDispatchDragEventParams::to_json(
   self : InputDispatchDragEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
@@ -412,7 +412,7 @@ pub(all) struct InputDispatchKeyEventParams {
 pub fn InputDispatchKeyEventParams::to_json(
   self : InputDispatchKeyEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.modifiers is Some(value) {
     fields["modifiers"] = Json::number(value.to_double())
@@ -516,7 +516,7 @@ pub(all) struct InputDispatchMouseEventParams {
 pub fn InputDispatchMouseEventParams::to_json(
   self : InputDispatchMouseEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
@@ -607,7 +607,7 @@ pub(all) struct InputDispatchTouchEventParams {
 pub fn InputDispatchTouchEventParams::to_json(
   self : InputDispatchTouchEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["touchPoints"] = Json::array(
     self.touch_points.map(item => item.to_json()),
@@ -671,7 +671,7 @@ pub(all) struct InputEmulateTouchFromMouseEventParams {
 pub fn InputEmulateTouchFromMouseEventParams::to_json(
   self : InputEmulateTouchFromMouseEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["x"] = Json::number(self.x.to_double())
   fields["y"] = Json::number(self.y.to_double())
@@ -744,7 +744,7 @@ pub(all) struct InputImeSetCompositionParams {
 pub fn InputImeSetCompositionParams::to_json(
   self : InputImeSetCompositionParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   fields["selectionStart"] = Json::number(self.selection_start.to_double())
   fields["selectionEnd"] = Json::number(self.selection_end.to_double())
@@ -797,7 +797,7 @@ pub(all) struct InputInsertTextParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn InputInsertTextParams::to_json(self : InputInsertTextParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   Json::object(fields)
 }
@@ -844,7 +844,7 @@ pub(all) struct InputSetIgnoreInputEventsParams {
 pub fn InputSetIgnoreInputEventsParams::to_json(
   self : InputSetIgnoreInputEventsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ignore"] = Json::boolean(self.ignore)
   Json::object(fields)
 }
@@ -895,7 +895,7 @@ pub(all) struct InputSetInterceptDragsParams {
 pub fn InputSetInterceptDragsParams::to_json(
   self : InputSetInterceptDragsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -946,7 +946,7 @@ pub(all) struct InputSynthesizePinchGestureParams {
 pub fn InputSynthesizePinchGestureParams::to_json(
   self : InputSynthesizePinchGestureParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   fields["scaleFactor"] = Json::number(self.scale_factor)
@@ -1016,7 +1016,7 @@ pub(all) struct InputSynthesizeScrollGestureParams {
 pub fn InputSynthesizeScrollGestureParams::to_json(
   self : InputSynthesizeScrollGestureParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   if self.x_distance is Some(value) {
@@ -1102,7 +1102,7 @@ pub(all) struct InputSynthesizeTapGestureParams {
 pub fn InputSynthesizeTapGestureParams::to_json(
   self : InputSynthesizeTapGestureParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   if self.duration is Some(value) {
@@ -1163,7 +1163,7 @@ pub(all) struct InputDragInterceptedEventParams {
 pub fn InputDragInterceptedEventParams::to_json(
   self : InputDragInterceptedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["data"] = self.data.to_json()
   Json::object(fields)
 }

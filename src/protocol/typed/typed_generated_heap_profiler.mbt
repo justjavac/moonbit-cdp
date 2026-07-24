@@ -56,7 +56,7 @@ pub(all) struct HeapProfilerSamplingHeapProfile {
 pub fn HeapProfilerSamplingHeapProfile::to_json(
   self : HeapProfilerSamplingHeapProfile,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["head"] = self.head.to_json()
   fields["samples"] = Json::array(self.samples.map(item => item.to_json()))
   Json::object(fields)
@@ -106,7 +106,7 @@ pub(all) struct HeapProfilerSamplingHeapProfileNode {
 pub fn HeapProfilerSamplingHeapProfileNode::to_json(
   self : HeapProfilerSamplingHeapProfileNode,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["callFrame"] = self.call_frame.to_json()
   fields["selfSize"] = Json::number(self.self_size)
   fields["id"] = Json::number(self.id.to_double())
@@ -159,7 +159,7 @@ pub(all) struct HeapProfilerSamplingHeapProfileSample {
 pub fn HeapProfilerSamplingHeapProfileSample::to_json(
   self : HeapProfilerSamplingHeapProfileSample,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["size"] = Json::number(self.size)
   fields["nodeId"] = Json::number(self.node_id.to_double())
   fields["ordinal"] = Json::number(self.ordinal)
@@ -201,7 +201,7 @@ pub(all) struct HeapProfilerAddInspectedHeapObjectParams {
 pub fn HeapProfilerAddInspectedHeapObjectParams::to_json(
   self : HeapProfilerAddInspectedHeapObjectParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["heapObjectId"] = self.heap_object_id.to_json()
   Json::object(fields)
 }
@@ -318,7 +318,7 @@ pub(all) struct HeapProfilerGetHeapObjectIdParams {
 pub fn HeapProfilerGetHeapObjectIdParams::to_json(
   self : HeapProfilerGetHeapObjectIdParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   Json::object(fields)
 }
@@ -405,7 +405,7 @@ pub(all) struct HeapProfilerGetObjectByHeapObjectIdParams {
 pub fn HeapProfilerGetObjectByHeapObjectIdParams::to_json(
   self : HeapProfilerGetObjectByHeapObjectIdParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   if self.object_group is Some(value) {
     fields["objectGroup"] = Json::string(value)
@@ -554,7 +554,7 @@ pub(all) struct HeapProfilerStartSamplingParams {
 pub fn HeapProfilerStartSamplingParams::to_json(
   self : HeapProfilerStartSamplingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.sampling_interval is Some(value) {
     fields["samplingInterval"] = Json::number(value)
   }
@@ -616,7 +616,7 @@ pub(all) struct HeapProfilerStartTrackingHeapObjectsParams {
 pub fn HeapProfilerStartTrackingHeapObjectsParams::to_json(
   self : HeapProfilerStartTrackingHeapObjectsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.track_allocations is Some(value) {
     fields["trackAllocations"] = Json::boolean(value)
   }
@@ -729,7 +729,7 @@ pub(all) struct HeapProfilerStopTrackingHeapObjectsParams {
 pub fn HeapProfilerStopTrackingHeapObjectsParams::to_json(
   self : HeapProfilerStopTrackingHeapObjectsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.report_progress is Some(value) {
     fields["reportProgress"] = Json::boolean(value)
   }
@@ -794,7 +794,7 @@ pub(all) struct HeapProfilerTakeHeapSnapshotParams {
 pub fn HeapProfilerTakeHeapSnapshotParams::to_json(
   self : HeapProfilerTakeHeapSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.report_progress is Some(value) {
     fields["reportProgress"] = Json::boolean(value)
   }
@@ -856,7 +856,7 @@ pub(all) struct HeapProfilerAddHeapSnapshotChunkEventParams {
 pub fn HeapProfilerAddHeapSnapshotChunkEventParams::to_json(
   self : HeapProfilerAddHeapSnapshotChunkEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["chunk"] = Json::string(self.chunk)
   Json::object(fields)
 }
@@ -916,7 +916,7 @@ pub(all) struct HeapProfilerHeapStatsUpdateEventParams {
 pub fn HeapProfilerHeapStatsUpdateEventParams::to_json(
   self : HeapProfilerHeapStatsUpdateEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["statsUpdate"] = Json::array(
     self.stats_update.map(item => Json::number(item.to_double())),
   )
@@ -988,7 +988,7 @@ pub(all) struct HeapProfilerLastSeenObjectIdEventParams {
 pub fn HeapProfilerLastSeenObjectIdEventParams::to_json(
   self : HeapProfilerLastSeenObjectIdEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["lastSeenObjectId"] = Json::number(
     self.last_seen_object_id.to_double(),
   )
@@ -1058,7 +1058,7 @@ pub(all) struct HeapProfilerReportHeapSnapshotProgressEventParams {
 pub fn HeapProfilerReportHeapSnapshotProgressEventParams::to_json(
   self : HeapProfilerReportHeapSnapshotProgressEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["done"] = Json::number(self.done.to_double())
   fields["total"] = Json::number(self.total.to_double())
   if self.finished is Some(value) {

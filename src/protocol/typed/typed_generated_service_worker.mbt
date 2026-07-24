@@ -60,7 +60,7 @@ pub(all) struct ServiceWorkerServiceWorkerErrorMessage {
 pub fn ServiceWorkerServiceWorkerErrorMessage::to_json(
   self : ServiceWorkerServiceWorkerErrorMessage,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["errorMessage"] = Json::string(self.error_message)
   fields["registrationId"] = self.registration_id.to_json()
   fields["versionId"] = Json::string(self.version_id)
@@ -122,7 +122,7 @@ pub(all) struct ServiceWorkerServiceWorkerRegistration {
 pub fn ServiceWorkerServiceWorkerRegistration::to_json(
   self : ServiceWorkerServiceWorkerRegistration,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["registrationId"] = self.registration_id.to_json()
   fields["scopeURL"] = Json::string(self.scope_url)
   fields["isDeleted"] = Json::boolean(self.is_deleted)
@@ -175,7 +175,7 @@ pub(all) struct ServiceWorkerServiceWorkerVersion {
 pub fn ServiceWorkerServiceWorkerVersion::to_json(
   self : ServiceWorkerServiceWorkerVersion,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["versionId"] = Json::string(self.version_id)
   fields["registrationId"] = self.registration_id.to_json()
   fields["scriptURL"] = Json::string(self.script_url)
@@ -342,7 +342,7 @@ pub(all) struct ServiceWorkerDeliverPushMessageParams {
 pub fn ServiceWorkerDeliverPushMessageParams::to_json(
   self : ServiceWorkerDeliverPushMessageParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["registrationId"] = self.registration_id.to_json()
   fields["data"] = Json::string(self.data)
@@ -419,7 +419,7 @@ pub(all) struct ServiceWorkerDispatchPeriodicSyncEventParams {
 pub fn ServiceWorkerDispatchPeriodicSyncEventParams::to_json(
   self : ServiceWorkerDispatchPeriodicSyncEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["registrationId"] = self.registration_id.to_json()
   fields["tag"] = Json::string(self.tag)
@@ -475,7 +475,7 @@ pub(all) struct ServiceWorkerDispatchSyncEventParams {
 pub fn ServiceWorkerDispatchSyncEventParams::to_json(
   self : ServiceWorkerDispatchSyncEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["registrationId"] = self.registration_id.to_json()
   fields["tag"] = Json::string(self.tag)
@@ -551,7 +551,7 @@ pub(all) struct ServiceWorkerSetForceUpdateOnPageLoadParams {
 pub fn ServiceWorkerSetForceUpdateOnPageLoadParams::to_json(
   self : ServiceWorkerSetForceUpdateOnPageLoadParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["forceUpdateOnPageLoad"] = Json::boolean(
     self.force_update_on_page_load,
   )
@@ -604,7 +604,7 @@ pub(all) struct ServiceWorkerSkipWaitingParams {
 pub fn ServiceWorkerSkipWaitingParams::to_json(
   self : ServiceWorkerSkipWaitingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scopeURL"] = Json::string(self.scope_url)
   Json::object(fields)
 }
@@ -651,7 +651,7 @@ pub(all) struct ServiceWorkerStartWorkerParams {
 pub fn ServiceWorkerStartWorkerParams::to_json(
   self : ServiceWorkerStartWorkerParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scopeURL"] = Json::string(self.scope_url)
   Json::object(fields)
 }
@@ -720,7 +720,7 @@ pub(all) struct ServiceWorkerStopWorkerParams {
 pub fn ServiceWorkerStopWorkerParams::to_json(
   self : ServiceWorkerStopWorkerParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["versionId"] = Json::string(self.version_id)
   Json::object(fields)
 }
@@ -767,7 +767,7 @@ pub(all) struct ServiceWorkerUnregisterParams {
 pub fn ServiceWorkerUnregisterParams::to_json(
   self : ServiceWorkerUnregisterParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scopeURL"] = Json::string(self.scope_url)
   Json::object(fields)
 }
@@ -814,7 +814,7 @@ pub(all) struct ServiceWorkerUpdateRegistrationParams {
 pub fn ServiceWorkerUpdateRegistrationParams::to_json(
   self : ServiceWorkerUpdateRegistrationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scopeURL"] = Json::string(self.scope_url)
   Json::object(fields)
 }
@@ -865,7 +865,7 @@ pub(all) struct ServiceWorkerWorkerErrorReportedEventParams {
 pub fn ServiceWorkerWorkerErrorReportedEventParams::to_json(
   self : ServiceWorkerWorkerErrorReportedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["errorMessage"] = self.error_message.to_json()
   Json::object(fields)
 }
@@ -929,7 +929,7 @@ pub(all) struct ServiceWorkerWorkerRegistrationUpdatedEventParams {
 pub fn ServiceWorkerWorkerRegistrationUpdatedEventParams::to_json(
   self : ServiceWorkerWorkerRegistrationUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["registrations"] = Json::array(
     self.registrations.map(item => item.to_json()),
   )
@@ -1001,7 +1001,7 @@ pub(all) struct ServiceWorkerWorkerVersionUpdatedEventParams {
 pub fn ServiceWorkerWorkerVersionUpdatedEventParams::to_json(
   self : ServiceWorkerWorkerVersionUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["versions"] = Json::array(self.versions.map(item => item.to_json()))
   Json::object(fields)
 }

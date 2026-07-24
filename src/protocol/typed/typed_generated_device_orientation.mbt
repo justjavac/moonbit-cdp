@@ -46,7 +46,7 @@ pub(all) struct DeviceOrientationSetDeviceOrientationOverrideParams {
 pub fn DeviceOrientationSetDeviceOrientationOverrideParams::to_json(
   self : DeviceOrientationSetDeviceOrientationOverrideParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["alpha"] = Json::number(self.alpha)
   fields["beta"] = Json::number(self.beta)
   fields["gamma"] = Json::number(self.gamma)

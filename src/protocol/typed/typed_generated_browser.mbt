@@ -21,7 +21,7 @@ pub(all) struct BrowserBounds {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn BrowserBounds::to_json(self : BrowserBounds) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.left is Some(value) {
     fields["left"] = Json::number(value.to_double())
   }
@@ -148,7 +148,7 @@ pub(all) struct BrowserBucket {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn BrowserBucket::to_json(self : BrowserBucket) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["low"] = Json::number(self.low.to_double())
   fields["high"] = Json::number(self.high.to_double())
   fields["count"] = Json::number(self.count.to_double())
@@ -191,7 +191,7 @@ pub(all) struct BrowserHistogram {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn BrowserHistogram::to_json(self : BrowserHistogram) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["sum"] = Json::number(self.sum.to_double())
   fields["count"] = Json::number(self.count.to_double())
@@ -245,7 +245,7 @@ pub(all) struct BrowserPermissionDescriptor {
 pub fn BrowserPermissionDescriptor::to_json(
   self : BrowserPermissionDescriptor,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.sysex is Some(value) {
     fields["sysex"] = Json::boolean(value)
@@ -495,7 +495,7 @@ pub(all) struct BrowserAddPrivacySandboxCoordinatorKeyConfigParams {
 pub fn BrowserAddPrivacySandboxCoordinatorKeyConfigParams::to_json(
   self : BrowserAddPrivacySandboxCoordinatorKeyConfigParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["api"] = self.api.to_json()
   fields["coordinatorOrigin"] = Json::string(self.coordinator_origin)
   fields["keyConfig"] = Json::string(self.key_config)
@@ -551,7 +551,7 @@ pub(all) struct BrowserAddPrivacySandboxEnrollmentOverrideParams {
 pub fn BrowserAddPrivacySandboxEnrollmentOverrideParams::to_json(
   self : BrowserAddPrivacySandboxEnrollmentOverrideParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   Json::object(fields)
 }
@@ -603,7 +603,7 @@ pub(all) struct BrowserCancelDownloadParams {
 pub fn BrowserCancelDownloadParams::to_json(
   self : BrowserCancelDownloadParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["guid"] = Json::string(self.guid)
   if self.browser_context_id is Some(value) {
     fields["browserContextId"] = value.to_json()
@@ -711,7 +711,7 @@ pub(all) struct BrowserExecuteBrowserCommandParams {
 pub fn BrowserExecuteBrowserCommandParams::to_json(
   self : BrowserExecuteBrowserCommandParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["commandId"] = self.command_id.to_json()
   Json::object(fields)
 }
@@ -825,7 +825,7 @@ pub(all) struct BrowserGetHistogramParams {
 pub fn BrowserGetHistogramParams::to_json(
   self : BrowserGetHistogramParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.delta is Some(value) {
     fields["delta"] = Json::boolean(value)
@@ -911,7 +911,7 @@ pub(all) struct BrowserGetHistogramsParams {
 pub fn BrowserGetHistogramsParams::to_json(
   self : BrowserGetHistogramsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.query is Some(value) {
     fields["query"] = Json::string(value)
   }
@@ -1074,7 +1074,7 @@ pub(all) struct BrowserGetWindowBoundsParams {
 pub fn BrowserGetWindowBoundsParams::to_json(
   self : BrowserGetWindowBoundsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["windowId"] = self.window_id.to_json()
   Json::object(fields)
 }
@@ -1156,7 +1156,7 @@ pub(all) struct BrowserGetWindowForTargetParams {
 pub fn BrowserGetWindowForTargetParams::to_json(
   self : BrowserGetWindowForTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.target_id is Some(value) {
     fields["targetId"] = value.to_json()
   }
@@ -1250,7 +1250,7 @@ pub(all) struct BrowserGrantPermissionsParams {
 pub fn BrowserGrantPermissionsParams::to_json(
   self : BrowserGrantPermissionsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["permissions"] = Json::array(
     self.permissions.map(item => item.to_json()),
   )
@@ -1305,7 +1305,7 @@ pub(all) struct BrowserResetPermissionsParams {
 pub fn BrowserResetPermissionsParams::to_json(
   self : BrowserResetPermissionsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.browser_context_id is Some(value) {
     fields["browserContextId"] = value.to_json()
   }
@@ -1356,7 +1356,7 @@ pub(all) struct BrowserSetContentsSizeParams {
 pub fn BrowserSetContentsSizeParams::to_json(
   self : BrowserSetContentsSizeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["windowId"] = self.window_id.to_json()
   if self.width is Some(value) {
     fields["width"] = Json::number(value.to_double())
@@ -1410,7 +1410,7 @@ pub(all) struct BrowserSetDockTileParams {
 pub fn BrowserSetDockTileParams::to_json(
   self : BrowserSetDockTileParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.badge_label is Some(value) {
     fields["badgeLabel"] = Json::string(value)
   }
@@ -1465,7 +1465,7 @@ pub(all) struct BrowserSetDownloadBehaviorParams {
 pub fn BrowserSetDownloadBehaviorParams::to_json(
   self : BrowserSetDownloadBehaviorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["behavior"] = Json::string(self.behavior)
   if self.browser_context_id is Some(value) {
     fields["browserContextId"] = value.to_json()
@@ -1529,7 +1529,7 @@ pub(all) struct BrowserSetPermissionParams {
 pub fn BrowserSetPermissionParams::to_json(
   self : BrowserSetPermissionParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["permission"] = self.permission.to_json()
   fields["setting"] = self.setting.to_json()
   if self.origin is Some(value) {
@@ -1587,7 +1587,7 @@ pub(all) struct BrowserSetWindowBoundsParams {
 pub fn BrowserSetWindowBoundsParams::to_json(
   self : BrowserSetWindowBoundsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["windowId"] = self.window_id.to_json()
   fields["bounds"] = self.bounds.to_json()
   Json::object(fields)
@@ -1639,7 +1639,7 @@ pub(all) struct BrowserDownloadProgressEventParams {
 pub fn BrowserDownloadProgressEventParams::to_json(
   self : BrowserDownloadProgressEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["guid"] = Json::string(self.guid)
   fields["totalBytes"] = Json::number(self.total_bytes)
   fields["receivedBytes"] = Json::number(self.received_bytes)
@@ -1718,7 +1718,7 @@ pub(all) struct BrowserDownloadWillBeginEventParams {
 pub fn BrowserDownloadWillBeginEventParams::to_json(
   self : BrowserDownloadWillBeginEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["guid"] = Json::string(self.guid)
   fields["url"] = Json::string(self.url)

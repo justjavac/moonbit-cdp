@@ -51,7 +51,7 @@ pub(all) struct IOCloseParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IOCloseParams::to_json(self : IOCloseParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["handle"] = self.handle.to_json()
   Json::object(fields)
 }
@@ -98,7 +98,7 @@ pub(all) struct IOReadParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IOReadParams::to_json(self : IOReadParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["handle"] = self.handle.to_json()
   if self.offset is Some(value) {
     fields["offset"] = Json::number(value.to_double())
@@ -188,7 +188,7 @@ pub(all) struct IOResolveBlobParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn IOResolveBlobParams::to_json(self : IOResolveBlobParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   Json::object(fields)
 }

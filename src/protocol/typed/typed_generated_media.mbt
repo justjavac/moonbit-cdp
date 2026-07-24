@@ -18,7 +18,7 @@ pub(all) struct MediaPlayer {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MediaPlayer::to_json(self : MediaPlayer) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["playerId"] = self.player_id.to_json()
   if self.dom_node_id is Some(value) {
     fields["domNodeId"] = value.to_json()
@@ -67,7 +67,7 @@ pub(all) struct MediaPlayerError {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MediaPlayerError::to_json(self : MediaPlayerError) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["errorType"] = Json::string(self.error_type)
   fields["code"] = Json::number(self.code.to_double())
   fields["stack"] = Json::array(self.stack.map(item => item.to_json()))
@@ -126,7 +126,7 @@ pub(all) struct MediaPlayerErrorSourceLocation {
 pub fn MediaPlayerErrorSourceLocation::to_json(
   self : MediaPlayerErrorSourceLocation,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["file"] = Json::string(self.file)
   fields["line"] = Json::number(self.line.to_double())
   Json::object(fields)
@@ -165,7 +165,7 @@ pub(all) struct MediaPlayerEvent {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MediaPlayerEvent::to_json(self : MediaPlayerEvent) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timestamp"] = self.timestamp.to_json()
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -240,7 +240,7 @@ pub(all) struct MediaPlayerMessage {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MediaPlayerMessage::to_json(self : MediaPlayerMessage) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["level"] = Json::string(self.level)
   fields["message"] = Json::string(self.message)
   Json::object(fields)
@@ -279,7 +279,7 @@ pub(all) struct MediaPlayerProperty {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MediaPlayerProperty::to_json(self : MediaPlayerProperty) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -389,7 +389,7 @@ pub(all) struct MediaPlayerCreatedEventParams {
 pub fn MediaPlayerCreatedEventParams::to_json(
   self : MediaPlayerCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["player"] = self.player.to_json()
   Json::object(fields)
 }
@@ -454,7 +454,7 @@ pub(all) struct MediaPlayerErrorsRaisedEventParams {
 pub fn MediaPlayerErrorsRaisedEventParams::to_json(
   self : MediaPlayerErrorsRaisedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["playerId"] = self.player_id.to_json()
   fields["errors"] = Json::array(self.errors.map(item => item.to_json()))
   Json::object(fields)
@@ -526,7 +526,7 @@ pub(all) struct MediaPlayerEventsAddedEventParams {
 pub fn MediaPlayerEventsAddedEventParams::to_json(
   self : MediaPlayerEventsAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["playerId"] = self.player_id.to_json()
   fields["events"] = Json::array(self.events.map(item => item.to_json()))
   Json::object(fields)
@@ -598,7 +598,7 @@ pub(all) struct MediaPlayerMessagesLoggedEventParams {
 pub fn MediaPlayerMessagesLoggedEventParams::to_json(
   self : MediaPlayerMessagesLoggedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["playerId"] = self.player_id.to_json()
   fields["messages"] = Json::array(self.messages.map(item => item.to_json()))
   Json::object(fields)
@@ -670,7 +670,7 @@ pub(all) struct MediaPlayerPropertiesChangedEventParams {
 pub fn MediaPlayerPropertiesChangedEventParams::to_json(
   self : MediaPlayerPropertiesChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["playerId"] = self.player_id.to_json()
   fields["properties"] = Json::array(
     self.properties.map(item => item.to_json()),

@@ -22,7 +22,7 @@ pub(all) struct StorageAttributionReportingAggregatableDebugReportingConfig {
 pub fn StorageAttributionReportingAggregatableDebugReportingConfig::to_json(
   self : StorageAttributionReportingAggregatableDebugReportingConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.budget is Some(value) {
     fields["budget"] = Json::number(value)
   }
@@ -83,7 +83,7 @@ pub(all) struct StorageAttributionReportingAggregatableDebugReportingData {
 pub fn StorageAttributionReportingAggregatableDebugReportingData::to_json(
   self : StorageAttributionReportingAggregatableDebugReportingData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["keyPiece"] = self.key_piece.to_json()
   fields["value"] = Json::number(self.value)
   fields["types"] = Json::array(self.types.map(item => Json::string(item)))
@@ -135,7 +135,7 @@ pub(all) struct StorageAttributionReportingAggregatableDedupKey {
 pub fn StorageAttributionReportingAggregatableDedupKey::to_json(
   self : StorageAttributionReportingAggregatableDedupKey,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.dedup_key is Some(value) {
     fields["dedupKey"] = value.to_json()
   }
@@ -220,7 +220,7 @@ pub(all) struct StorageAttributionReportingAggregatableTriggerData {
 pub fn StorageAttributionReportingAggregatableTriggerData::to_json(
   self : StorageAttributionReportingAggregatableTriggerData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["keyPiece"] = self.key_piece.to_json()
   fields["sourceKeys"] = Json::array(
     self.source_keys.map(item => Json::string(item)),
@@ -277,7 +277,7 @@ pub(all) struct StorageAttributionReportingAggregatableValueDictEntry {
 pub fn StorageAttributionReportingAggregatableValueDictEntry::to_json(
   self : StorageAttributionReportingAggregatableValueDictEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = Json::string(self.key)
   fields["value"] = Json::number(self.value)
   fields["filteringId"] = self.filtering_id.to_json()
@@ -322,7 +322,7 @@ pub(all) struct StorageAttributionReportingAggregatableValueEntry {
 pub fn StorageAttributionReportingAggregatableValueEntry::to_json(
   self : StorageAttributionReportingAggregatableValueEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["values"] = Json::array(self.values.map(item => item.to_json()))
   fields["filters"] = self.filters.to_json()
   Json::object(fields)
@@ -372,7 +372,7 @@ pub(all) struct StorageAttributionReportingAggregationKeysEntry {
 pub fn StorageAttributionReportingAggregationKeysEntry::to_json(
   self : StorageAttributionReportingAggregationKeysEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = Json::string(self.key)
   fields["value"] = self.value.to_json()
   Json::object(fields)
@@ -451,7 +451,7 @@ pub(all) struct StorageAttributionReportingEventReportWindows {
 pub fn StorageAttributionReportingEventReportWindows::to_json(
   self : StorageAttributionReportingEventReportWindows,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["start"] = Json::number(self.start.to_double())
   fields["ends"] = Json::array(
     self.ends.map(item => Json::number(item.to_double())),
@@ -501,7 +501,7 @@ pub(all) struct StorageAttributionReportingEventTriggerData {
 pub fn StorageAttributionReportingEventTriggerData::to_json(
   self : StorageAttributionReportingEventTriggerData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["data"] = self.data.to_json()
   fields["priority"] = self.priority.to_json()
   if self.dedup_key is Some(value) {
@@ -557,7 +557,7 @@ pub(all) struct StorageAttributionReportingFilterConfig {
 pub fn StorageAttributionReportingFilterConfig::to_json(
   self : StorageAttributionReportingFilterConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["filterValues"] = Json::array(
     self.filter_values.map(item => item.to_json()),
   )
@@ -609,7 +609,7 @@ pub(all) struct StorageAttributionReportingFilterDataEntry {
 pub fn StorageAttributionReportingFilterDataEntry::to_json(
   self : StorageAttributionReportingFilterDataEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = Json::string(self.key)
   fields["values"] = Json::array(self.values.map(item => Json::string(item)))
   Json::object(fields)
@@ -657,7 +657,7 @@ pub(all) struct StorageAttributionReportingFilterPair {
 pub fn StorageAttributionReportingFilterPair::to_json(
   self : StorageAttributionReportingFilterPair,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["filters"] = Json::array(self.filters.map(item => item.to_json()))
   fields["notFilters"] = Json::array(
     self.not_filters.map(item => item.to_json()),
@@ -710,7 +710,7 @@ pub(all) struct StorageAttributionReportingNamedBudgetCandidate {
 pub fn StorageAttributionReportingNamedBudgetCandidate::to_json(
   self : StorageAttributionReportingNamedBudgetCandidate,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.name is Some(value) {
     fields["name"] = Json::string(value)
   }
@@ -755,7 +755,7 @@ pub(all) struct StorageAttributionReportingNamedBudgetDef {
 pub fn StorageAttributionReportingNamedBudgetDef::to_json(
   self : StorageAttributionReportingNamedBudgetDef,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["budget"] = Json::number(self.budget.to_double())
   Json::object(fields)
@@ -852,7 +852,7 @@ pub(all) struct StorageAttributionReportingSourceRegistration {
 pub fn StorageAttributionReportingSourceRegistration::to_json(
   self : StorageAttributionReportingSourceRegistration,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["time"] = self.time.to_json()
   fields["expiry"] = Json::number(self.expiry.to_double())
   fields["triggerData"] = Json::array(
@@ -1178,7 +1178,7 @@ pub(all) struct StorageAttributionReportingTriggerRegistration {
 pub fn StorageAttributionReportingTriggerRegistration::to_json(
   self : StorageAttributionReportingTriggerRegistration,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["filters"] = self.filters.to_json()
   if self.debug_key is Some(value) {
     fields["debugKey"] = value.to_json()
@@ -1321,7 +1321,7 @@ pub(all) struct StorageAttributionScopesData {
 pub fn StorageAttributionScopesData::to_json(
   self : StorageAttributionScopesData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["values"] = Json::array(self.values.map(item => Json::string(item)))
   fields["limit"] = Json::number(self.limit)
   fields["maxEventStates"] = Json::number(self.max_event_states)
@@ -1518,7 +1518,7 @@ pub(all) struct StorageRelatedWebsiteSet {
 pub fn StorageRelatedWebsiteSet::to_json(
   self : StorageRelatedWebsiteSet,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["primarySites"] = Json::array(
     self.primary_sites.map(item => Json::string(item)),
   )
@@ -1675,7 +1675,7 @@ pub(all) struct StorageSharedStorageAccessParams {
 pub fn StorageSharedStorageAccessParams::to_json(
   self : StorageSharedStorageAccessParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.script_source_url is Some(value) {
     fields["scriptSourceUrl"] = Json::string(value)
   }
@@ -1848,7 +1848,7 @@ pub(all) struct StorageSharedStorageEntry {
 pub fn StorageSharedStorageEntry::to_json(
   self : StorageSharedStorageEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = Json::string(self.key)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -1891,7 +1891,7 @@ pub(all) struct StorageSharedStorageMetadata {
 pub fn StorageSharedStorageMetadata::to_json(
   self : StorageSharedStorageMetadata,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["creationTime"] = self.creation_time.to_json()
   fields["length"] = Json::number(self.length.to_double())
   fields["remainingBudget"] = Json::number(self.remaining_budget)
@@ -1942,7 +1942,7 @@ pub(all) struct StorageSharedStoragePrivateAggregationConfig {
 pub fn StorageSharedStoragePrivateAggregationConfig::to_json(
   self : StorageSharedStoragePrivateAggregationConfig,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.aggregation_coordinator_origin is Some(value) {
     fields["aggregationCoordinatorOrigin"] = Json::string(value)
   }
@@ -2003,7 +2003,7 @@ pub(all) struct StorageSharedStorageReportingMetadata {
 pub fn StorageSharedStorageReportingMetadata::to_json(
   self : StorageSharedStorageReportingMetadata,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventType"] = Json::string(self.event_type)
   fields["reportingUrl"] = Json::string(self.reporting_url)
   Json::object(fields)
@@ -2048,7 +2048,7 @@ pub(all) struct StorageSharedStorageUrlWithMetadata {
 pub fn StorageSharedStorageUrlWithMetadata::to_json(
   self : StorageSharedStorageUrlWithMetadata,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["reportingMetadata"] = Json::array(
     self.reporting_metadata.map(item => item.to_json()),
@@ -2130,7 +2130,7 @@ pub(all) struct StorageStorageBucket {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn StorageStorageBucket::to_json(self : StorageStorageBucket) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = self.storage_key.to_json()
   if self.name is Some(value) {
     fields["name"] = Json::string(value)
@@ -2179,7 +2179,7 @@ pub(all) struct StorageStorageBucketInfo {
 pub fn StorageStorageBucketInfo::to_json(
   self : StorageStorageBucketInfo,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bucket"] = self.bucket.to_json()
   fields["id"] = Json::string(self.id)
   fields["expiration"] = self.expiration.to_json()
@@ -2304,7 +2304,7 @@ pub(all) struct StorageTrustTokens {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn StorageTrustTokens::to_json(self : StorageTrustTokens) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["issuerOrigin"] = Json::string(self.issuer_origin)
   fields["count"] = Json::number(self.count)
   Json::object(fields)
@@ -2417,7 +2417,7 @@ pub(all) struct StorageUsageForType {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn StorageUsageForType::to_json(self : StorageUsageForType) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageType"] = self.storage_type.to_json()
   fields["usage"] = Json::number(self.usage)
   Json::object(fields)
@@ -2459,7 +2459,7 @@ pub(all) struct StorageClearCookiesParams {
 pub fn StorageClearCookiesParams::to_json(
   self : StorageClearCookiesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.browser_context_id is Some(value) {
     fields["browserContextId"] = value.to_json()
   }
@@ -2509,7 +2509,7 @@ pub(all) struct StorageClearDataForOriginParams {
 pub fn StorageClearDataForOriginParams::to_json(
   self : StorageClearDataForOriginParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["storageTypes"] = Json::string(self.storage_types)
   Json::object(fields)
@@ -2562,7 +2562,7 @@ pub(all) struct StorageClearDataForStorageKeyParams {
 pub fn StorageClearDataForStorageKeyParams::to_json(
   self : StorageClearDataForStorageKeyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = Json::string(self.storage_key)
   fields["storageTypes"] = Json::string(self.storage_types)
   Json::object(fields)
@@ -2614,7 +2614,7 @@ pub(all) struct StorageClearSharedStorageEntriesParams {
 pub fn StorageClearSharedStorageEntriesParams::to_json(
   self : StorageClearSharedStorageEntriesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   Json::object(fields)
 }
@@ -2665,7 +2665,7 @@ pub(all) struct StorageClearTrustTokensParams {
 pub fn StorageClearTrustTokensParams::to_json(
   self : StorageClearTrustTokensParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["issuerOrigin"] = Json::string(self.issuer_origin)
   Json::object(fields)
 }
@@ -2748,7 +2748,7 @@ pub(all) struct StorageDeleteSharedStorageEntryParams {
 pub fn StorageDeleteSharedStorageEntryParams::to_json(
   self : StorageDeleteSharedStorageEntryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   fields["key"] = Json::string(self.key)
   Json::object(fields)
@@ -2800,7 +2800,7 @@ pub(all) struct StorageDeleteStorageBucketParams {
 pub fn StorageDeleteStorageBucketParams::to_json(
   self : StorageDeleteStorageBucketParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bucket"] = self.bucket.to_json()
   Json::object(fields)
 }
@@ -2852,7 +2852,7 @@ pub(all) struct StorageGetAffectedUrlsForThirdPartyCookieMetadataParams {
 pub fn StorageGetAffectedUrlsForThirdPartyCookieMetadataParams::to_json(
   self : StorageGetAffectedUrlsForThirdPartyCookieMetadataParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["firstPartyUrl"] = Json::string(self.first_party_url)
   fields["thirdPartyUrls"] = Json::array(
     self.third_party_urls.map(item => Json::string(item)),
@@ -2946,7 +2946,7 @@ pub(all) struct StorageGetCookiesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn StorageGetCookiesParams::to_json(self : StorageGetCookiesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.browser_context_id is Some(value) {
     fields["browserContextId"] = value.to_json()
   }
@@ -3034,7 +3034,7 @@ pub(all) struct StorageGetInterestGroupDetailsParams {
 pub fn StorageGetInterestGroupDetailsParams::to_json(
   self : StorageGetInterestGroupDetailsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   fields["name"] = Json::string(self.name)
   Json::object(fields)
@@ -3177,7 +3177,7 @@ pub(all) struct StorageGetSharedStorageEntriesParams {
 pub fn StorageGetSharedStorageEntriesParams::to_json(
   self : StorageGetSharedStorageEntriesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   Json::object(fields)
 }
@@ -3266,7 +3266,7 @@ pub(all) struct StorageGetSharedStorageMetadataParams {
 pub fn StorageGetSharedStorageMetadataParams::to_json(
   self : StorageGetSharedStorageMetadataParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   Json::object(fields)
 }
@@ -3352,7 +3352,7 @@ pub(all) struct StorageGetStorageKeyParams {
 pub fn StorageGetStorageKeyParams::to_json(
   self : StorageGetStorageKeyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
   }
@@ -3436,7 +3436,7 @@ pub(all) struct StorageGetStorageKeyForFrameParams {
 pub fn StorageGetStorageKeyForFrameParams::to_json(
   self : StorageGetStorageKeyForFrameParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -3582,7 +3582,7 @@ pub(all) struct StorageGetUsageAndQuotaParams {
 pub fn StorageGetUsageAndQuotaParams::to_json(
   self : StorageGetUsageAndQuotaParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -3676,7 +3676,7 @@ pub(all) struct StorageOverrideQuotaForOriginParams {
 pub fn StorageOverrideQuotaForOriginParams::to_json(
   self : StorageOverrideQuotaForOriginParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   if self.quota_size is Some(value) {
     fields["quotaSize"] = Json::number(value)
@@ -3730,7 +3730,7 @@ pub(all) struct StorageResetSharedStorageBudgetParams {
 pub fn StorageResetSharedStorageBudgetParams::to_json(
   self : StorageResetSharedStorageBudgetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   Json::object(fields)
 }
@@ -3908,7 +3908,7 @@ pub(all) struct StorageSetAttributionReportingLocalTestingModeParams {
 pub fn StorageSetAttributionReportingLocalTestingModeParams::to_json(
   self : StorageSetAttributionReportingLocalTestingModeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -3959,7 +3959,7 @@ pub(all) struct StorageSetAttributionReportingTrackingParams {
 pub fn StorageSetAttributionReportingTrackingParams::to_json(
   self : StorageSetAttributionReportingTrackingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -4009,7 +4009,7 @@ pub(all) struct StorageSetCookiesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn StorageSetCookiesParams::to_json(self : StorageSetCookiesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cookies"] = Json::array(self.cookies.map(item => item.to_json()))
   if self.browser_context_id is Some(value) {
     fields["browserContextId"] = value.to_json()
@@ -4059,7 +4059,7 @@ pub(all) struct StorageSetInterestGroupAuctionTrackingParams {
 pub fn StorageSetInterestGroupAuctionTrackingParams::to_json(
   self : StorageSetInterestGroupAuctionTrackingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -4110,7 +4110,7 @@ pub(all) struct StorageSetInterestGroupTrackingParams {
 pub fn StorageSetInterestGroupTrackingParams::to_json(
   self : StorageSetInterestGroupTrackingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -4163,7 +4163,7 @@ pub(all) struct StorageSetProtectedAudienceKAnonymityParams {
 pub fn StorageSetProtectedAudienceKAnonymityParams::to_json(
   self : StorageSetProtectedAudienceKAnonymityParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["owner"] = Json::string(self.owner)
   fields["name"] = Json::string(self.name)
   fields["hashes"] = Json::array(self.hashes.map(item => Json::string(item)))
@@ -4219,7 +4219,7 @@ pub(all) struct StorageSetSharedStorageEntryParams {
 pub fn StorageSetSharedStorageEntryParams::to_json(
   self : StorageSetSharedStorageEntryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ownerOrigin"] = Json::string(self.owner_origin)
   fields["key"] = Json::string(self.key)
   fields["value"] = Json::string(self.value)
@@ -4275,7 +4275,7 @@ pub(all) struct StorageSetSharedStorageTrackingParams {
 pub fn StorageSetSharedStorageTrackingParams::to_json(
   self : StorageSetSharedStorageTrackingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -4327,7 +4327,7 @@ pub(all) struct StorageSetStorageBucketTrackingParams {
 pub fn StorageSetStorageBucketTrackingParams::to_json(
   self : StorageSetStorageBucketTrackingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = Json::string(self.storage_key)
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
@@ -4379,7 +4379,7 @@ pub(all) struct StorageTrackCacheStorageForOriginParams {
 pub fn StorageTrackCacheStorageForOriginParams::to_json(
   self : StorageTrackCacheStorageForOriginParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -4430,7 +4430,7 @@ pub(all) struct StorageTrackCacheStorageForStorageKeyParams {
 pub fn StorageTrackCacheStorageForStorageKeyParams::to_json(
   self : StorageTrackCacheStorageForStorageKeyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = Json::string(self.storage_key)
   Json::object(fields)
 }
@@ -4481,7 +4481,7 @@ pub(all) struct StorageTrackIndexedDBForOriginParams {
 pub fn StorageTrackIndexedDBForOriginParams::to_json(
   self : StorageTrackIndexedDBForOriginParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -4532,7 +4532,7 @@ pub(all) struct StorageTrackIndexedDBForStorageKeyParams {
 pub fn StorageTrackIndexedDBForStorageKeyParams::to_json(
   self : StorageTrackIndexedDBForStorageKeyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = Json::string(self.storage_key)
   Json::object(fields)
 }
@@ -4583,7 +4583,7 @@ pub(all) struct StorageUntrackCacheStorageForOriginParams {
 pub fn StorageUntrackCacheStorageForOriginParams::to_json(
   self : StorageUntrackCacheStorageForOriginParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -4634,7 +4634,7 @@ pub(all) struct StorageUntrackCacheStorageForStorageKeyParams {
 pub fn StorageUntrackCacheStorageForStorageKeyParams::to_json(
   self : StorageUntrackCacheStorageForStorageKeyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = Json::string(self.storage_key)
   Json::object(fields)
 }
@@ -4685,7 +4685,7 @@ pub(all) struct StorageUntrackIndexedDBForOriginParams {
 pub fn StorageUntrackIndexedDBForOriginParams::to_json(
   self : StorageUntrackIndexedDBForOriginParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -4736,7 +4736,7 @@ pub(all) struct StorageUntrackIndexedDBForStorageKeyParams {
 pub fn StorageUntrackIndexedDBForStorageKeyParams::to_json(
   self : StorageUntrackIndexedDBForStorageKeyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["storageKey"] = Json::string(self.storage_key)
   Json::object(fields)
 }
@@ -4792,7 +4792,7 @@ pub(all) struct StorageAttributionReportingReportSentEventParams {
 pub fn StorageAttributionReportingReportSentEventParams::to_json(
   self : StorageAttributionReportingReportSentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["body"] = self.body
   fields["result"] = self.result.to_json()
@@ -4880,7 +4880,7 @@ pub(all) struct StorageAttributionReportingSourceRegisteredEventParams {
 pub fn StorageAttributionReportingSourceRegisteredEventParams::to_json(
   self : StorageAttributionReportingSourceRegisteredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["registration"] = self.registration.to_json()
   fields["result"] = self.result.to_json()
   Json::object(fields)
@@ -4953,7 +4953,7 @@ pub(all) struct StorageAttributionReportingTriggerRegisteredEventParams {
 pub fn StorageAttributionReportingTriggerRegisteredEventParams::to_json(
   self : StorageAttributionReportingTriggerRegisteredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["registration"] = self.registration.to_json()
   fields["eventLevel"] = self.event_level.to_json()
   fields["aggregatable"] = self.aggregatable.to_json()
@@ -5059,7 +5059,7 @@ pub(all) struct StorageAttributionReportingVerboseDebugReportSentEventParams {
 pub fn StorageAttributionReportingVerboseDebugReportSentEventParams::to_json(
   self : StorageAttributionReportingVerboseDebugReportSentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.body is Some(value) {
     fields["body"] = Json::array(value.map(item => item.to_json()))
@@ -5157,7 +5157,7 @@ pub(all) struct StorageCacheStorageContentUpdatedEventParams {
 pub fn StorageCacheStorageContentUpdatedEventParams::to_json(
   self : StorageCacheStorageContentUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["storageKey"] = Json::string(self.storage_key)
   fields["bucketId"] = Json::string(self.bucket_id)
@@ -5231,7 +5231,7 @@ pub(all) struct StorageCacheStorageListUpdatedEventParams {
 pub fn StorageCacheStorageListUpdatedEventParams::to_json(
   self : StorageCacheStorageListUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["storageKey"] = Json::string(self.storage_key)
   fields["bucketId"] = Json::string(self.bucket_id)
@@ -5303,7 +5303,7 @@ pub(all) struct StorageIndexedDBContentUpdatedEventParams {
 pub fn StorageIndexedDBContentUpdatedEventParams::to_json(
   self : StorageIndexedDBContentUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["storageKey"] = Json::string(self.storage_key)
   fields["bucketId"] = Json::string(self.bucket_id)
@@ -5381,7 +5381,7 @@ pub(all) struct StorageIndexedDBListUpdatedEventParams {
 pub fn StorageIndexedDBListUpdatedEventParams::to_json(
   self : StorageIndexedDBListUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["storageKey"] = Json::string(self.storage_key)
   fields["bucketId"] = Json::string(self.bucket_id)
@@ -5456,7 +5456,7 @@ pub(all) struct StorageInterestGroupAccessedEventParams {
 pub fn StorageInterestGroupAccessedEventParams::to_json(
   self : StorageInterestGroupAccessedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["accessTime"] = self.access_time.to_json()
   fields["type"] = self.type_.to_json()
   fields["ownerOrigin"] = Json::string(self.owner_origin)
@@ -5557,7 +5557,7 @@ pub(all) struct StorageInterestGroupAuctionEventOccurredEventParams {
 pub fn StorageInterestGroupAuctionEventOccurredEventParams::to_json(
   self : StorageInterestGroupAuctionEventOccurredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventTime"] = self.event_time.to_json()
   fields["type"] = self.type_.to_json()
   fields["uniqueAuctionId"] = self.unique_auction_id.to_json()
@@ -5645,7 +5645,7 @@ pub(all) struct StorageInterestGroupAuctionNetworkRequestCreatedEventParams {
 pub fn StorageInterestGroupAuctionNetworkRequestCreatedEventParams::to_json(
   self : StorageInterestGroupAuctionNetworkRequestCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = self.type_.to_json()
   fields["requestId"] = self.request_id.to_json()
   fields["auctions"] = Json::array(self.auctions.map(item => item.to_json()))
@@ -5729,7 +5729,7 @@ pub(all) struct StorageSharedStorageAccessedEventParams {
 pub fn StorageSharedStorageAccessedEventParams::to_json(
   self : StorageSharedStorageAccessedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["accessTime"] = self.access_time.to_json()
   fields["scope"] = self.scope.to_json()
   fields["method"] = self.method_.to_json()
@@ -5823,7 +5823,7 @@ pub(all) struct StorageSharedStorageWorkletOperationExecutionFinishedEventParams
 pub fn StorageSharedStorageWorkletOperationExecutionFinishedEventParams::to_json(
   self : StorageSharedStorageWorkletOperationExecutionFinishedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["finishedTime"] = self.finished_time.to_json()
   fields["executionTime"] = Json::number(self.execution_time.to_double())
   fields["method"] = self.method_.to_json()
@@ -5914,7 +5914,7 @@ pub(all) struct StorageStorageBucketCreatedOrUpdatedEventParams {
 pub fn StorageStorageBucketCreatedOrUpdatedEventParams::to_json(
   self : StorageStorageBucketCreatedOrUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bucketInfo"] = self.bucket_info.to_json()
   Json::object(fields)
 }
@@ -5981,7 +5981,7 @@ pub(all) struct StorageStorageBucketDeletedEventParams {
 pub fn StorageStorageBucketDeletedEventParams::to_json(
   self : StorageStorageBucketDeletedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bucketId"] = Json::string(self.bucket_id)
   Json::object(fields)
 }

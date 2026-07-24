@@ -19,7 +19,7 @@ pub(all) struct CSSComputedStyleExtraFields {
 pub fn CSSComputedStyleExtraFields::to_json(
   self : CSSComputedStyleExtraFields,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isAppearanceBase"] = Json::boolean(self.is_appearance_base)
   Json::object(fields)
 }
@@ -58,7 +58,7 @@ pub(all) struct CSSCSSAnimationStyle {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSAnimationStyle::to_json(self : CSSCSSAnimationStyle) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.name is Some(value) {
     fields["name"] = Json::string(value)
   }
@@ -105,7 +105,7 @@ pub(all) struct CSSCSSAtRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSAtRule::to_json(self : CSSCSSAtRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.subsection is Some(value) {
     fields["subsection"] = Json::string(value)
@@ -172,7 +172,7 @@ pub(all) struct CSSCSSComputedStyleProperty {
 pub fn CSSCSSComputedStyleProperty::to_json(
   self : CSSCSSComputedStyleProperty,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -217,7 +217,7 @@ pub(all) struct CSSCSSContainerQuery {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSContainerQuery::to_json(self : CSSCSSContainerQuery) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   if self.range is Some(value) {
     fields["range"] = value.to_json()
@@ -303,7 +303,7 @@ pub(all) struct CSSCSSFunctionConditionNode {
 pub fn CSSCSSFunctionConditionNode::to_json(
   self : CSSCSSFunctionConditionNode,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.media is Some(value) {
     fields["media"] = value.to_json()
   }
@@ -370,7 +370,7 @@ pub(all) struct CSSCSSFunctionNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSFunctionNode::to_json(self : CSSCSSFunctionNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.condition is Some(value) {
     fields["condition"] = value.to_json()
   }
@@ -419,7 +419,7 @@ pub(all) struct CSSCSSFunctionParameter {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSFunctionParameter::to_json(self : CSSCSSFunctionParameter) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["type"] = Json::string(self.type_)
   Json::object(fields)
@@ -461,7 +461,7 @@ pub(all) struct CSSCSSFunctionRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSFunctionRule::to_json(self : CSSCSSFunctionRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = self.name.to_json()
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
@@ -527,7 +527,7 @@ pub(all) struct CSSCSSKeyframeRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSKeyframeRule::to_json(self : CSSCSSKeyframeRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
   }
@@ -581,7 +581,7 @@ pub(all) struct CSSCSSKeyframesRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSKeyframesRule::to_json(self : CSSCSSKeyframesRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["animationName"] = self.animation_name.to_json()
   fields["keyframes"] = Json::array(self.keyframes.map(item => item.to_json()))
   Json::object(fields)
@@ -628,7 +628,7 @@ pub(all) struct CSSCSSLayer {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSLayer::to_json(self : CSSCSSLayer) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   if self.range is Some(value) {
     fields["range"] = value.to_json()
@@ -680,7 +680,7 @@ pub(all) struct CSSCSSLayerData {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSLayerData::to_json(self : CSSCSSLayerData) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.sub_layers is Some(value) {
     fields["subLayers"] = Json::array(value.map(item => item.to_json()))
@@ -735,7 +735,7 @@ pub(all) struct CSSCSSMedia {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSMedia::to_json(self : CSSCSSMedia) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   fields["source"] = Json::string(self.source)
   if self.source_url is Some(value) {
@@ -809,7 +809,7 @@ pub(all) struct CSSCSSPositionTryRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSPositionTryRule::to_json(self : CSSCSSPositionTryRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = self.name.to_json()
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
@@ -870,7 +870,7 @@ pub(all) struct CSSCSSProperty {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSProperty::to_json(self : CSSCSSProperty) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   if self.important is Some(value) {
@@ -955,7 +955,7 @@ pub(all) struct CSSCSSPropertyRegistration {
 pub fn CSSCSSPropertyRegistration::to_json(
   self : CSSCSSPropertyRegistration,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["propertyName"] = Json::string(self.property_name)
   if self.initial_value is Some(value) {
     fields["initialValue"] = value.to_json()
@@ -1007,7 +1007,7 @@ pub(all) struct CSSCSSPropertyRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSPropertyRule::to_json(self : CSSCSSPropertyRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
   }
@@ -1072,7 +1072,7 @@ pub(all) struct CSSCSSRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSRule::to_json(self : CSSCSSRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
   }
@@ -1274,7 +1274,7 @@ pub(all) struct CSSCSSScope {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSScope::to_json(self : CSSCSSScope) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   if self.range is Some(value) {
     fields["range"] = value.to_json()
@@ -1325,7 +1325,7 @@ pub(all) struct CSSCSSStartingStyle {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSStartingStyle::to_json(self : CSSCSSStartingStyle) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.range is Some(value) {
     fields["range"] = value.to_json()
   }
@@ -1377,7 +1377,7 @@ pub(all) struct CSSCSSStyle {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSStyle::to_json(self : CSSCSSStyle) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
   }
@@ -1464,7 +1464,7 @@ pub(all) struct CSSCSSStyleSheetHeader {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSStyleSheetHeader::to_json(self : CSSCSSStyleSheetHeader) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["frameId"] = self.frame_id.to_json()
   fields["sourceURL"] = Json::string(self.source_url)
@@ -1570,7 +1570,7 @@ pub(all) struct CSSCSSSupports {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSSupports::to_json(self : CSSCSSSupports) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   fields["active"] = Json::boolean(self.active)
   if self.range is Some(value) {
@@ -1624,7 +1624,7 @@ pub(all) struct CSSCSSTryRule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSCSSTryRule::to_json(self : CSSCSSTryRule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.style_sheet_id is Some(value) {
     fields["styleSheetId"] = value.to_json()
   }
@@ -1682,7 +1682,7 @@ pub(all) struct CSSFontFace {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSFontFace::to_json(self : CSSFontFace) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fontFamily"] = Json::string(self.font_family)
   fields["fontStyle"] = Json::string(self.font_style)
   fields["fontVariant"] = Json::string(self.font_variant)
@@ -1767,7 +1767,7 @@ pub(all) struct CSSFontVariationAxis {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSFontVariationAxis::to_json(self : CSSFontVariationAxis) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["tag"] = Json::string(self.tag)
   fields["name"] = Json::string(self.name)
   fields["minValue"] = Json::number(self.min_value)
@@ -1816,7 +1816,7 @@ pub(all) struct CSSInheritedAnimatedStyleEntry {
 pub fn CSSInheritedAnimatedStyleEntry::to_json(
   self : CSSInheritedAnimatedStyleEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.animation_styles is Some(value) {
     fields["animationStyles"] = Json::array(value.map(item => item.to_json()))
   }
@@ -1871,7 +1871,7 @@ pub(all) struct CSSInheritedPseudoElementMatches {
 pub fn CSSInheritedPseudoElementMatches::to_json(
   self : CSSInheritedPseudoElementMatches,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["pseudoElements"] = Json::array(
     self.pseudo_elements.map(item => item.to_json()),
   )
@@ -1915,7 +1915,7 @@ pub(all) struct CSSInheritedStyleEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSInheritedStyleEntry::to_json(self : CSSInheritedStyleEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.inline_style is Some(value) {
     fields["inlineStyle"] = value.to_json()
   }
@@ -1966,7 +1966,7 @@ pub(all) struct CSSMediaQuery {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSMediaQuery::to_json(self : CSSMediaQuery) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["expressions"] = Json::array(
     self.expressions.map(item => item.to_json()),
   )
@@ -2015,7 +2015,7 @@ pub(all) struct CSSMediaQueryExpression {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSMediaQueryExpression::to_json(self : CSSMediaQueryExpression) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["value"] = Json::number(self.value)
   fields["unit"] = Json::string(self.unit)
   fields["feature"] = Json::string(self.feature)
@@ -2071,7 +2071,7 @@ pub(all) struct CSSPlatformFontUsage {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSPlatformFontUsage::to_json(self : CSSPlatformFontUsage) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["familyName"] = Json::string(self.family_name)
   fields["postScriptName"] = Json::string(self.post_script_name)
   fields["isCustomFont"] = Json::boolean(self.is_custom_font)
@@ -2123,7 +2123,7 @@ pub(all) struct CSSPseudoElementMatches {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSPseudoElementMatches::to_json(self : CSSPseudoElementMatches) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["pseudoType"] = self.pseudo_type.to_json()
   if self.pseudo_identifier is Some(value) {
     fields["pseudoIdentifier"] = Json::string(value)
@@ -2175,7 +2175,7 @@ pub(all) struct CSSRuleMatch {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSRuleMatch::to_json(self : CSSRuleMatch) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["rule"] = self.rule.to_json()
   fields["matchingSelectors"] = Json::array(
     self.matching_selectors.map(item => Json::number(item.to_double())),
@@ -2227,7 +2227,7 @@ pub(all) struct CSSRuleUsage {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSRuleUsage::to_json(self : CSSRuleUsage) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["startOffset"] = Json::number(self.start_offset)
   fields["endOffset"] = Json::number(self.end_offset)
@@ -2276,7 +2276,7 @@ pub(all) struct CSSSelectorList {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSelectorList::to_json(self : CSSSelectorList) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["selectors"] = Json::array(self.selectors.map(item => item.to_json()))
   fields["text"] = Json::string(self.text)
   Json::object(fields)
@@ -2321,7 +2321,7 @@ pub(all) struct CSSShorthandEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSShorthandEntry::to_json(self : CSSShorthandEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   if self.important is Some(value) {
@@ -2366,7 +2366,7 @@ pub(all) struct CSSSourceRange {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSourceRange::to_json(self : CSSSourceRange) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["startLine"] = Json::number(self.start_line.to_double())
   fields["startColumn"] = Json::number(self.start_column.to_double())
   fields["endLine"] = Json::number(self.end_line.to_double())
@@ -2412,7 +2412,7 @@ pub(all) struct CSSSpecificity {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSpecificity::to_json(self : CSSSpecificity) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["a"] = Json::number(self.a.to_double())
   fields["b"] = Json::number(self.b.to_double())
   fields["c"] = Json::number(self.c.to_double())
@@ -2454,7 +2454,7 @@ pub(all) struct CSSStyleDeclarationEdit {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSStyleDeclarationEdit::to_json(self : CSSStyleDeclarationEdit) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["text"] = Json::string(self.text)
@@ -2534,7 +2534,7 @@ pub(all) struct CSSValue {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSValue::to_json(self : CSSValue) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["text"] = Json::string(self.text)
   if self.range is Some(value) {
     fields["range"] = value.to_json()
@@ -2587,7 +2587,7 @@ pub(all) struct CSSAddRuleParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSAddRuleParams::to_json(self : CSSAddRuleParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["ruleText"] = Json::string(self.rule_text)
   fields["location"] = self.location.to_json()
@@ -2674,7 +2674,7 @@ pub(all) struct CSSCollectClassNamesParams {
 pub fn CSSCollectClassNamesParams::to_json(
   self : CSSCollectClassNamesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   Json::object(fields)
 }
@@ -2764,7 +2764,7 @@ pub(all) struct CSSCreateStyleSheetParams {
 pub fn CSSCreateStyleSheetParams::to_json(
   self : CSSCreateStyleSheetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   if self.force is Some(value) {
     fields["force"] = Json::boolean(value)
@@ -2886,7 +2886,7 @@ pub(all) struct CSSForcePseudoStateParams {
 pub fn CSSForcePseudoStateParams::to_json(
   self : CSSForcePseudoStateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["forcedPseudoClasses"] = Json::array(
     self.forced_pseudo_classes.map(item => Json::string(item)),
@@ -2937,7 +2937,7 @@ pub(all) struct CSSForceStartingStyleParams {
 pub fn CSSForceStartingStyleParams::to_json(
   self : CSSForceStartingStyleParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["forced"] = Json::boolean(self.forced)
   Json::object(fields)
@@ -2985,7 +2985,7 @@ pub(all) struct CSSGetAnimatedStylesForNodeParams {
 pub fn CSSGetAnimatedStylesForNodeParams::to_json(
   self : CSSGetAnimatedStylesForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3094,7 +3094,7 @@ pub(all) struct CSSGetBackgroundColorsParams {
 pub fn CSSGetBackgroundColorsParams::to_json(
   self : CSSGetBackgroundColorsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3195,7 +3195,7 @@ pub(all) struct CSSGetComputedStyleForNodeParams {
 pub fn CSSGetComputedStyleForNodeParams::to_json(
   self : CSSGetComputedStyleForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3345,7 +3345,7 @@ pub(all) struct CSSGetInlineStylesForNodeParams {
 pub fn CSSGetInlineStylesForNodeParams::to_json(
   self : CSSGetInlineStylesForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3438,7 +3438,7 @@ pub(all) struct CSSGetLayersForNodeParams {
 pub fn CSSGetLayersForNodeParams::to_json(
   self : CSSGetLayersForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3521,7 +3521,7 @@ pub(all) struct CSSGetLocationForSelectorParams {
 pub fn CSSGetLocationForSelectorParams::to_json(
   self : CSSGetLocationForSelectorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["selectorText"] = Json::string(self.selector_text)
   Json::object(fields)
@@ -3612,7 +3612,7 @@ pub(all) struct CSSGetLonghandPropertiesParams {
 pub fn CSSGetLonghandPropertiesParams::to_json(
   self : CSSGetLonghandPropertiesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["shorthandName"] = Json::string(self.shorthand_name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -3698,7 +3698,7 @@ pub(all) struct CSSGetMatchedStylesForNodeParams {
 pub fn CSSGetMatchedStylesForNodeParams::to_json(
   self : CSSGetMatchedStylesForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -3969,7 +3969,7 @@ pub(all) struct CSSGetPlatformFontsForNodeParams {
 pub fn CSSGetPlatformFontsForNodeParams::to_json(
   self : CSSGetPlatformFontsForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -4058,7 +4058,7 @@ pub(all) struct CSSGetStyleSheetTextParams {
 pub fn CSSGetStyleSheetTextParams::to_json(
   self : CSSGetStyleSheetTextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   Json::object(fields)
 }
@@ -4138,7 +4138,7 @@ pub(all) struct CSSResolveValuesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSResolveValuesParams::to_json(self : CSSResolveValuesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["values"] = Json::array(self.values.map(item => Json::string(item)))
   fields["nodeId"] = self.node_id.to_json()
   if self.property_name is Some(value) {
@@ -4237,7 +4237,7 @@ pub(all) struct CSSSetContainerQueryTextParams {
 pub fn CSSSetContainerQueryTextParams::to_json(
   self : CSSSetContainerQueryTextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["text"] = Json::string(self.text)
@@ -4327,7 +4327,7 @@ pub(all) struct CSSSetEffectivePropertyValueForNodeParams {
 pub fn CSSSetEffectivePropertyValueForNodeParams::to_json(
   self : CSSSetEffectivePropertyValueForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["propertyName"] = Json::string(self.property_name)
   fields["value"] = Json::string(self.value)
@@ -4380,7 +4380,7 @@ pub(all) struct CSSSetKeyframeKeyParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSetKeyframeKeyParams::to_json(self : CSSSetKeyframeKeyParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["keyText"] = Json::string(self.key_text)
@@ -4464,7 +4464,7 @@ pub(all) struct CSSSetLocalFontsEnabledParams {
 pub fn CSSSetLocalFontsEnabledParams::to_json(
   self : CSSSetLocalFontsEnabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -4511,7 +4511,7 @@ pub(all) struct CSSSetMediaTextParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSetMediaTextParams::to_json(self : CSSSetMediaTextParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["text"] = Json::string(self.text)
@@ -4597,7 +4597,7 @@ pub(all) struct CSSSetPropertyRulePropertyNameParams {
 pub fn CSSSetPropertyRulePropertyNameParams::to_json(
   self : CSSSetPropertyRulePropertyNameParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["propertyName"] = Json::string(self.property_name)
@@ -4687,7 +4687,7 @@ pub(all) struct CSSSetRuleSelectorParams {
 pub fn CSSSetRuleSelectorParams::to_json(
   self : CSSSetRuleSelectorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["selector"] = Json::string(self.selector)
@@ -4771,7 +4771,7 @@ pub(all) struct CSSSetScopeTextParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSetScopeTextParams::to_json(self : CSSSetScopeTextParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["text"] = Json::string(self.text)
@@ -4856,7 +4856,7 @@ pub(all) struct CSSSetStyleSheetTextParams {
 pub fn CSSSetStyleSheetTextParams::to_json(
   self : CSSSetStyleSheetTextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["text"] = Json::string(self.text)
   Json::object(fields)
@@ -4938,7 +4938,7 @@ pub(all) struct CSSSetStyleTextsParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn CSSSetStyleTextsParams::to_json(self : CSSSetStyleTextsParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["edits"] = Json::array(self.edits.map(item => item.to_json()))
   if self.node_for_property_syntax_validation is Some(value) {
     fields["nodeForPropertySyntaxValidation"] = value.to_json()
@@ -5028,7 +5028,7 @@ pub(all) struct CSSSetSupportsTextParams {
 pub fn CSSSetSupportsTextParams::to_json(
   self : CSSSetSupportsTextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   fields["range"] = self.range.to_json()
   fields["text"] = Json::string(self.text)
@@ -5318,7 +5318,7 @@ pub(all) struct CSSTrackComputedStyleUpdatesParams {
 pub fn CSSTrackComputedStyleUpdatesParams::to_json(
   self : CSSTrackComputedStyleUpdatesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["propertiesToTrack"] = Json::array(
     self.properties_to_track.map(item => item.to_json()),
   )
@@ -5371,7 +5371,7 @@ pub(all) struct CSSTrackComputedStyleUpdatesForNodeParams {
 pub fn CSSTrackComputedStyleUpdatesForNodeParams::to_json(
   self : CSSTrackComputedStyleUpdatesForNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -5424,7 +5424,7 @@ pub(all) struct CSSComputedStyleUpdatedEventParams {
 pub fn CSSComputedStyleUpdatedEventParams::to_json(
   self : CSSComputedStyleUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
 }
@@ -5488,7 +5488,7 @@ pub(all) struct CSSFontsUpdatedEventParams {
 pub fn CSSFontsUpdatedEventParams::to_json(
   self : CSSFontsUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.font is Some(value) {
     fields["font"] = value.to_json()
   }
@@ -5574,7 +5574,7 @@ pub(all) struct CSSStyleSheetAddedEventParams {
 pub fn CSSStyleSheetAddedEventParams::to_json(
   self : CSSStyleSheetAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["header"] = self.header.to_json()
   Json::object(fields)
 }
@@ -5638,7 +5638,7 @@ pub(all) struct CSSStyleSheetChangedEventParams {
 pub fn CSSStyleSheetChangedEventParams::to_json(
   self : CSSStyleSheetChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   Json::object(fields)
 }
@@ -5702,7 +5702,7 @@ pub(all) struct CSSStyleSheetRemovedEventParams {
 pub fn CSSStyleSheetRemovedEventParams::to_json(
   self : CSSStyleSheetRemovedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["styleSheetId"] = self.style_sheet_id.to_json()
   Json::object(fields)
 }

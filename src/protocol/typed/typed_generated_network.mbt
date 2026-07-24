@@ -55,7 +55,7 @@ pub(all) struct NetworkAssociatedCookie {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkAssociatedCookie::to_json(self : NetworkAssociatedCookie) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cookie"] = self.cookie.to_json()
   fields["blockedReasons"] = Json::array(
     self.blocked_reasons.map(item => item.to_json()),
@@ -112,7 +112,7 @@ pub(all) struct NetworkAuthChallenge {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkAuthChallenge::to_json(self : NetworkAuthChallenge) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.source is Some(value) {
     fields["source"] = Json::string(value)
   }
@@ -160,7 +160,7 @@ pub(all) struct NetworkAuthChallengeResponse {
 pub fn NetworkAuthChallengeResponse::to_json(
   self : NetworkAuthChallengeResponse,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["response"] = Json::string(self.response)
   if self.username is Some(value) {
     fields["username"] = Json::string(value)
@@ -242,7 +242,7 @@ pub(all) struct NetworkBlockedSetCookieWithReason {
 pub fn NetworkBlockedSetCookieWithReason::to_json(
   self : NetworkBlockedSetCookieWithReason,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["blockedReasons"] = Json::array(
     self.blocked_reasons.map(item => item.to_json()),
   )
@@ -297,7 +297,7 @@ pub(all) struct NetworkBlockPattern {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkBlockPattern::to_json(self : NetworkBlockPattern) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["urlPattern"] = Json::string(self.url_pattern)
   fields["block"] = Json::boolean(self.block)
   Json::object(fields)
@@ -340,7 +340,7 @@ pub(all) struct NetworkCachedResource {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkCachedResource::to_json(self : NetworkCachedResource) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["type"] = self.type_.to_json()
   if self.response is Some(value) {
@@ -428,7 +428,7 @@ pub(all) struct NetworkChallengeEventDetails {
 pub fn NetworkChallengeEventDetails::to_json(
   self : NetworkChallengeEventDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["challengeResult"] = Json::string(self.challenge_result)
   fields["challenge"] = Json::string(self.challenge)
   Json::object(fields)
@@ -472,7 +472,7 @@ pub(all) struct NetworkClientSecurityState {
 pub fn NetworkClientSecurityState::to_json(
   self : NetworkClientSecurityState,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["initiatorIsSecureContext"] = Json::boolean(
     self.initiator_is_secure_context,
   )
@@ -556,7 +556,7 @@ pub(all) struct NetworkConnectTiming {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkConnectTiming::to_json(self : NetworkConnectTiming) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestTime"] = Json::number(self.request_time)
   Json::object(fields)
 }
@@ -668,7 +668,7 @@ pub(all) struct NetworkContentSecurityPolicyStatus {
 pub fn NetworkContentSecurityPolicyStatus::to_json(
   self : NetworkContentSecurityPolicyStatus,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["effectiveDirectives"] = Json::string(self.effective_directives)
   fields["isEnforced"] = Json::boolean(self.is_enforced)
   fields["source"] = self.source.to_json()
@@ -728,7 +728,7 @@ pub(all) struct NetworkCookie {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkCookie::to_json(self : NetworkCookie) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   fields["domain"] = Json::string(self.domain)
@@ -896,7 +896,7 @@ pub(all) struct NetworkCookieParam {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkCookieParam::to_json(self : NetworkCookieParam) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   if self.url is Some(value) {
@@ -998,7 +998,7 @@ pub(all) struct NetworkCookiePartitionKey {
 pub fn NetworkCookiePartitionKey::to_json(
   self : NetworkCookiePartitionKey,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["topLevelSite"] = Json::string(self.top_level_site)
   fields["hasCrossSiteAncestor"] = Json::boolean(self.has_cross_site_ancestor)
   Json::object(fields)
@@ -1179,7 +1179,7 @@ pub(all) struct NetworkCorsErrorStatus {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkCorsErrorStatus::to_json(self : NetworkCorsErrorStatus) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["corsError"] = self.cors_error.to_json()
   fields["failedParameter"] = Json::string(self.failed_parameter)
   Json::object(fields)
@@ -1225,7 +1225,7 @@ pub(all) struct NetworkCreationEventDetails {
 pub fn NetworkCreationEventDetails::to_json(
   self : NetworkCreationEventDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fetchResult"] = self.fetch_result.to_json()
   if self.new_session is Some(value) {
     fields["newSession"] = value.to_json()
@@ -1283,7 +1283,7 @@ pub(all) struct NetworkCrossOriginEmbedderPolicyStatus {
 pub fn NetworkCrossOriginEmbedderPolicyStatus::to_json(
   self : NetworkCrossOriginEmbedderPolicyStatus,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["value"] = self.value.to_json()
   fields["reportOnlyValue"] = self.report_only_value.to_json()
   if self.reporting_endpoint is Some(value) {
@@ -1378,7 +1378,7 @@ pub(all) struct NetworkCrossOriginOpenerPolicyStatus {
 pub fn NetworkCrossOriginOpenerPolicyStatus::to_json(
   self : NetworkCrossOriginOpenerPolicyStatus,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["value"] = self.value.to_json()
   fields["reportOnlyValue"] = self.report_only_value.to_json()
   if self.reporting_endpoint is Some(value) {
@@ -1476,7 +1476,7 @@ pub(all) struct NetworkDeviceBoundSession {
 pub fn NetworkDeviceBoundSession::to_json(
   self : NetworkDeviceBoundSession,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = self.key.to_json()
   fields["refreshUrl"] = Json::string(self.refresh_url)
   fields["inclusionRules"] = self.inclusion_rules.to_json()
@@ -1561,7 +1561,7 @@ pub(all) struct NetworkDeviceBoundSessionCookieCraving {
 pub fn NetworkDeviceBoundSessionCookieCraving::to_json(
   self : NetworkDeviceBoundSessionCookieCraving,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["domain"] = Json::string(self.domain)
   fields["path"] = Json::string(self.path)
@@ -1653,7 +1653,7 @@ pub(all) struct NetworkDeviceBoundSessionFailedRequest {
 pub fn NetworkDeviceBoundSessionFailedRequest::to_json(
   self : NetworkDeviceBoundSessionFailedRequest,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestUrl"] = Json::string(self.request_url)
   if self.net_error is Some(value) {
     fields["netError"] = Json::string(value)
@@ -1747,7 +1747,7 @@ pub(all) struct NetworkDeviceBoundSessionInclusionRules {
 pub fn NetworkDeviceBoundSessionInclusionRules::to_json(
   self : NetworkDeviceBoundSessionInclusionRules,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["includeSite"] = Json::boolean(self.include_site)
   fields["urlRules"] = Json::array(self.url_rules.map(item => item.to_json()))
@@ -1797,7 +1797,7 @@ pub(all) struct NetworkDeviceBoundSessionKey {
 pub fn NetworkDeviceBoundSessionKey::to_json(
   self : NetworkDeviceBoundSessionKey,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["site"] = Json::string(self.site)
   fields["id"] = Json::string(self.id)
   Json::object(fields)
@@ -1839,7 +1839,7 @@ pub(all) struct NetworkDeviceBoundSessionUrlRule {
 pub fn NetworkDeviceBoundSessionUrlRule::to_json(
   self : NetworkDeviceBoundSessionUrlRule,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ruleType"] = Json::string(self.rule_type)
   fields["hostPattern"] = Json::string(self.host_pattern)
   fields["pathPrefix"] = Json::string(self.path_prefix)
@@ -1886,7 +1886,7 @@ pub(all) struct NetworkDeviceBoundSessionWithUsage {
 pub fn NetworkDeviceBoundSessionWithUsage::to_json(
   self : NetworkDeviceBoundSessionWithUsage,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sessionKey"] = self.session_key.to_json()
   fields["usage"] = Json::string(self.usage)
   Json::object(fields)
@@ -1968,7 +1968,7 @@ pub(all) struct NetworkDirectTCPSocketOptions {
 pub fn NetworkDirectTCPSocketOptions::to_json(
   self : NetworkDirectTCPSocketOptions,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["noDelay"] = Json::boolean(self.no_delay)
   if self.keep_alive_delay is Some(value) {
     fields["keepAliveDelay"] = Json::number(value)
@@ -2031,7 +2031,7 @@ pub(all) struct NetworkDirectUDPMessage {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkDirectUDPMessage::to_json(self : NetworkDirectUDPMessage) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["data"] = Json::string(self.data)
   if self.remote_addr is Some(value) {
     fields["remoteAddr"] = Json::string(value)
@@ -2090,7 +2090,7 @@ pub(all) struct NetworkDirectUDPSocketOptions {
 pub fn NetworkDirectUDPSocketOptions::to_json(
   self : NetworkDirectUDPSocketOptions,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.remote_addr is Some(value) {
     fields["remoteAddr"] = Json::string(value)
   }
@@ -2221,7 +2221,7 @@ pub(all) struct NetworkExemptedSetCookieWithReason {
 pub fn NetworkExemptedSetCookieWithReason::to_json(
   self : NetworkExemptedSetCookieWithReason,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["exemptionReason"] = self.exemption_reason.to_json()
   fields["cookieLine"] = Json::string(self.cookie_line)
   fields["cookie"] = self.cookie.to_json()
@@ -2300,7 +2300,7 @@ pub(all) struct NetworkInitiator {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkInitiator::to_json(self : NetworkInitiator) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.stack is Some(value) {
     fields["stack"] = value.to_json()
@@ -2507,7 +2507,7 @@ pub(all) struct NetworkLoadNetworkResourceOptions {
 pub fn NetworkLoadNetworkResourceOptions::to_json(
   self : NetworkLoadNetworkResourceOptions,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["disableCache"] = Json::boolean(self.disable_cache)
   fields["includeCredentials"] = Json::boolean(self.include_credentials)
   Json::object(fields)
@@ -2556,7 +2556,7 @@ pub(all) struct NetworkLoadNetworkResourcePageResult {
 pub fn NetworkLoadNetworkResourcePageResult::to_json(
   self : NetworkLoadNetworkResourcePageResult,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["success"] = Json::boolean(self.success)
   if self.net_error is Some(value) {
     fields["netError"] = Json::number(value)
@@ -2701,7 +2701,7 @@ pub(all) struct NetworkNetworkConditions {
 pub fn NetworkNetworkConditions::to_json(
   self : NetworkNetworkConditions,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["urlPattern"] = Json::string(self.url_pattern)
   fields["latency"] = Json::number(self.latency)
   fields["downloadThroughput"] = Json::number(self.download_throughput)
@@ -2774,7 +2774,7 @@ pub(all) struct NetworkPostDataEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkPostDataEntry::to_json(self : NetworkPostDataEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.bytes is Some(value) {
     fields["bytes"] = Json::string(value)
   }
@@ -2816,7 +2816,7 @@ pub(all) struct NetworkRefreshEventDetails {
 pub fn NetworkRefreshEventDetails::to_json(
   self : NetworkRefreshEventDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["refreshResult"] = Json::string(self.refresh_result)
   if self.fetch_result is Some(value) {
     fields["fetchResult"] = value.to_json()
@@ -2956,7 +2956,7 @@ pub(all) struct NetworkReportingApiEndpoint {
 pub fn NetworkReportingApiEndpoint::to_json(
   self : NetworkReportingApiEndpoint,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["groupName"] = Json::string(self.group_name)
   Json::object(fields)
@@ -3006,7 +3006,7 @@ pub(all) struct NetworkReportingApiReport {
 pub fn NetworkReportingApiReport::to_json(
   self : NetworkReportingApiReport,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   fields["initiatorUrl"] = Json::string(self.initiator_url)
   fields["destination"] = Json::string(self.destination)
@@ -3119,7 +3119,7 @@ pub(all) struct NetworkRequest {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkRequest::to_json(self : NetworkRequest) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.url_fragment is Some(value) {
     fields["urlFragment"] = Json::string(value)
@@ -3265,7 +3265,7 @@ pub(all) struct NetworkRequestPattern {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkRequestPattern::to_json(self : NetworkRequestPattern) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.url_pattern is Some(value) {
     fields["urlPattern"] = Json::string(value)
   }
@@ -3373,7 +3373,7 @@ pub(all) struct NetworkResourceTiming {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkResourceTiming::to_json(self : NetworkResourceTiming) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestTime"] = Json::number(self.request_time)
   fields["proxyStart"] = Json::number(self.proxy_start)
   fields["proxyEnd"] = Json::number(self.proxy_end)
@@ -3543,7 +3543,7 @@ pub(all) struct NetworkResponse {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkResponse::to_json(self : NetworkResponse) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["status"] = Json::number(self.status.to_double())
   fields["statusText"] = Json::string(self.status_text)
@@ -3733,7 +3733,7 @@ pub(all) struct NetworkSecurityDetails {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkSecurityDetails::to_json(self : NetworkSecurityDetails) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["protocol"] = Json::string(self.protocol)
   fields["keyExchange"] = Json::string(self.key_exchange)
   if self.key_exchange_group is Some(value) {
@@ -3841,7 +3841,7 @@ pub(all) struct NetworkSecurityIsolationStatus {
 pub fn NetworkSecurityIsolationStatus::to_json(
   self : NetworkSecurityIsolationStatus,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.coop is Some(value) {
     fields["coop"] = value.to_json()
   }
@@ -3943,7 +3943,7 @@ pub(all) struct NetworkServiceWorkerRouterInfo {
 pub fn NetworkServiceWorkerRouterInfo::to_json(
   self : NetworkServiceWorkerRouterInfo,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.rule_id_matched is Some(value) {
     fields["ruleIdMatched"] = Json::number(value.to_double())
   }
@@ -4079,7 +4079,7 @@ pub(all) struct NetworkSignedCertificateTimestamp {
 pub fn NetworkSignedCertificateTimestamp::to_json(
   self : NetworkSignedCertificateTimestamp,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["status"] = Json::string(self.status)
   fields["origin"] = Json::string(self.origin)
   fields["logDescription"] = Json::string(self.log_description)
@@ -4141,7 +4141,7 @@ pub(all) struct NetworkSignedExchangeError {
 pub fn NetworkSignedExchangeError::to_json(
   self : NetworkSignedExchangeError,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["message"] = Json::string(self.message)
   if self.signature_index is Some(value) {
     fields["signatureIndex"] = Json::number(value.to_double())
@@ -4232,7 +4232,7 @@ pub(all) struct NetworkSignedExchangeHeader {
 pub fn NetworkSignedExchangeHeader::to_json(
   self : NetworkSignedExchangeHeader,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestUrl"] = Json::string(self.request_url)
   fields["responseCode"] = Json::number(self.response_code.to_double())
   fields["responseHeaders"] = self.response_headers.to_json()
@@ -4297,7 +4297,7 @@ pub(all) struct NetworkSignedExchangeInfo {
 pub fn NetworkSignedExchangeInfo::to_json(
   self : NetworkSignedExchangeInfo,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["outerResponse"] = self.outer_response.to_json()
   fields["hasExtraInfo"] = Json::boolean(self.has_extra_info)
   if self.header is Some(value) {
@@ -4375,7 +4375,7 @@ pub(all) struct NetworkSignedExchangeSignature {
 pub fn NetworkSignedExchangeSignature::to_json(
   self : NetworkSignedExchangeSignature,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["label"] = Json::string(self.label)
   fields["signature"] = Json::string(self.signature)
   fields["integrity"] = Json::string(self.integrity)
@@ -4450,7 +4450,7 @@ pub(all) struct NetworkTerminationEventDetails {
 pub fn NetworkTerminationEventDetails::to_json(
   self : NetworkTerminationEventDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["deletionReason"] = Json::string(self.deletion_reason)
   Json::object(fields)
 }
@@ -4560,7 +4560,7 @@ pub(all) struct NetworkTrustTokenParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkTrustTokenParams::to_json(self : NetworkTrustTokenParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["operation"] = self.operation.to_json()
   fields["refreshPolicy"] = Json::string(self.refresh_policy)
   if self.issuers is Some(value) {
@@ -4617,7 +4617,7 @@ pub(all) struct NetworkWebSocketFrame {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkWebSocketFrame::to_json(self : NetworkWebSocketFrame) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["opcode"] = Json::number(self.opcode)
   fields["mask"] = Json::boolean(self.mask)
   fields["payloadData"] = Json::string(self.payload_data)
@@ -4659,7 +4659,7 @@ pub(all) struct NetworkWebSocketRequest {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkWebSocketRequest::to_json(self : NetworkWebSocketRequest) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["headers"] = self.headers.to_json()
   Json::object(fields)
 }
@@ -4704,7 +4704,7 @@ pub(all) struct NetworkWebSocketResponse {
 pub fn NetworkWebSocketResponse::to_json(
   self : NetworkWebSocketResponse,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["status"] = Json::number(self.status.to_double())
   fields["statusText"] = Json::string(self.status_text)
   fields["headers"] = self.headers.to_json()
@@ -5007,7 +5007,7 @@ pub(all) struct NetworkConfigureDurableMessagesParams {
 pub fn NetworkConfigureDurableMessagesParams::to_json(
   self : NetworkConfigureDurableMessagesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.max_total_buffer_size is Some(value) {
     fields["maxTotalBufferSize"] = Json::number(value.to_double())
   }
@@ -5070,7 +5070,7 @@ pub(all) struct NetworkContinueInterceptedRequestParams {
 pub fn NetworkContinueInterceptedRequestParams::to_json(
   self : NetworkContinueInterceptedRequestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["interceptionId"] = self.interception_id.to_json()
   if self.error_reason is Some(value) {
     fields["errorReason"] = value.to_json()
@@ -5146,7 +5146,7 @@ pub(all) struct NetworkDeleteCookiesParams {
 pub fn NetworkDeleteCookiesParams::to_json(
   self : NetworkDeleteCookiesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   if self.url is Some(value) {
     fields["url"] = Json::string(value)
@@ -5230,7 +5230,7 @@ pub(all) struct NetworkEmulateNetworkConditionsParams {
 pub fn NetworkEmulateNetworkConditionsParams::to_json(
   self : NetworkEmulateNetworkConditionsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["offline"] = Json::boolean(self.offline)
   fields["latency"] = Json::number(self.latency)
   fields["downloadThroughput"] = Json::number(self.download_throughput)
@@ -5297,7 +5297,7 @@ pub(all) struct NetworkEmulateNetworkConditionsByRuleParams {
 pub fn NetworkEmulateNetworkConditionsByRuleParams::to_json(
   self : NetworkEmulateNetworkConditionsByRuleParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["offline"] = Json::boolean(self.offline)
   fields["matchedNetworkConditions"] = Json::array(
     self.matched_network_conditions.map(item => item.to_json()),
@@ -5393,7 +5393,7 @@ pub(all) struct NetworkEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkEnableParams::to_json(self : NetworkEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.max_total_buffer_size is Some(value) {
     fields["maxTotalBufferSize"] = Json::number(value.to_double())
   }
@@ -5454,7 +5454,7 @@ pub(all) struct NetworkEnableDeviceBoundSessionsParams {
 pub fn NetworkEnableDeviceBoundSessionsParams::to_json(
   self : NetworkEnableDeviceBoundSessionsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -5505,7 +5505,7 @@ pub(all) struct NetworkEnableReportingApiParams {
 pub fn NetworkEnableReportingApiParams::to_json(
   self : NetworkEnableReportingApiParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enable"] = Json::boolean(self.enable)
   Json::object(fields)
 }
@@ -5556,7 +5556,7 @@ pub(all) struct NetworkFetchSchemefulSiteParams {
 pub fn NetworkFetchSchemefulSiteParams::to_json(
   self : NetworkFetchSchemefulSiteParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -5702,7 +5702,7 @@ pub(all) struct NetworkGetCertificateParams {
 pub fn NetworkGetCertificateParams::to_json(
   self : NetworkGetCertificateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   Json::object(fields)
 }
@@ -5789,7 +5789,7 @@ pub(all) struct NetworkGetCookiesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkGetCookiesParams::to_json(self : NetworkGetCookiesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.urls is Some(value) {
     fields["urls"] = Json::array(value.map(item => Json::string(item)))
   }
@@ -5876,7 +5876,7 @@ pub(all) struct NetworkGetRequestPostDataParams {
 pub fn NetworkGetRequestPostDataParams::to_json(
   self : NetworkGetRequestPostDataParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -5966,7 +5966,7 @@ pub(all) struct NetworkGetResponseBodyParams {
 pub fn NetworkGetResponseBodyParams::to_json(
   self : NetworkGetResponseBodyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -6050,7 +6050,7 @@ pub(all) struct NetworkGetResponseBodyForInterceptionParams {
 pub fn NetworkGetResponseBodyForInterceptionParams::to_json(
   self : NetworkGetResponseBodyForInterceptionParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["interceptionId"] = self.interception_id.to_json()
   Json::object(fields)
 }
@@ -6138,7 +6138,7 @@ pub(all) struct NetworkGetSecurityIsolationStatusParams {
 pub fn NetworkGetSecurityIsolationStatusParams::to_json(
   self : NetworkGetSecurityIsolationStatusParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
   }
@@ -6228,7 +6228,7 @@ pub(all) struct NetworkLoadNetworkResourceParams {
 pub fn NetworkLoadNetworkResourceParams::to_json(
   self : NetworkLoadNetworkResourceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
   }
@@ -6322,7 +6322,7 @@ pub(all) struct NetworkOverrideNetworkStateParams {
 pub fn NetworkOverrideNetworkStateParams::to_json(
   self : NetworkOverrideNetworkStateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["offline"] = Json::boolean(self.offline)
   fields["latency"] = Json::number(self.latency)
   fields["downloadThroughput"] = Json::number(self.download_throughput)
@@ -6377,7 +6377,7 @@ pub(all) struct NetworkReplayXHRParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkReplayXHRParams::to_json(self : NetworkReplayXHRParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -6427,7 +6427,7 @@ pub(all) struct NetworkSearchInResponseBodyParams {
 pub fn NetworkSearchInResponseBodyParams::to_json(
   self : NetworkSearchInResponseBodyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["query"] = Json::string(self.query)
   if self.case_sensitive is Some(value) {
@@ -6523,7 +6523,7 @@ pub(all) struct NetworkSetAcceptedEncodingsParams {
 pub fn NetworkSetAcceptedEncodingsParams::to_json(
   self : NetworkSetAcceptedEncodingsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["encodings"] = Json::array(self.encodings.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -6574,7 +6574,7 @@ pub(all) struct NetworkSetAttachDebugStackParams {
 pub fn NetworkSetAttachDebugStackParams::to_json(
   self : NetworkSetAttachDebugStackParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -6626,7 +6626,7 @@ pub(all) struct NetworkSetBlockedURLsParams {
 pub fn NetworkSetBlockedURLsParams::to_json(
   self : NetworkSetBlockedURLsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.url_patterns is Some(value) {
     fields["urlPatterns"] = Json::array(value.map(item => item.to_json()))
   }
@@ -6678,7 +6678,7 @@ pub(all) struct NetworkSetBypassServiceWorkerParams {
 pub fn NetworkSetBypassServiceWorkerParams::to_json(
   self : NetworkSetBypassServiceWorkerParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["bypass"] = Json::boolean(self.bypass)
   Json::object(fields)
 }
@@ -6729,7 +6729,7 @@ pub(all) struct NetworkSetCacheDisabledParams {
 pub fn NetworkSetCacheDisabledParams::to_json(
   self : NetworkSetCacheDisabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cacheDisabled"] = Json::boolean(self.cache_disabled)
   Json::object(fields)
 }
@@ -6786,7 +6786,7 @@ pub(all) struct NetworkSetCookieParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkSetCookieParams::to_json(self : NetworkSetCookieParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   if self.url is Some(value) {
@@ -6904,7 +6904,7 @@ pub(all) struct NetworkSetCookieControlsParams {
 pub fn NetworkSetCookieControlsParams::to_json(
   self : NetworkSetCookieControlsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enableThirdPartyCookieRestriction"] = Json::boolean(
     self.enable_third_party_cookie_restriction,
   )
@@ -6957,7 +6957,7 @@ pub(all) struct NetworkSetCookiesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn NetworkSetCookiesParams::to_json(self : NetworkSetCookiesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cookies"] = Json::array(self.cookies.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -7004,7 +7004,7 @@ pub(all) struct NetworkSetExtraHTTPHeadersParams {
 pub fn NetworkSetExtraHTTPHeadersParams::to_json(
   self : NetworkSetExtraHTTPHeadersParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["headers"] = self.headers.to_json()
   Json::object(fields)
 }
@@ -7055,7 +7055,7 @@ pub(all) struct NetworkSetRequestInterceptionParams {
 pub fn NetworkSetRequestInterceptionParams::to_json(
   self : NetworkSetRequestInterceptionParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["patterns"] = Json::array(self.patterns.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -7109,7 +7109,7 @@ pub(all) struct NetworkSetUserAgentOverrideParams {
 pub fn NetworkSetUserAgentOverrideParams::to_json(
   self : NetworkSetUserAgentOverrideParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["userAgent"] = Json::string(self.user_agent)
   if self.accept_language is Some(value) {
     fields["acceptLanguage"] = Json::string(value)
@@ -7169,7 +7169,7 @@ pub(all) struct NetworkStreamResourceContentParams {
 pub fn NetworkStreamResourceContentParams::to_json(
   self : NetworkStreamResourceContentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -7255,7 +7255,7 @@ pub(all) struct NetworkTakeResponseBodyForInterceptionAsStreamParams {
 pub fn NetworkTakeResponseBodyForInterceptionAsStreamParams::to_json(
   self : NetworkTakeResponseBodyForInterceptionAsStreamParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["interceptionId"] = self.interception_id.to_json()
   Json::object(fields)
 }
@@ -7345,7 +7345,7 @@ pub(all) struct NetworkDataReceivedEventParams {
 pub fn NetworkDataReceivedEventParams::to_json(
   self : NetworkDataReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["dataLength"] = Json::number(self.data_length.to_double())
@@ -7434,7 +7434,7 @@ pub(all) struct NetworkDeviceBoundSessionEventOccurredEventParams {
 pub fn NetworkDeviceBoundSessionEventOccurredEventParams::to_json(
   self : NetworkDeviceBoundSessionEventOccurredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventId"] = self.event_id.to_json()
   fields["site"] = Json::string(self.site)
   fields["succeeded"] = Json::boolean(self.succeeded)
@@ -7543,7 +7543,7 @@ pub(all) struct NetworkDeviceBoundSessionsAddedEventParams {
 pub fn NetworkDeviceBoundSessionsAddedEventParams::to_json(
   self : NetworkDeviceBoundSessionsAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sessions"] = Json::array(self.sessions.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -7612,7 +7612,7 @@ pub(all) struct NetworkDirectTCPSocketAbortedEventParams {
 pub fn NetworkDirectTCPSocketAbortedEventParams::to_json(
   self : NetworkDirectTCPSocketAbortedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["errorMessage"] = Json::string(self.error_message)
   fields["timestamp"] = self.timestamp.to_json()
@@ -7686,7 +7686,7 @@ pub(all) struct NetworkDirectTCPSocketChunkReceivedEventParams {
 pub fn NetworkDirectTCPSocketChunkReceivedEventParams::to_json(
   self : NetworkDirectTCPSocketChunkReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["data"] = Json::string(self.data)
   fields["timestamp"] = self.timestamp.to_json()
@@ -7761,7 +7761,7 @@ pub(all) struct NetworkDirectTCPSocketChunkSentEventParams {
 pub fn NetworkDirectTCPSocketChunkSentEventParams::to_json(
   self : NetworkDirectTCPSocketChunkSentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["data"] = Json::string(self.data)
   fields["timestamp"] = self.timestamp.to_json()
@@ -7832,7 +7832,7 @@ pub(all) struct NetworkDirectTCPSocketClosedEventParams {
 pub fn NetworkDirectTCPSocketClosedEventParams::to_json(
   self : NetworkDirectTCPSocketClosedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
@@ -7905,7 +7905,7 @@ pub(all) struct NetworkDirectTCPSocketCreatedEventParams {
 pub fn NetworkDirectTCPSocketCreatedEventParams::to_json(
   self : NetworkDirectTCPSocketCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["remoteAddr"] = Json::string(self.remote_addr)
   fields["remotePort"] = Json::number(self.remote_port.to_double())
@@ -7997,7 +7997,7 @@ pub(all) struct NetworkDirectTCPSocketOpenedEventParams {
 pub fn NetworkDirectTCPSocketOpenedEventParams::to_json(
   self : NetworkDirectTCPSocketOpenedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["remoteAddr"] = Json::string(self.remote_addr)
   fields["remotePort"] = Json::number(self.remote_port.to_double())
@@ -8085,7 +8085,7 @@ pub(all) struct NetworkDirectUDPSocketAbortedEventParams {
 pub fn NetworkDirectUDPSocketAbortedEventParams::to_json(
   self : NetworkDirectUDPSocketAbortedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["errorMessage"] = Json::string(self.error_message)
   fields["timestamp"] = self.timestamp.to_json()
@@ -8159,7 +8159,7 @@ pub(all) struct NetworkDirectUDPSocketChunkReceivedEventParams {
 pub fn NetworkDirectUDPSocketChunkReceivedEventParams::to_json(
   self : NetworkDirectUDPSocketChunkReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["message"] = self.message.to_json()
   fields["timestamp"] = self.timestamp.to_json()
@@ -8236,7 +8236,7 @@ pub(all) struct NetworkDirectUDPSocketChunkSentEventParams {
 pub fn NetworkDirectUDPSocketChunkSentEventParams::to_json(
   self : NetworkDirectUDPSocketChunkSentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["message"] = self.message.to_json()
   fields["timestamp"] = self.timestamp.to_json()
@@ -8309,7 +8309,7 @@ pub(all) struct NetworkDirectUDPSocketClosedEventParams {
 pub fn NetworkDirectUDPSocketClosedEventParams::to_json(
   self : NetworkDirectUDPSocketClosedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
@@ -8380,7 +8380,7 @@ pub(all) struct NetworkDirectUDPSocketCreatedEventParams {
 pub fn NetworkDirectUDPSocketCreatedEventParams::to_json(
   self : NetworkDirectUDPSocketCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["options"] = self.options.to_json()
   fields["timestamp"] = self.timestamp.to_json()
@@ -8460,7 +8460,7 @@ pub(all) struct NetworkDirectUDPSocketJoinedMulticastGroupEventParams {
 pub fn NetworkDirectUDPSocketJoinedMulticastGroupEventParams::to_json(
   self : NetworkDirectUDPSocketJoinedMulticastGroupEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["IPAddress"] = Json::string(self.ipaddress)
   Json::object(fields)
@@ -8530,7 +8530,7 @@ pub(all) struct NetworkDirectUDPSocketLeftMulticastGroupEventParams {
 pub fn NetworkDirectUDPSocketLeftMulticastGroupEventParams::to_json(
   self : NetworkDirectUDPSocketLeftMulticastGroupEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["IPAddress"] = Json::string(self.ipaddress)
   Json::object(fields)
@@ -8604,7 +8604,7 @@ pub(all) struct NetworkDirectUDPSocketOpenedEventParams {
 pub fn NetworkDirectUDPSocketOpenedEventParams::to_json(
   self : NetworkDirectUDPSocketOpenedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   fields["localAddr"] = Json::string(self.local_addr)
   fields["localPort"] = Json::number(self.local_port.to_double())
@@ -8694,7 +8694,7 @@ pub(all) struct NetworkEventSourceMessageReceivedEventParams {
 pub fn NetworkEventSourceMessageReceivedEventParams::to_json(
   self : NetworkEventSourceMessageReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["eventName"] = Json::string(self.event_name)
@@ -8776,7 +8776,7 @@ pub(all) struct NetworkLoadingFailedEventParams {
 pub fn NetworkLoadingFailedEventParams::to_json(
   self : NetworkLoadingFailedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["type"] = self.type_.to_json()
@@ -8872,7 +8872,7 @@ pub(all) struct NetworkLoadingFinishedEventParams {
 pub fn NetworkLoadingFinishedEventParams::to_json(
   self : NetworkLoadingFinishedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["encodedDataLength"] = Json::number(self.encoded_data_length)
@@ -8961,7 +8961,7 @@ pub(all) struct NetworkReportingApiEndpointsChangedForOriginEventParams {
 pub fn NetworkReportingApiEndpointsChangedForOriginEventParams::to_json(
   self : NetworkReportingApiEndpointsChangedForOriginEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["endpoints"] = Json::array(self.endpoints.map(item => item.to_json()))
   Json::object(fields)
@@ -9033,7 +9033,7 @@ pub(all) struct NetworkReportingApiReportAddedEventParams {
 pub fn NetworkReportingApiReportAddedEventParams::to_json(
   self : NetworkReportingApiReportAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["report"] = self.report.to_json()
   Json::object(fields)
 }
@@ -9097,7 +9097,7 @@ pub(all) struct NetworkReportingApiReportUpdatedEventParams {
 pub fn NetworkReportingApiReportUpdatedEventParams::to_json(
   self : NetworkReportingApiReportUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["report"] = self.report.to_json()
   Json::object(fields)
 }
@@ -9172,7 +9172,7 @@ pub(all) struct NetworkRequestInterceptedEventParams {
 pub fn NetworkRequestInterceptedEventParams::to_json(
   self : NetworkRequestInterceptedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["interceptionId"] = self.interception_id.to_json()
   fields["request"] = self.request.to_json()
   fields["frameId"] = self.frame_id.to_json()
@@ -9299,7 +9299,7 @@ pub(all) struct NetworkRequestServedFromCacheEventParams {
 pub fn NetworkRequestServedFromCacheEventParams::to_json(
   self : NetworkRequestServedFromCacheEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -9375,7 +9375,7 @@ pub(all) struct NetworkRequestWillBeSentEventParams {
 pub fn NetworkRequestWillBeSentEventParams::to_json(
   self : NetworkRequestWillBeSentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["loaderId"] = self.loader_id.to_json()
   fields["documentURL"] = Json::string(self.document_url)
@@ -9509,7 +9509,7 @@ pub(all) struct NetworkRequestWillBeSentExtraInfoEventParams {
 pub fn NetworkRequestWillBeSentExtraInfoEventParams::to_json(
   self : NetworkRequestWillBeSentExtraInfoEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["associatedCookies"] = Json::array(
     self.associated_cookies.map(item => item.to_json()),
@@ -9630,7 +9630,7 @@ pub(all) struct NetworkResourceChangedPriorityEventParams {
 pub fn NetworkResourceChangedPriorityEventParams::to_json(
   self : NetworkResourceChangedPriorityEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["newPriority"] = self.new_priority.to_json()
   fields["timestamp"] = self.timestamp.to_json()
@@ -9708,7 +9708,7 @@ pub(all) struct NetworkResponseReceivedEventParams {
 pub fn NetworkResponseReceivedEventParams::to_json(
   self : NetworkResponseReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["loaderId"] = self.loader_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
@@ -9800,7 +9800,7 @@ pub(all) struct NetworkResponseReceivedEarlyHintsEventParams {
 pub fn NetworkResponseReceivedEarlyHintsEventParams::to_json(
   self : NetworkResponseReceivedEarlyHintsEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["headers"] = self.headers.to_json()
   Json::object(fields)
@@ -9876,7 +9876,7 @@ pub(all) struct NetworkResponseReceivedExtraInfoEventParams {
 pub fn NetworkResponseReceivedExtraInfoEventParams::to_json(
   self : NetworkResponseReceivedExtraInfoEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["blockedCookies"] = Json::array(
     self.blocked_cookies.map(item => item.to_json()),
@@ -9994,7 +9994,7 @@ pub(all) struct NetworkSignedExchangeReceivedEventParams {
 pub fn NetworkSignedExchangeReceivedEventParams::to_json(
   self : NetworkSignedExchangeReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["info"] = self.info.to_json()
   Json::object(fields)
@@ -10067,7 +10067,7 @@ pub(all) struct NetworkTrustTokenOperationDoneEventParams {
 pub fn NetworkTrustTokenOperationDoneEventParams::to_json(
   self : NetworkTrustTokenOperationDoneEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["status"] = Json::string(self.status)
   fields["type"] = self.type_.to_json()
   fields["requestId"] = self.request_id.to_json()
@@ -10156,7 +10156,7 @@ pub(all) struct NetworkWebSocketClosedEventParams {
 pub fn NetworkWebSocketClosedEventParams::to_json(
   self : NetworkWebSocketClosedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
@@ -10226,7 +10226,7 @@ pub(all) struct NetworkWebSocketCreatedEventParams {
 pub fn NetworkWebSocketCreatedEventParams::to_json(
   self : NetworkWebSocketCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["url"] = Json::string(self.url)
   if self.initiator is Some(value) {
@@ -10301,7 +10301,7 @@ pub(all) struct NetworkWebSocketFrameErrorEventParams {
 pub fn NetworkWebSocketFrameErrorEventParams::to_json(
   self : NetworkWebSocketFrameErrorEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["errorMessage"] = Json::string(self.error_message)
@@ -10375,7 +10375,7 @@ pub(all) struct NetworkWebSocketFrameReceivedEventParams {
 pub fn NetworkWebSocketFrameReceivedEventParams::to_json(
   self : NetworkWebSocketFrameReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["response"] = self.response.to_json()
@@ -10449,7 +10449,7 @@ pub(all) struct NetworkWebSocketFrameSentEventParams {
 pub fn NetworkWebSocketFrameSentEventParams::to_json(
   self : NetworkWebSocketFrameSentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["response"] = self.response.to_json()
@@ -10523,7 +10523,7 @@ pub(all) struct NetworkWebSocketHandshakeResponseReceivedEventParams {
 pub fn NetworkWebSocketHandshakeResponseReceivedEventParams::to_json(
   self : NetworkWebSocketHandshakeResponseReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["response"] = self.response.to_json()
@@ -10601,7 +10601,7 @@ pub(all) struct NetworkWebSocketWillSendHandshakeRequestEventParams {
 pub fn NetworkWebSocketWillSendHandshakeRequestEventParams::to_json(
   self : NetworkWebSocketWillSendHandshakeRequestEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   fields["wallTime"] = self.wall_time.to_json()
@@ -10681,7 +10681,7 @@ pub(all) struct NetworkWebTransportClosedEventParams {
 pub fn NetworkWebTransportClosedEventParams::to_json(
   self : NetworkWebTransportClosedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["transportId"] = self.transport_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
@@ -10750,7 +10750,7 @@ pub(all) struct NetworkWebTransportConnectionEstablishedEventParams {
 pub fn NetworkWebTransportConnectionEstablishedEventParams::to_json(
   self : NetworkWebTransportConnectionEstablishedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["transportId"] = self.transport_id.to_json()
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
@@ -10824,7 +10824,7 @@ pub(all) struct NetworkWebTransportCreatedEventParams {
 pub fn NetworkWebTransportCreatedEventParams::to_json(
   self : NetworkWebTransportCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["transportId"] = self.transport_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["timestamp"] = self.timestamp.to_json()

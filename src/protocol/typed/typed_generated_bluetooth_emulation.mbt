@@ -98,7 +98,7 @@ pub(all) struct BluetoothEmulationCharacteristicProperties {
 pub fn BluetoothEmulationCharacteristicProperties::to_json(
   self : BluetoothEmulationCharacteristicProperties,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.broadcast is Some(value) {
     fields["broadcast"] = Json::boolean(value)
   }
@@ -281,7 +281,7 @@ pub(all) struct BluetoothEmulationManufacturerData {
 pub fn BluetoothEmulationManufacturerData::to_json(
   self : BluetoothEmulationManufacturerData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = Json::number(self.key.to_double())
   fields["data"] = Json::string(self.data)
   Json::object(fields)
@@ -323,7 +323,7 @@ pub(all) struct BluetoothEmulationScanEntry {
 pub fn BluetoothEmulationScanEntry::to_json(
   self : BluetoothEmulationScanEntry,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["deviceAddress"] = Json::string(self.device_address)
   fields["rssi"] = Json::number(self.rssi.to_double())
   fields["scanRecord"] = self.scan_record.to_json()
@@ -373,7 +373,7 @@ pub(all) struct BluetoothEmulationScanRecord {
 pub fn BluetoothEmulationScanRecord::to_json(
   self : BluetoothEmulationScanRecord,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.name is Some(value) {
     fields["name"] = Json::string(value)
   }
@@ -447,7 +447,7 @@ pub(all) struct BluetoothEmulationAddCharacteristicParams {
 pub fn BluetoothEmulationAddCharacteristicParams::to_json(
   self : BluetoothEmulationAddCharacteristicParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["serviceId"] = Json::string(self.service_id)
   fields["characteristicUuid"] = Json::string(self.characteristic_uuid)
   fields["properties"] = self.properties.to_json()
@@ -536,7 +536,7 @@ pub(all) struct BluetoothEmulationAddDescriptorParams {
 pub fn BluetoothEmulationAddDescriptorParams::to_json(
   self : BluetoothEmulationAddDescriptorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["characteristicId"] = Json::string(self.characteristic_id)
   fields["descriptorUuid"] = Json::string(self.descriptor_uuid)
   Json::object(fields)
@@ -624,7 +624,7 @@ pub(all) struct BluetoothEmulationAddServiceParams {
 pub fn BluetoothEmulationAddServiceParams::to_json(
   self : BluetoothEmulationAddServiceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["address"] = Json::string(self.address)
   fields["serviceUuid"] = Json::string(self.service_uuid)
   Json::object(fields)
@@ -734,7 +734,7 @@ pub(all) struct BluetoothEmulationEnableParams {
 pub fn BluetoothEmulationEnableParams::to_json(
   self : BluetoothEmulationEnableParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["state"] = self.state.to_json()
   fields["leSupported"] = Json::boolean(self.le_supported)
   Json::object(fields)
@@ -782,7 +782,7 @@ pub(all) struct BluetoothEmulationRemoveCharacteristicParams {
 pub fn BluetoothEmulationRemoveCharacteristicParams::to_json(
   self : BluetoothEmulationRemoveCharacteristicParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["characteristicId"] = Json::string(self.characteristic_id)
   Json::object(fields)
 }
@@ -833,7 +833,7 @@ pub(all) struct BluetoothEmulationRemoveDescriptorParams {
 pub fn BluetoothEmulationRemoveDescriptorParams::to_json(
   self : BluetoothEmulationRemoveDescriptorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["descriptorId"] = Json::string(self.descriptor_id)
   Json::object(fields)
 }
@@ -884,7 +884,7 @@ pub(all) struct BluetoothEmulationRemoveServiceParams {
 pub fn BluetoothEmulationRemoveServiceParams::to_json(
   self : BluetoothEmulationRemoveServiceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["serviceId"] = Json::string(self.service_id)
   Json::object(fields)
 }
@@ -935,7 +935,7 @@ pub(all) struct BluetoothEmulationSetSimulatedCentralStateParams {
 pub fn BluetoothEmulationSetSimulatedCentralStateParams::to_json(
   self : BluetoothEmulationSetSimulatedCentralStateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["state"] = self.state.to_json()
   Json::object(fields)
 }
@@ -986,7 +986,7 @@ pub(all) struct BluetoothEmulationSimulateAdvertisementParams {
 pub fn BluetoothEmulationSimulateAdvertisementParams::to_json(
   self : BluetoothEmulationSimulateAdvertisementParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["entry"] = self.entry.to_json()
   Json::object(fields)
 }
@@ -1040,7 +1040,7 @@ pub(all) struct BluetoothEmulationSimulateCharacteristicOperationResponseParams 
 pub fn BluetoothEmulationSimulateCharacteristicOperationResponseParams::to_json(
   self : BluetoothEmulationSimulateCharacteristicOperationResponseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["characteristicId"] = Json::string(self.characteristic_id)
   fields["type"] = self.type_.to_json()
   fields["code"] = Json::number(self.code.to_double())
@@ -1099,7 +1099,7 @@ pub(all) struct BluetoothEmulationSimulateDescriptorOperationResponseParams {
 pub fn BluetoothEmulationSimulateDescriptorOperationResponseParams::to_json(
   self : BluetoothEmulationSimulateDescriptorOperationResponseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["descriptorId"] = Json::string(self.descriptor_id)
   fields["type"] = self.type_.to_json()
   fields["code"] = Json::number(self.code.to_double())
@@ -1155,7 +1155,7 @@ pub(all) struct BluetoothEmulationSimulateGATTDisconnectionParams {
 pub fn BluetoothEmulationSimulateGATTDisconnectionParams::to_json(
   self : BluetoothEmulationSimulateGATTDisconnectionParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["address"] = Json::string(self.address)
   Json::object(fields)
 }
@@ -1208,7 +1208,7 @@ pub(all) struct BluetoothEmulationSimulateGATTOperationResponseParams {
 pub fn BluetoothEmulationSimulateGATTOperationResponseParams::to_json(
   self : BluetoothEmulationSimulateGATTOperationResponseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["address"] = Json::string(self.address)
   fields["type"] = self.type_.to_json()
   fields["code"] = Json::number(self.code.to_double())
@@ -1264,7 +1264,7 @@ pub(all) struct BluetoothEmulationSimulatePreconnectedPeripheralParams {
 pub fn BluetoothEmulationSimulatePreconnectedPeripheralParams::to_json(
   self : BluetoothEmulationSimulatePreconnectedPeripheralParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["address"] = Json::string(self.address)
   fields["name"] = Json::string(self.name)
   fields["manufacturerData"] = Json::array(
@@ -1325,7 +1325,7 @@ pub(all) struct BluetoothEmulationCharacteristicOperationReceivedEventParams {
 pub fn BluetoothEmulationCharacteristicOperationReceivedEventParams::to_json(
   self : BluetoothEmulationCharacteristicOperationReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["characteristicId"] = Json::string(self.characteristic_id)
   fields["type"] = self.type_.to_json()
   if self.data is Some(value) {
@@ -1410,7 +1410,7 @@ pub(all) struct BluetoothEmulationDescriptorOperationReceivedEventParams {
 pub fn BluetoothEmulationDescriptorOperationReceivedEventParams::to_json(
   self : BluetoothEmulationDescriptorOperationReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["descriptorId"] = Json::string(self.descriptor_id)
   fields["type"] = self.type_.to_json()
   if self.data is Some(value) {
@@ -1486,7 +1486,7 @@ pub(all) struct BluetoothEmulationGattOperationReceivedEventParams {
 pub fn BluetoothEmulationGattOperationReceivedEventParams::to_json(
   self : BluetoothEmulationGattOperationReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["address"] = Json::string(self.address)
   fields["type"] = self.type_.to_json()
   Json::object(fields)

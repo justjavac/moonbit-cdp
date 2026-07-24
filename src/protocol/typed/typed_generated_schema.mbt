@@ -18,7 +18,7 @@ pub(all) struct SchemaDomain {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn SchemaDomain::to_json(self : SchemaDomain) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["version"] = Json::string(self.version)
   Json::object(fields)

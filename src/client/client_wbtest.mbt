@@ -202,7 +202,7 @@ async test "client state helpers cover buffered responses and events" {
       fail("expected second attached target")
     }
     inspect(default_target.attached, content="false")
-    client.record_target_detached(Some({}))
+    client.record_target_detached(Some(Json::empty_object()))
     client.record_inspector_detached({
       method_name: "Inspector.detached",
       params: None,
@@ -256,7 +256,7 @@ async test "connect with timeout reports websocket handshake failures" {
       let (conn, _) = server.accept()
       defer conn.close()
       ignore(conn.read_request())
-      conn.send_response(200, "OK", extra_headers={})
+      conn.send_response(200, "OK", extra_headers=Map([]))
       conn.write("not a websocket")
       conn.end_response()
     }

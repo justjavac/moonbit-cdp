@@ -26,7 +26,7 @@ pub(all) struct FedCmAccount {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FedCmAccount::to_json(self : FedCmAccount) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["accountId"] = Json::string(self.account_id)
   fields["email"] = Json::string(self.email)
   fields["name"] = Json::string(self.name)
@@ -239,7 +239,7 @@ pub(all) struct FedCmClickDialogButtonParams {
 pub fn FedCmClickDialogButtonParams::to_json(
   self : FedCmClickDialogButtonParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dialogId"] = Json::string(self.dialog_id)
   fields["dialogButton"] = self.dialog_button.to_json()
   Json::object(fields)
@@ -306,7 +306,7 @@ pub(all) struct FedCmDismissDialogParams {
 pub fn FedCmDismissDialogParams::to_json(
   self : FedCmDismissDialogParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dialogId"] = Json::string(self.dialog_id)
   if self.trigger_cooldown is Some(value) {
     fields["triggerCooldown"] = Json::boolean(value)
@@ -354,7 +354,7 @@ pub(all) struct FedCmEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FedCmEnableParams::to_json(self : FedCmEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.disable_rejection_delay is Some(value) {
     fields["disableRejectionDelay"] = Json::boolean(value)
   }
@@ -403,7 +403,7 @@ pub(all) struct FedCmOpenUrlParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FedCmOpenUrlParams::to_json(self : FedCmOpenUrlParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dialogId"] = Json::string(self.dialog_id)
   fields["accountIndex"] = Json::number(self.account_index.to_double())
   fields["accountUrlType"] = self.account_url_type.to_json()
@@ -475,7 +475,7 @@ pub(all) struct FedCmSelectAccountParams {
 pub fn FedCmSelectAccountParams::to_json(
   self : FedCmSelectAccountParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dialogId"] = Json::string(self.dialog_id)
   fields["accountIndex"] = Json::number(self.account_index.to_double())
   Json::object(fields)
@@ -523,7 +523,7 @@ pub(all) struct FedCmDialogClosedEventParams {
 pub fn FedCmDialogClosedEventParams::to_json(
   self : FedCmDialogClosedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dialogId"] = Json::string(self.dialog_id)
   Json::object(fields)
 }
@@ -589,7 +589,7 @@ pub(all) struct FedCmDialogShownEventParams {
 pub fn FedCmDialogShownEventParams::to_json(
   self : FedCmDialogShownEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dialogId"] = Json::string(self.dialog_id)
   fields["dialogType"] = self.dialog_type.to_json()
   fields["accounts"] = Json::array(self.accounts.map(item => item.to_json()))

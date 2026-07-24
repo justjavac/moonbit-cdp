@@ -18,7 +18,7 @@ pub(all) struct WebAudioAudioListener {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn WebAudioAudioListener::to_json(self : WebAudioAudioListener) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["listenerId"] = self.listener_id.to_json()
   fields["contextId"] = self.context_id.to_json()
   Json::object(fields)
@@ -67,7 +67,7 @@ pub(all) struct WebAudioAudioNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn WebAudioAudioNode::to_json(self : WebAudioAudioNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["contextId"] = self.context_id.to_json()
   fields["nodeType"] = self.node_type.to_json()
@@ -140,7 +140,7 @@ pub(all) struct WebAudioAudioParam {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn WebAudioAudioParam::to_json(self : WebAudioAudioParam) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["paramId"] = self.param_id.to_json()
   fields["nodeId"] = self.node_id.to_json()
   fields["contextId"] = self.context_id.to_json()
@@ -244,7 +244,7 @@ pub(all) struct WebAudioBaseAudioContext {
 pub fn WebAudioBaseAudioContext::to_json(
   self : WebAudioBaseAudioContext,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["contextType"] = self.context_type.to_json()
   fields["contextState"] = self.context_state.to_json()
@@ -386,7 +386,7 @@ pub(all) struct WebAudioContextRealtimeData {
 pub fn WebAudioContextRealtimeData::to_json(
   self : WebAudioContextRealtimeData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["currentTime"] = Json::number(self.current_time)
   fields["renderCapacity"] = Json::number(self.render_capacity)
   fields["callbackIntervalMean"] = Json::number(self.callback_interval_mean)
@@ -646,7 +646,7 @@ pub(all) struct WebAudioGetRealtimeDataParams {
 pub fn WebAudioGetRealtimeDataParams::to_json(
   self : WebAudioGetRealtimeDataParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   Json::object(fields)
 }
@@ -728,7 +728,7 @@ pub(all) struct WebAudioAudioListenerCreatedEventParams {
 pub fn WebAudioAudioListenerCreatedEventParams::to_json(
   self : WebAudioAudioListenerCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["listener"] = self.listener.to_json()
   Json::object(fields)
 }
@@ -793,7 +793,7 @@ pub(all) struct WebAudioAudioListenerWillBeDestroyedEventParams {
 pub fn WebAudioAudioListenerWillBeDestroyedEventParams::to_json(
   self : WebAudioAudioListenerWillBeDestroyedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["listenerId"] = self.listener_id.to_json()
   Json::object(fields)
@@ -864,7 +864,7 @@ pub(all) struct WebAudioAudioNodeCreatedEventParams {
 pub fn WebAudioAudioNodeCreatedEventParams::to_json(
   self : WebAudioAudioNodeCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["node"] = self.node.to_json()
   Json::object(fields)
 }
@@ -929,7 +929,7 @@ pub(all) struct WebAudioAudioNodeWillBeDestroyedEventParams {
 pub fn WebAudioAudioNodeWillBeDestroyedEventParams::to_json(
   self : WebAudioAudioNodeWillBeDestroyedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["nodeId"] = self.node_id.to_json()
   Json::object(fields)
@@ -1000,7 +1000,7 @@ pub(all) struct WebAudioAudioParamCreatedEventParams {
 pub fn WebAudioAudioParamCreatedEventParams::to_json(
   self : WebAudioAudioParamCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["param"] = self.param.to_json()
   Json::object(fields)
 }
@@ -1066,7 +1066,7 @@ pub(all) struct WebAudioAudioParamWillBeDestroyedEventParams {
 pub fn WebAudioAudioParamWillBeDestroyedEventParams::to_json(
   self : WebAudioAudioParamWillBeDestroyedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["nodeId"] = self.node_id.to_json()
   fields["paramId"] = self.param_id.to_json()
@@ -1141,7 +1141,7 @@ pub(all) struct WebAudioContextChangedEventParams {
 pub fn WebAudioContextChangedEventParams::to_json(
   self : WebAudioContextChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["context"] = self.context.to_json()
   Json::object(fields)
 }
@@ -1205,7 +1205,7 @@ pub(all) struct WebAudioContextCreatedEventParams {
 pub fn WebAudioContextCreatedEventParams::to_json(
   self : WebAudioContextCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["context"] = self.context.to_json()
   Json::object(fields)
 }
@@ -1269,7 +1269,7 @@ pub(all) struct WebAudioContextWillBeDestroyedEventParams {
 pub fn WebAudioContextWillBeDestroyedEventParams::to_json(
   self : WebAudioContextWillBeDestroyedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   Json::object(fields)
 }
@@ -1336,7 +1336,7 @@ pub(all) struct WebAudioNodeParamConnectedEventParams {
 pub fn WebAudioNodeParamConnectedEventParams::to_json(
   self : WebAudioNodeParamConnectedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["sourceId"] = self.source_id.to_json()
   fields["destinationId"] = self.destination_id.to_json()
@@ -1417,7 +1417,7 @@ pub(all) struct WebAudioNodeParamDisconnectedEventParams {
 pub fn WebAudioNodeParamDisconnectedEventParams::to_json(
   self : WebAudioNodeParamDisconnectedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["sourceId"] = self.source_id.to_json()
   fields["destinationId"] = self.destination_id.to_json()
@@ -1499,7 +1499,7 @@ pub(all) struct WebAudioNodesConnectedEventParams {
 pub fn WebAudioNodesConnectedEventParams::to_json(
   self : WebAudioNodesConnectedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["sourceId"] = self.source_id.to_json()
   fields["destinationId"] = self.destination_id.to_json()
@@ -1587,7 +1587,7 @@ pub(all) struct WebAudioNodesDisconnectedEventParams {
 pub fn WebAudioNodesDisconnectedEventParams::to_json(
   self : WebAudioNodesDisconnectedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["contextId"] = self.context_id.to_json()
   fields["sourceId"] = self.source_id.to_json()
   fields["destinationId"] = self.destination_id.to_json()

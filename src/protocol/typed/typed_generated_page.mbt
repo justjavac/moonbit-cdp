@@ -52,7 +52,7 @@ pub(all) struct PageAdFrameStatus {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageAdFrameStatus::to_json(self : PageAdFrameStatus) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["adFrameType"] = self.ad_frame_type.to_json()
   if self.explanations is Some(value) {
     fields["explanations"] = Json::array(value.map(item => item.to_json()))
@@ -137,7 +137,7 @@ pub(all) struct PageAdScriptAncestry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageAdScriptAncestry::to_json(self : PageAdScriptAncestry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ancestryChain"] = Json::array(
     self.ancestry_chain.map(item => item.to_json()),
   )
@@ -187,7 +187,7 @@ pub(all) struct PageAdScriptId {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageAdScriptId::to_json(self : PageAdScriptId) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["debuggerId"] = self.debugger_id.to_json()
   Json::object(fields)
@@ -232,7 +232,7 @@ pub(all) struct PageAppManifestError {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageAppManifestError::to_json(self : PageAppManifestError) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["message"] = Json::string(self.message)
   fields["critical"] = Json::number(self.critical.to_double())
   fields["line"] = Json::number(self.line.to_double())
@@ -276,7 +276,7 @@ pub(all) struct PageAppManifestParsedProperties {
 pub fn PageAppManifestParsedProperties::to_json(
   self : PageAppManifestParsedProperties,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scope"] = Json::string(self.scope)
   Json::object(fields)
 }
@@ -315,7 +315,7 @@ pub(all) struct PageBackForwardCacheBlockingDetails {
 pub fn PageBackForwardCacheBlockingDetails::to_json(
   self : PageBackForwardCacheBlockingDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.url is Some(value) {
     fields["url"] = Json::string(value)
   }
@@ -370,7 +370,7 @@ pub(all) struct PageBackForwardCacheNotRestoredExplanation {
 pub fn PageBackForwardCacheNotRestoredExplanation::to_json(
   self : PageBackForwardCacheNotRestoredExplanation,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = self.type_.to_json()
   fields["reason"] = self.reason.to_json()
   if self.context is Some(value) {
@@ -432,7 +432,7 @@ pub(all) struct PageBackForwardCacheNotRestoredExplanationTree {
 pub fn PageBackForwardCacheNotRestoredExplanationTree::to_json(
   self : PageBackForwardCacheNotRestoredExplanationTree,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["explanations"] = Json::array(
     self.explanations.map(item => item.to_json()),
@@ -633,7 +633,7 @@ pub(all) struct PageCompilationCacheParams {
 pub fn PageCompilationCacheParams::to_json(
   self : PageCompilationCacheParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.eager is Some(value) {
     fields["eager"] = Json::boolean(value)
@@ -744,7 +744,7 @@ pub(all) struct PageFileFilter {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFileFilter::to_json(self : PageFileFilter) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.name is Some(value) {
     fields["name"] = Json::string(value)
   }
@@ -799,7 +799,7 @@ pub(all) struct PageFileHandler {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFileHandler::to_json(self : PageFileHandler) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["action"] = Json::string(self.action)
   fields["name"] = Json::string(self.name)
   if self.icons is Some(value) {
@@ -873,7 +873,7 @@ pub(all) struct PageFontFamilies {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFontFamilies::to_json(self : PageFontFamilies) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.standard is Some(value) {
     fields["standard"] = Json::string(value)
   }
@@ -938,7 +938,7 @@ pub(all) struct PageFontSizes {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFontSizes::to_json(self : PageFontSizes) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.standard is Some(value) {
     fields["standard"] = Json::number(value.to_double())
   }
@@ -994,7 +994,7 @@ pub(all) struct PageFrame {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFrame::to_json(self : PageFrame) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   if self.parent_id is Some(value) {
     fields["parentId"] = value.to_json()
@@ -1141,7 +1141,7 @@ pub(all) struct PageFrameResource {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFrameResource::to_json(self : PageFrameResource) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["type"] = self.type_.to_json()
   fields["mimeType"] = Json::string(self.mime_type)
@@ -1206,7 +1206,7 @@ pub(all) struct PageFrameResourceTree {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFrameResourceTree::to_json(self : PageFrameResourceTree) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frame"] = self.frame.to_json()
   if self.child_frames is Some(value) {
     fields["childFrames"] = Json::array(value.map(item => item.to_json()))
@@ -1264,7 +1264,7 @@ pub(all) struct PageFrameTree {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageFrameTree::to_json(self : PageFrameTree) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frame"] = self.frame.to_json()
   if self.child_frames is Some(value) {
     fields["childFrames"] = Json::array(value.map(item => item.to_json()))
@@ -1350,7 +1350,7 @@ pub(all) struct PageImageResource {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageImageResource::to_json(self : PageImageResource) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.sizes is Some(value) {
     fields["sizes"] = Json::string(value)
@@ -1395,7 +1395,7 @@ pub(all) struct PageInstallabilityError {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageInstallabilityError::to_json(self : PageInstallabilityError) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["errorId"] = Json::string(self.error_id)
   fields["errorArguments"] = Json::array(
     self.error_arguments.map(item => item.to_json()),
@@ -1443,7 +1443,7 @@ pub(all) struct PageInstallabilityErrorArgument {
 pub fn PageInstallabilityErrorArgument::to_json(
   self : PageInstallabilityErrorArgument,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -1481,7 +1481,7 @@ pub(all) struct PageLaunchHandler {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageLaunchHandler::to_json(self : PageLaunchHandler) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["clientMode"] = Json::string(self.client_mode)
   Json::object(fields)
 }
@@ -1522,7 +1522,7 @@ pub(all) struct PageLayoutViewport {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageLayoutViewport::to_json(self : PageLayoutViewport) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["pageX"] = Json::number(self.page_x.to_double())
   fields["pageY"] = Json::number(self.page_y.to_double())
   fields["clientWidth"] = Json::number(self.client_width.to_double())
@@ -1572,7 +1572,7 @@ pub(all) struct PageNavigationEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageNavigationEntry::to_json(self : PageNavigationEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::number(self.id.to_double())
   fields["url"] = Json::string(self.url)
   fields["userTypedURL"] = Json::string(self.user_typed_url)
@@ -1656,7 +1656,7 @@ pub(all) struct PageOriginTrial {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageOriginTrial::to_json(self : PageOriginTrial) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["trialName"] = Json::string(self.trial_name)
   fields["status"] = self.status.to_json()
   fields["tokensWithStatus"] = Json::array(
@@ -1746,7 +1746,7 @@ pub(all) struct PageOriginTrialToken {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageOriginTrialToken::to_json(self : PageOriginTrialToken) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["matchSubDomains"] = Json::boolean(self.match_sub_domains)
   fields["trialName"] = Json::string(self.trial_name)
@@ -1842,7 +1842,7 @@ pub(all) struct PageOriginTrialTokenWithStatus {
 pub fn PageOriginTrialTokenWithStatus::to_json(
   self : PageOriginTrialTokenWithStatus,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["rawTokenText"] = Json::string(self.raw_token_text)
   if self.parsed_token is Some(value) {
     fields["parsedToken"] = value.to_json()
@@ -1930,7 +1930,7 @@ pub(all) struct PagePermissionsPolicyBlockLocator {
 pub fn PagePermissionsPolicyBlockLocator::to_json(
   self : PagePermissionsPolicyBlockLocator,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["blockReason"] = self.block_reason.to_json()
   Json::object(fields)
@@ -2048,7 +2048,7 @@ pub(all) struct PagePermissionsPolicyFeatureState {
 pub fn PagePermissionsPolicyFeatureState::to_json(
   self : PagePermissionsPolicyFeatureState,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["feature"] = self.feature.to_json()
   fields["allowed"] = Json::boolean(self.allowed)
   if self.locator is Some(value) {
@@ -2096,7 +2096,7 @@ pub(all) struct PageProtocolHandler {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageProtocolHandler::to_json(self : PageProtocolHandler) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["protocol"] = Json::string(self.protocol)
   fields["url"] = Json::string(self.url)
   Json::object(fields)
@@ -2169,7 +2169,7 @@ pub(all) struct PageRelatedApplication {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageRelatedApplication::to_json(self : PageRelatedApplication) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.id is Some(value) {
     fields["id"] = Json::string(value)
   }
@@ -2210,7 +2210,7 @@ pub(all) struct PageScopeExtension {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageScopeExtension::to_json(self : PageScopeExtension) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["origin"] = Json::string(self.origin)
   fields["hasOriginWildcard"] = Json::boolean(self.has_origin_wildcard)
   Json::object(fields)
@@ -2258,7 +2258,7 @@ pub(all) struct PageScreencastFrameMetadata {
 pub fn PageScreencastFrameMetadata::to_json(
   self : PageScreencastFrameMetadata,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["offsetTop"] = Json::number(self.offset_top)
   fields["pageScaleFactor"] = Json::number(self.page_scale_factor)
   fields["deviceWidth"] = Json::number(self.device_width)
@@ -2325,7 +2325,7 @@ pub(all) struct PageScreenshot {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageScreenshot::to_json(self : PageScreenshot) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["image"] = self.image.to_json()
   fields["formFactor"] = Json::string(self.form_factor)
   if self.label is Some(value) {
@@ -2372,7 +2372,7 @@ pub(all) struct PageScriptFontFamilies {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageScriptFontFamilies::to_json(self : PageScriptFontFamilies) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["script"] = Json::string(self.script)
   fields["fontFamilies"] = self.font_families.to_json()
   Json::object(fields)
@@ -2482,7 +2482,7 @@ pub(all) struct PageSecurityOriginDetails {
 pub fn PageSecurityOriginDetails::to_json(
   self : PageSecurityOriginDetails,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isLocalhost"] = Json::boolean(self.is_localhost)
   Json::object(fields)
 }
@@ -2526,7 +2526,7 @@ pub(all) struct PageShareTarget {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageShareTarget::to_json(self : PageShareTarget) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["action"] = Json::string(self.action)
   fields["method"] = Json::string(self.method_)
   fields["enctype"] = Json::string(self.enctype)
@@ -2592,7 +2592,7 @@ pub(all) struct PageShortcut {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageShortcut::to_json(self : PageShortcut) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["url"] = Json::string(self.url)
   Json::object(fields)
@@ -2668,7 +2668,7 @@ pub(all) struct PageViewport {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageViewport::to_json(self : PageViewport) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["x"] = Json::number(self.x)
   fields["y"] = Json::number(self.y)
   fields["width"] = Json::number(self.width)
@@ -2719,7 +2719,7 @@ pub(all) struct PageVisualViewport {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageVisualViewport::to_json(self : PageVisualViewport) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["offsetX"] = Json::number(self.offset_x)
   fields["offsetY"] = Json::number(self.offset_y)
   fields["pageX"] = Json::number(self.page_x)
@@ -2797,7 +2797,7 @@ pub(all) struct PageWebAppManifest {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageWebAppManifest::to_json(self : PageWebAppManifest) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.background_color is Some(value) {
     fields["backgroundColor"] = Json::string(value)
   }
@@ -3019,7 +3019,7 @@ pub(all) struct PageAddCompilationCacheParams {
 pub fn PageAddCompilationCacheParams::to_json(
   self : PageAddCompilationCacheParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["data"] = Json::string(self.data)
   Json::object(fields)
@@ -3067,7 +3067,7 @@ pub(all) struct PageAddScriptToEvaluateOnLoadParams {
 pub fn PageAddScriptToEvaluateOnLoadParams::to_json(
   self : PageAddScriptToEvaluateOnLoadParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptSource"] = Json::string(self.script_source)
   Json::object(fields)
 }
@@ -3156,7 +3156,7 @@ pub(all) struct PageAddScriptToEvaluateOnNewDocumentParams {
 pub fn PageAddScriptToEvaluateOnNewDocumentParams::to_json(
   self : PageAddScriptToEvaluateOnNewDocumentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["source"] = Json::string(self.source)
   if self.world_name is Some(value) {
     fields["worldName"] = Json::string(value)
@@ -3278,7 +3278,7 @@ pub(all) struct PageCaptureScreenshotParams {
 pub fn PageCaptureScreenshotParams::to_json(
   self : PageCaptureScreenshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.format is Some(value) {
     fields["format"] = Json::string(value)
   }
@@ -3373,7 +3373,7 @@ pub(all) struct PageCaptureSnapshotParams {
 pub fn PageCaptureSnapshotParams::to_json(
   self : PageCaptureSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.format is Some(value) {
     fields["format"] = Json::string(value)
   }
@@ -3582,7 +3582,7 @@ pub(all) struct PageCreateIsolatedWorldParams {
 pub fn PageCreateIsolatedWorldParams::to_json(
   self : PageCreateIsolatedWorldParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   if self.world_name is Some(value) {
     fields["worldName"] = Json::string(value)
@@ -3669,7 +3669,7 @@ pub(all) struct PageDeleteCookieParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageDeleteCookieParams::to_json(self : PageDeleteCookieParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["cookieName"] = Json::string(self.cookie_name)
   fields["url"] = Json::string(self.url)
   Json::object(fields)
@@ -3733,7 +3733,7 @@ pub(all) struct PageEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageEnableParams::to_json(self : PageEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.enable_file_chooser_opened_event is Some(value) {
     fields["enableFileChooserOpenedEvent"] = Json::boolean(value)
   }
@@ -3783,7 +3783,7 @@ pub(all) struct PageGenerateTestReportParams {
 pub fn PageGenerateTestReportParams::to_json(
   self : PageGenerateTestReportParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["message"] = Json::string(self.message)
   if self.group is Some(value) {
     fields["group"] = Json::string(value)
@@ -3833,7 +3833,7 @@ pub(all) struct PageGetAdScriptAncestryParams {
 pub fn PageGetAdScriptAncestryParams::to_json(
   self : PageGetAdScriptAncestryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -3917,7 +3917,7 @@ pub(all) struct PageGetAnnotatedPageContentParams {
 pub fn PageGetAnnotatedPageContentParams::to_json(
   self : PageGetAnnotatedPageContentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.include_actionable_information is Some(value) {
     fields["includeActionableInformation"] = Json::boolean(value)
   }
@@ -4060,7 +4060,7 @@ pub(all) struct PageGetAppManifestParams {
 pub fn PageGetAppManifestParams::to_json(
   self : PageGetAppManifestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.manifest_id is Some(value) {
     fields["manifestId"] = Json::string(value)
   }
@@ -4475,7 +4475,7 @@ pub(all) struct PageGetOriginTrialsParams {
 pub fn PageGetOriginTrialsParams::to_json(
   self : PageGetOriginTrialsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -4560,7 +4560,7 @@ pub(all) struct PageGetPermissionsPolicyStateParams {
 pub fn PageGetPermissionsPolicyStateParams::to_json(
   self : PageGetPermissionsPolicyStateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -4650,7 +4650,7 @@ pub(all) struct PageGetResourceContentParams {
 pub fn PageGetResourceContentParams::to_json(
   self : PageGetResourceContentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["url"] = Json::string(self.url)
   Json::object(fields)
@@ -4795,7 +4795,7 @@ pub(all) struct PageHandleJavaScriptDialogParams {
 pub fn PageHandleJavaScriptDialogParams::to_json(
   self : PageHandleJavaScriptDialogParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["accept"] = Json::boolean(self.accept)
   if self.prompt_text is Some(value) {
     fields["promptText"] = Json::string(value)
@@ -4851,7 +4851,7 @@ pub(all) struct PageNavigateParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageNavigateParams::to_json(self : PageNavigateParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.referrer is Some(value) {
     fields["referrer"] = Json::string(value)
@@ -4958,7 +4958,7 @@ pub(all) struct PageNavigateToHistoryEntryParams {
 pub fn PageNavigateToHistoryEntryParams::to_json(
   self : PageNavigateToHistoryEntryParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["entryId"] = Json::number(self.entry_id.to_double())
   Json::object(fields)
 }
@@ -5023,7 +5023,7 @@ pub(all) struct PagePrintToPDFParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PagePrintToPDFParams::to_json(self : PagePrintToPDFParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.landscape is Some(value) {
     fields["landscape"] = Json::boolean(value)
   }
@@ -5158,7 +5158,7 @@ pub(all) struct PageProduceCompilationCacheParams {
 pub fn PageProduceCompilationCacheParams::to_json(
   self : PageProduceCompilationCacheParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scripts"] = Json::array(self.scripts.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -5209,7 +5209,7 @@ pub(all) struct PageReloadParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageReloadParams::to_json(self : PageReloadParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.ignore_cache is Some(value) {
     fields["ignoreCache"] = Json::boolean(value)
   }
@@ -5264,7 +5264,7 @@ pub(all) struct PageRemoveScriptToEvaluateOnLoadParams {
 pub fn PageRemoveScriptToEvaluateOnLoadParams::to_json(
   self : PageRemoveScriptToEvaluateOnLoadParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   Json::object(fields)
 }
@@ -5315,7 +5315,7 @@ pub(all) struct PageRemoveScriptToEvaluateOnNewDocumentParams {
 pub fn PageRemoveScriptToEvaluateOnNewDocumentParams::to_json(
   self : PageRemoveScriptToEvaluateOnNewDocumentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["identifier"] = self.identifier.to_json()
   Json::object(fields)
 }
@@ -5388,7 +5388,7 @@ pub(all) struct PageScreencastFrameAckParams {
 pub fn PageScreencastFrameAckParams::to_json(
   self : PageScreencastFrameAckParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sessionId"] = Json::number(self.session_id.to_double())
   Json::object(fields)
 }
@@ -5439,7 +5439,7 @@ pub(all) struct PageSearchInResourceParams {
 pub fn PageSearchInResourceParams::to_json(
   self : PageSearchInResourceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["query"] = Json::string(self.query)
@@ -5532,7 +5532,7 @@ pub(all) struct PageSetAdBlockingEnabledParams {
 pub fn PageSetAdBlockingEnabledParams::to_json(
   self : PageSetAdBlockingEnabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -5581,7 +5581,7 @@ pub(all) struct PageSetBypassCSPParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageSetBypassCSPParams::to_json(self : PageSetBypassCSPParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -5639,7 +5639,7 @@ pub(all) struct PageSetDeviceMetricsOverrideParams {
 pub fn PageSetDeviceMetricsOverrideParams::to_json(
   self : PageSetDeviceMetricsOverrideParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["width"] = Json::number(self.width.to_double())
   fields["height"] = Json::number(self.height.to_double())
   fields["deviceScaleFactor"] = Json::number(self.device_scale_factor)
@@ -5719,7 +5719,7 @@ pub(all) struct PageSetDeviceOrientationOverrideParams {
 pub fn PageSetDeviceOrientationOverrideParams::to_json(
   self : PageSetDeviceOrientationOverrideParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["alpha"] = Json::number(self.alpha)
   fields["beta"] = Json::number(self.beta)
   fields["gamma"] = Json::number(self.gamma)
@@ -5773,7 +5773,7 @@ pub(all) struct PageSetDocumentContentParams {
 pub fn PageSetDocumentContentParams::to_json(
   self : PageSetDocumentContentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["html"] = Json::string(self.html)
   Json::object(fields)
@@ -5822,7 +5822,7 @@ pub(all) struct PageSetDownloadBehaviorParams {
 pub fn PageSetDownloadBehaviorParams::to_json(
   self : PageSetDownloadBehaviorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["behavior"] = Json::string(self.behavior)
   if self.download_path is Some(value) {
     fields["downloadPath"] = Json::string(value)
@@ -5873,7 +5873,7 @@ pub(all) struct PageSetFontFamiliesParams {
 pub fn PageSetFontFamiliesParams::to_json(
   self : PageSetFontFamiliesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fontFamilies"] = self.font_families.to_json()
   if self.for_scripts is Some(value) {
     fields["forScripts"] = Json::array(value.map(item => item.to_json()))
@@ -5921,7 +5921,7 @@ pub(all) struct PageSetFontSizesParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PageSetFontSizesParams::to_json(self : PageSetFontSizesParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fontSizes"] = self.font_sizes.to_json()
   Json::object(fields)
 }
@@ -5970,7 +5970,7 @@ pub(all) struct PageSetGeolocationOverrideParams {
 pub fn PageSetGeolocationOverrideParams::to_json(
   self : PageSetGeolocationOverrideParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.latitude is Some(value) {
     fields["latitude"] = Json::number(value)
   }
@@ -6030,7 +6030,7 @@ pub(all) struct PageSetInterceptFileChooserDialogParams {
 pub fn PageSetInterceptFileChooserDialogParams::to_json(
   self : PageSetInterceptFileChooserDialogParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   if self.cancel is Some(value) {
     fields["cancel"] = Json::boolean(value)
@@ -6084,7 +6084,7 @@ pub(all) struct PageSetLifecycleEventsEnabledParams {
 pub fn PageSetLifecycleEventsEnabledParams::to_json(
   self : PageSetLifecycleEventsEnabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   Json::object(fields)
 }
@@ -6135,7 +6135,7 @@ pub(all) struct PageSetPrerenderingAllowedParams {
 pub fn PageSetPrerenderingAllowedParams::to_json(
   self : PageSetPrerenderingAllowedParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isAllowed"] = Json::boolean(self.is_allowed)
   Json::object(fields)
 }
@@ -6186,7 +6186,7 @@ pub(all) struct PageSetRPHRegistrationModeParams {
 pub fn PageSetRPHRegistrationModeParams::to_json(
   self : PageSetRPHRegistrationModeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["mode"] = Json::string(self.mode)
   Json::object(fields)
 }
@@ -6237,7 +6237,7 @@ pub(all) struct PageSetSPCTransactionModeParams {
 pub fn PageSetSPCTransactionModeParams::to_json(
   self : PageSetSPCTransactionModeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["mode"] = Json::string(self.mode)
   Json::object(fields)
 }
@@ -6289,7 +6289,7 @@ pub(all) struct PageSetTouchEmulationEnabledParams {
 pub fn PageSetTouchEmulationEnabledParams::to_json(
   self : PageSetTouchEmulationEnabledParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["enabled"] = Json::boolean(self.enabled)
   if self.configuration is Some(value) {
     fields["configuration"] = Json::string(value)
@@ -6343,7 +6343,7 @@ pub(all) struct PageSetWebLifecycleStateParams {
 pub fn PageSetWebLifecycleStateParams::to_json(
   self : PageSetWebLifecycleStateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["state"] = Json::string(self.state)
   Json::object(fields)
 }
@@ -6398,7 +6398,7 @@ pub(all) struct PageStartScreencastParams {
 pub fn PageStartScreencastParams::to_json(
   self : PageStartScreencastParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.format is Some(value) {
     fields["format"] = Json::string(value)
   }
@@ -6524,7 +6524,7 @@ pub(all) struct PageBackForwardCacheNotUsedEventParams {
 pub fn PageBackForwardCacheNotUsedEventParams::to_json(
   self : PageBackForwardCacheNotUsedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["loaderId"] = self.loader_id.to_json()
   fields["frameId"] = self.frame_id.to_json()
   fields["notRestoredExplanations"] = Json::array(
@@ -6611,7 +6611,7 @@ pub(all) struct PageCompilationCacheProducedEventParams {
 pub fn PageCompilationCacheProducedEventParams::to_json(
   self : PageCompilationCacheProducedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["data"] = Json::string(self.data)
   Json::object(fields)
@@ -6675,7 +6675,7 @@ pub(all) struct PageDocumentOpenedEventParams {
 pub fn PageDocumentOpenedEventParams::to_json(
   self : PageDocumentOpenedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frame"] = self.frame.to_json()
   Json::object(fields)
 }
@@ -6739,7 +6739,7 @@ pub(all) struct PageDomContentEventFiredEventParams {
 pub fn PageDomContentEventFiredEventParams::to_json(
   self : PageDomContentEventFiredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
 }
@@ -6806,7 +6806,7 @@ pub(all) struct PageDownloadProgressEventParams {
 pub fn PageDownloadProgressEventParams::to_json(
   self : PageDownloadProgressEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["guid"] = Json::string(self.guid)
   fields["totalBytes"] = Json::number(self.total_bytes)
   fields["receivedBytes"] = Json::number(self.received_bytes)
@@ -6881,7 +6881,7 @@ pub(all) struct PageDownloadWillBeginEventParams {
 pub fn PageDownloadWillBeginEventParams::to_json(
   self : PageDownloadWillBeginEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["guid"] = Json::string(self.guid)
   fields["url"] = Json::string(self.url)
@@ -6955,7 +6955,7 @@ pub(all) struct PageFileChooserOpenedEventParams {
 pub fn PageFileChooserOpenedEventParams::to_json(
   self : PageFileChooserOpenedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["mode"] = Json::string(self.mode)
   if self.backend_node_id is Some(value) {
@@ -7030,7 +7030,7 @@ pub(all) struct PageFrameAttachedEventParams {
 pub fn PageFrameAttachedEventParams::to_json(
   self : PageFrameAttachedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["parentFrameId"] = self.parent_frame_id.to_json()
   if self.stack is Some(value) {
@@ -7105,7 +7105,7 @@ pub(all) struct PageFrameClearedScheduledNavigationEventParams {
 pub fn PageFrameClearedScheduledNavigationEventParams::to_json(
   self : PageFrameClearedScheduledNavigationEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -7173,7 +7173,7 @@ pub(all) struct PageFrameDetachedEventParams {
 pub fn PageFrameDetachedEventParams::to_json(
   self : PageFrameDetachedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["reason"] = Json::string(self.reason)
   Json::object(fields)
@@ -7240,7 +7240,7 @@ pub(all) struct PageFrameNavigatedEventParams {
 pub fn PageFrameNavigatedEventParams::to_json(
   self : PageFrameNavigatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frame"] = self.frame.to_json()
   fields["type"] = self.type_.to_json()
   Json::object(fields)
@@ -7311,7 +7311,7 @@ pub(all) struct PageFrameRequestedNavigationEventParams {
 pub fn PageFrameRequestedNavigationEventParams::to_json(
   self : PageFrameRequestedNavigationEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["reason"] = self.reason.to_json()
   fields["url"] = Json::string(self.url)
@@ -7404,7 +7404,7 @@ pub(all) struct PageFrameScheduledNavigationEventParams {
 pub fn PageFrameScheduledNavigationEventParams::to_json(
   self : PageFrameScheduledNavigationEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["delay"] = Json::number(self.delay)
   fields["reason"] = self.reason.to_json()
@@ -7476,7 +7476,7 @@ pub(all) struct PageFrameStartedLoadingEventParams {
 pub fn PageFrameStartedLoadingEventParams::to_json(
   self : PageFrameStartedLoadingEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -7543,7 +7543,7 @@ pub(all) struct PageFrameStartedNavigatingEventParams {
 pub fn PageFrameStartedNavigatingEventParams::to_json(
   self : PageFrameStartedNavigatingEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["loaderId"] = self.loader_id.to_json()
@@ -7617,7 +7617,7 @@ pub(all) struct PageFrameStoppedLoadingEventParams {
 pub fn PageFrameStoppedLoadingEventParams::to_json(
   self : PageFrameStoppedLoadingEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -7681,7 +7681,7 @@ pub(all) struct PageFrameSubtreeWillBeDetachedEventParams {
 pub fn PageFrameSubtreeWillBeDetachedEventParams::to_json(
   self : PageFrameSubtreeWillBeDetachedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   Json::object(fields)
 }
@@ -7779,7 +7779,7 @@ pub(all) struct PageJavascriptDialogClosedEventParams {
 pub fn PageJavascriptDialogClosedEventParams::to_json(
   self : PageJavascriptDialogClosedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["result"] = Json::boolean(self.result)
   fields["userInput"] = Json::string(self.user_input)
@@ -7854,7 +7854,7 @@ pub(all) struct PageJavascriptDialogOpeningEventParams {
 pub fn PageJavascriptDialogOpeningEventParams::to_json(
   self : PageJavascriptDialogOpeningEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["frameId"] = self.frame_id.to_json()
   fields["message"] = Json::string(self.message)
@@ -7939,7 +7939,7 @@ pub(all) struct PageLifecycleEventEventParams {
 pub fn PageLifecycleEventEventParams::to_json(
   self : PageLifecycleEventEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["loaderId"] = self.loader_id.to_json()
   fields["name"] = Json::string(self.name)
@@ -8013,7 +8013,7 @@ pub(all) struct PageLoadEventFiredEventParams {
 pub fn PageLoadEventFiredEventParams::to_json(
   self : PageLoadEventFiredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timestamp"] = self.timestamp.to_json()
   Json::object(fields)
 }
@@ -8079,7 +8079,7 @@ pub(all) struct PageNavigatedWithinDocumentEventParams {
 pub fn PageNavigatedWithinDocumentEventParams::to_json(
   self : PageNavigatedWithinDocumentEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["frameId"] = self.frame_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["navigationType"] = Json::string(self.navigation_type)
@@ -8151,7 +8151,7 @@ pub(all) struct PageScreencastFrameEventParams {
 pub fn PageScreencastFrameEventParams::to_json(
   self : PageScreencastFrameEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["data"] = Json::string(self.data)
   fields["metadata"] = self.metadata.to_json()
   fields["sessionId"] = Json::number(self.session_id.to_double())
@@ -8219,7 +8219,7 @@ pub(all) struct PageScreencastVisibilityChangedEventParams {
 pub fn PageScreencastVisibilityChangedEventParams::to_json(
   self : PageScreencastVisibilityChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["visible"] = Json::boolean(self.visible)
   Json::object(fields)
 }
@@ -8282,7 +8282,7 @@ pub(all) struct PageWindowOpenEventParams {
 pub fn PageWindowOpenEventParams::to_json(
   self : PageWindowOpenEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   fields["windowName"] = Json::string(self.window_name)
   fields["windowFeatures"] = Json::array(

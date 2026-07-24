@@ -53,7 +53,7 @@ pub(all) struct PWAFileHandler {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PWAFileHandler::to_json(self : PWAFileHandler) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["action"] = Json::string(self.action)
   fields["accepts"] = Json::array(self.accepts.map(item => item.to_json()))
   fields["displayName"] = Json::string(self.display_name)
@@ -101,7 +101,7 @@ pub(all) struct PWAFileHandlerAccept {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PWAFileHandlerAccept::to_json(self : PWAFileHandlerAccept) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["mediaType"] = Json::string(self.media_type)
   fields["fileExtensions"] = Json::array(
     self.file_extensions.map(item => Json::string(item)),
@@ -154,7 +154,7 @@ pub(all) struct PWAChangeAppUserSettingsParams {
 pub fn PWAChangeAppUserSettingsParams::to_json(
   self : PWAChangeAppUserSettingsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   if self.link_capturing is Some(value) {
     fields["linkCapturing"] = Json::boolean(value)
@@ -209,7 +209,7 @@ pub(all) struct PWAGetOsAppStateParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PWAGetOsAppStateParams::to_json(self : PWAGetOsAppStateParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   Json::object(fields)
 }
@@ -297,7 +297,7 @@ pub(all) struct PWAInstallParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PWAInstallParams::to_json(self : PWAInstallParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   if self.install_url_or_bundle_url is Some(value) {
     fields["installUrlOrBundleUrl"] = Json::string(value)
@@ -346,7 +346,7 @@ pub(all) struct PWALaunchParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PWALaunchParams::to_json(self : PWALaunchParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   if self.url is Some(value) {
     fields["url"] = Json::string(value)
@@ -432,7 +432,7 @@ pub(all) struct PWALaunchFilesInAppParams {
 pub fn PWALaunchFilesInAppParams::to_json(
   self : PWALaunchFilesInAppParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   fields["files"] = Json::array(self.files.map(item => Json::string(item)))
   Json::object(fields)
@@ -518,7 +518,7 @@ pub(all) struct PWAOpenCurrentPageInAppParams {
 pub fn PWAOpenCurrentPageInAppParams::to_json(
   self : PWAOpenCurrentPageInAppParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   Json::object(fields)
 }
@@ -567,7 +567,7 @@ pub(all) struct PWAUninstallParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PWAUninstallParams::to_json(self : PWAUninstallParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["manifestId"] = Json::string(self.manifest_id)
   Json::object(fields)
 }

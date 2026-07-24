@@ -21,7 +21,7 @@ pub(all) struct ExtensionsExtensionInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn ExtensionsExtensionInfo::to_json(self : ExtensionsExtensionInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["name"] = Json::string(self.name)
   fields["version"] = Json::string(self.version)
@@ -102,7 +102,7 @@ pub(all) struct ExtensionsClearStorageItemsParams {
 pub fn ExtensionsClearStorageItemsParams::to_json(
   self : ExtensionsClearStorageItemsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["storageArea"] = self.storage_area.to_json()
   Json::object(fields)
@@ -216,7 +216,7 @@ pub(all) struct ExtensionsGetStorageItemsParams {
 pub fn ExtensionsGetStorageItemsParams::to_json(
   self : ExtensionsGetStorageItemsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["storageArea"] = self.storage_area.to_json()
   if self.keys is Some(value) {
@@ -303,7 +303,7 @@ pub(all) struct ExtensionsLoadUnpackedParams {
 pub fn ExtensionsLoadUnpackedParams::to_json(
   self : ExtensionsLoadUnpackedParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["path"] = Json::string(self.path)
   if self.enable_in_incognito is Some(value) {
     fields["enableInIncognito"] = Json::boolean(value)
@@ -386,7 +386,7 @@ pub(all) struct ExtensionsRemoveStorageItemsParams {
 pub fn ExtensionsRemoveStorageItemsParams::to_json(
   self : ExtensionsRemoveStorageItemsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["storageArea"] = self.storage_area.to_json()
   fields["keys"] = Json::array(self.keys.map(item => Json::string(item)))
@@ -441,7 +441,7 @@ pub(all) struct ExtensionsSetStorageItemsParams {
 pub fn ExtensionsSetStorageItemsParams::to_json(
   self : ExtensionsSetStorageItemsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["storageArea"] = self.storage_area.to_json()
   fields["values"] = self.values
@@ -495,7 +495,7 @@ pub(all) struct ExtensionsTriggerActionParams {
 pub fn ExtensionsTriggerActionParams::to_json(
   self : ExtensionsTriggerActionParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   fields["targetId"] = Json::string(self.target_id)
   Json::object(fields)
@@ -543,7 +543,7 @@ pub(all) struct ExtensionsUninstallParams {
 pub fn ExtensionsUninstallParams::to_json(
   self : ExtensionsUninstallParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = Json::string(self.id)
   Json::object(fields)
 }

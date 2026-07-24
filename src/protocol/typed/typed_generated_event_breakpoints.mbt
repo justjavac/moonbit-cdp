@@ -41,7 +41,7 @@ pub(all) struct EventBreakpointsRemoveInstrumentationBreakpointParams {
 pub fn EventBreakpointsRemoveInstrumentationBreakpointParams::to_json(
   self : EventBreakpointsRemoveInstrumentationBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventName"] = Json::string(self.event_name)
   Json::object(fields)
 }
@@ -92,7 +92,7 @@ pub(all) struct EventBreakpointsSetInstrumentationBreakpointParams {
 pub fn EventBreakpointsSetInstrumentationBreakpointParams::to_json(
   self : EventBreakpointsSetInstrumentationBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventName"] = Json::string(self.event_name)
   Json::object(fields)
 }

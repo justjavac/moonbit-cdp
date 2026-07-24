@@ -187,7 +187,7 @@ pub fn cdp_response_result_json(
   }
   match response.result {
     Some(result) => result
-    None => Json::object({})
+    None => Json::empty_object()
   }
 }
 

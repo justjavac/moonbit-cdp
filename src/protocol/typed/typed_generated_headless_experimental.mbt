@@ -21,7 +21,7 @@ pub(all) struct HeadlessExperimentalScreenshotParams {
 pub fn HeadlessExperimentalScreenshotParams::to_json(
   self : HeadlessExperimentalScreenshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.format is Some(value) {
     fields["format"] = Json::string(value)
   }
@@ -74,7 +74,7 @@ pub(all) struct HeadlessExperimentalBeginFrameParams {
 pub fn HeadlessExperimentalBeginFrameParams::to_json(
   self : HeadlessExperimentalBeginFrameParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.frame_time_ticks is Some(value) {
     fields["frameTimeTicks"] = Json::number(value)
   }

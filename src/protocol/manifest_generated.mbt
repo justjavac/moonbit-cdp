@@ -524,11 +524,7 @@ pub fn protocol_manifest() -> ProtocolManifest {
 }
 
 ///|
-/// Return every command entry from the bundled CDP protocol schema.
-///
-/// Each entry describes the wire method name, parameter names, return fields,
-/// and experimental/deprecated flags used by schema-aware command builders.
-pub fn protocol_commands() -> Array[ProtocolCommand] {
+fn protocol_commands_chunk_0() -> Array[ProtocolCommand] {
   [
     {
       protocol: "browser",
@@ -3641,6 +3637,12 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_commands_chunk_1() -> Array[ProtocolCommand] {
+  [
     {
       protocol: "browser",
       domain: "CSS",
@@ -7057,6 +7059,12 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
       experimental: false,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_commands_chunk_2() -> Array[ProtocolCommand] {
+  [
     {
       protocol: "browser",
       domain: "DOM",
@@ -9989,6 +9997,12 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
       experimental: false,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_commands_chunk_3() -> Array[ProtocolCommand] {
+  [
     {
       protocol: "browser",
       domain: "Fetch",
@@ -13486,6 +13500,12 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_commands_chunk_4() -> Array[ProtocolCommand] {
+  [
     {
       protocol: "browser",
       domain: "Network",
@@ -16628,6 +16648,12 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_commands_chunk_5() -> Array[ProtocolCommand] {
+  [
     {
       protocol: "browser",
       domain: "Page",
@@ -19572,6 +19598,12 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_commands_chunk_6() -> Array[ProtocolCommand] {
+  [
     {
       protocol: "browser",
       domain: "Storage",
@@ -21521,11 +21553,23 @@ pub fn protocol_commands() -> Array[ProtocolCommand] {
 }
 
 ///|
-/// Return every event entry from the bundled CDP protocol schema.
+/// Return every command entry from the bundled CDP protocol schema.
 ///
-/// Each entry describes the wire event method name, parameter names, and
-/// experimental/deprecated flags used by schema-aware event builders.
-pub fn protocol_events() -> Array[ProtocolEvent] {
+/// Each entry describes the wire method name, parameter names, return fields,
+/// and experimental/deprecated flags used by schema-aware command builders.
+pub fn protocol_commands() -> Array[ProtocolCommand] {
+  let entries = protocol_commands_chunk_0()
+  entries.append(protocol_commands_chunk_1())
+  entries.append(protocol_commands_chunk_2())
+  entries.append(protocol_commands_chunk_3())
+  entries.append(protocol_commands_chunk_4())
+  entries.append(protocol_commands_chunk_5())
+  entries.append(protocol_commands_chunk_6())
+  entries
+}
+
+///|
+fn protocol_events_chunk_0() -> Array[ProtocolEvent] {
   [
     {
       protocol: "browser",
@@ -24597,6 +24641,12 @@ pub fn protocol_events() -> Array[ProtocolEvent] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_events_chunk_1() -> Array[ProtocolEvent] {
+  [
     {
       protocol: "browser",
       domain: "Network",
@@ -28013,6 +28063,12 @@ pub fn protocol_events() -> Array[ProtocolEvent] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_events_chunk_2() -> Array[ProtocolEvent] {
+  [
     {
       protocol: "browser",
       domain: "Storage",
@@ -29173,11 +29229,19 @@ pub fn protocol_events() -> Array[ProtocolEvent] {
 }
 
 ///|
-/// Return every domain type entry from the bundled CDP protocol schema.
+/// Return every event entry from the bundled CDP protocol schema.
 ///
-/// Type entries are used by generated decoders and by schema diff helpers to
-/// compare a live browser's `/json/protocol` response with the bundled schema.
-pub fn protocol_types() -> Array[ProtocolType] {
+/// Each entry describes the wire event method name, parameter names, and
+/// experimental/deprecated flags used by schema-aware event builders.
+pub fn protocol_events() -> Array[ProtocolEvent] {
+  let entries = protocol_events_chunk_0()
+  entries.append(protocol_events_chunk_1())
+  entries.append(protocol_events_chunk_2())
+  entries
+}
+
+///|
+fn protocol_types_chunk_0() -> Array[ProtocolType] {
   [
     {
       protocol: "browser",
@@ -32645,6 +32709,12 @@ pub fn protocol_types() -> Array[ProtocolType] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_types_chunk_1() -> Array[ProtocolType] {
+  [
     {
       protocol: "browser",
       domain: "BluetoothEmulation",
@@ -36472,6 +36542,12 @@ pub fn protocol_types() -> Array[ProtocolType] {
       experimental: false,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_types_chunk_2() -> Array[ProtocolType] {
+  [
     {
       protocol: "browser",
       domain: "DOMDebugger",
@@ -40260,6 +40336,12 @@ pub fn protocol_types() -> Array[ProtocolType] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_types_chunk_3() -> Array[ProtocolType] {
+  [
     {
       protocol: "browser",
       domain: "Network",
@@ -44298,6 +44380,12 @@ pub fn protocol_types() -> Array[ProtocolType] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_types_chunk_4() -> Array[ProtocolType] {
+  [
     {
       protocol: "browser",
       domain: "Overlay",
@@ -47826,6 +47914,12 @@ pub fn protocol_types() -> Array[ProtocolType] {
       experimental: false,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_types_chunk_5() -> Array[ProtocolType] {
+  [
     {
       protocol: "js",
       domain: "Runtime",
@@ -51387,6 +51481,12 @@ pub fn protocol_types() -> Array[ProtocolType] {
       experimental: true,
       deprecated: false,
     },
+  ]
+}
+
+///|
+fn protocol_types_chunk_6() -> Array[ProtocolType] {
+  [
     {
       protocol: "browser",
       domain: "Target",
@@ -52387,4 +52487,20 @@ pub fn protocol_types() -> Array[ProtocolType] {
       deprecated: false,
     },
   ]
+}
+
+///|
+/// Return every domain type entry from the bundled CDP protocol schema.
+///
+/// Type entries are used by generated decoders and by schema diff helpers to
+/// compare a live browser's `/json/protocol` response with the bundled schema.
+pub fn protocol_types() -> Array[ProtocolType] {
+  let entries = protocol_types_chunk_0()
+  entries.append(protocol_types_chunk_1())
+  entries.append(protocol_types_chunk_2())
+  entries.append(protocol_types_chunk_3())
+  entries.append(protocol_types_chunk_4())
+  entries.append(protocol_types_chunk_5())
+  entries.append(protocol_types_chunk_6())
+  entries
 }

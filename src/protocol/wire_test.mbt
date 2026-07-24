@@ -127,7 +127,7 @@ test "reject malformed cdp error and session fields" {
     @protocol.CdpIncomingMessage,
     @protocol.ProtocolDecodeError,
   ] = try_result_protocol_wire_test(() => {
-    @protocol.parse_cdp_incoming({ "params": {} })
+    @protocol.parse_cdp_incoming({ "params": Json::empty_object() })
   })
   guard missing_method is Err(MissingField("method")) else {
     fail("expected missing method")

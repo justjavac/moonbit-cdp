@@ -129,7 +129,7 @@ pub(all) struct SmartCardEmulationProtocolSet {
 pub fn SmartCardEmulationProtocolSet::to_json(
   self : SmartCardEmulationProtocolSet,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.t0 is Some(value) {
     fields["t0"] = Json::boolean(value)
   }
@@ -187,7 +187,7 @@ pub(all) struct SmartCardEmulationReaderStateFlags {
 pub fn SmartCardEmulationReaderStateFlags::to_json(
   self : SmartCardEmulationReaderStateFlags,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.unaware is Some(value) {
     fields["unaware"] = Json::boolean(value)
   }
@@ -271,7 +271,7 @@ pub(all) struct SmartCardEmulationReaderStateIn {
 pub fn SmartCardEmulationReaderStateIn::to_json(
   self : SmartCardEmulationReaderStateIn,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["reader"] = Json::string(self.reader)
   fields["currentState"] = self.current_state.to_json()
   fields["currentInsertionCount"] = Json::number(
@@ -322,7 +322,7 @@ pub(all) struct SmartCardEmulationReaderStateOut {
 pub fn SmartCardEmulationReaderStateOut::to_json(
   self : SmartCardEmulationReaderStateOut,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["reader"] = Json::string(self.reader)
   fields["eventState"] = self.event_state.to_json()
   fields["eventCount"] = Json::number(self.event_count.to_double())
@@ -487,7 +487,7 @@ pub(all) struct SmartCardEmulationReportBeginTransactionResultParams {
 pub fn SmartCardEmulationReportBeginTransactionResultParams::to_json(
   self : SmartCardEmulationReportBeginTransactionResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   Json::object(fields)
@@ -541,7 +541,7 @@ pub(all) struct SmartCardEmulationReportConnectResultParams {
 pub fn SmartCardEmulationReportConnectResultParams::to_json(
   self : SmartCardEmulationReportConnectResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   if self.active_protocol is Some(value) {
@@ -597,7 +597,7 @@ pub(all) struct SmartCardEmulationReportDataResultParams {
 pub fn SmartCardEmulationReportDataResultParams::to_json(
   self : SmartCardEmulationReportDataResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["data"] = Json::string(self.data)
   Json::object(fields)
@@ -650,7 +650,7 @@ pub(all) struct SmartCardEmulationReportErrorParams {
 pub fn SmartCardEmulationReportErrorParams::to_json(
   self : SmartCardEmulationReportErrorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["resultCode"] = self.result_code.to_json()
   Json::object(fields)
@@ -703,7 +703,7 @@ pub(all) struct SmartCardEmulationReportEstablishContextResultParams {
 pub fn SmartCardEmulationReportEstablishContextResultParams::to_json(
   self : SmartCardEmulationReportEstablishContextResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["contextId"] = Json::number(self.context_id.to_double())
   Json::object(fields)
@@ -756,7 +756,7 @@ pub(all) struct SmartCardEmulationReportGetStatusChangeResultParams {
 pub fn SmartCardEmulationReportGetStatusChangeResultParams::to_json(
   self : SmartCardEmulationReportGetStatusChangeResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["readerStates"] = Json::array(
     self.reader_states.map(item => item.to_json()),
@@ -811,7 +811,7 @@ pub(all) struct SmartCardEmulationReportListReadersResultParams {
 pub fn SmartCardEmulationReportListReadersResultParams::to_json(
   self : SmartCardEmulationReportListReadersResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["readers"] = Json::array(self.readers.map(item => Json::string(item)))
   Json::object(fields)
@@ -863,7 +863,7 @@ pub(all) struct SmartCardEmulationReportPlainResultParams {
 pub fn SmartCardEmulationReportPlainResultParams::to_json(
   self : SmartCardEmulationReportPlainResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   Json::object(fields)
 }
@@ -914,7 +914,7 @@ pub(all) struct SmartCardEmulationReportReleaseContextResultParams {
 pub fn SmartCardEmulationReportReleaseContextResultParams::to_json(
   self : SmartCardEmulationReportReleaseContextResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   Json::object(fields)
 }
@@ -969,7 +969,7 @@ pub(all) struct SmartCardEmulationReportStatusResultParams {
 pub fn SmartCardEmulationReportStatusResultParams::to_json(
   self : SmartCardEmulationReportStatusResultParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["readerName"] = Json::string(self.reader_name)
   fields["state"] = self.state.to_json()
@@ -1027,7 +1027,7 @@ pub(all) struct SmartCardEmulationBeginTransactionRequestedEventParams {
 pub fn SmartCardEmulationBeginTransactionRequestedEventParams::to_json(
   self : SmartCardEmulationBeginTransactionRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   Json::object(fields)
@@ -1097,7 +1097,7 @@ pub(all) struct SmartCardEmulationCancelRequestedEventParams {
 pub fn SmartCardEmulationCancelRequestedEventParams::to_json(
   self : SmartCardEmulationCancelRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["contextId"] = Json::number(self.context_id.to_double())
   Json::object(fields)
@@ -1167,7 +1167,7 @@ pub(all) struct SmartCardEmulationConnectRequestedEventParams {
 pub fn SmartCardEmulationConnectRequestedEventParams::to_json(
   self : SmartCardEmulationConnectRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["contextId"] = Json::number(self.context_id.to_double())
   fields["reader"] = Json::string(self.reader)
@@ -1249,7 +1249,7 @@ pub(all) struct SmartCardEmulationControlRequestedEventParams {
 pub fn SmartCardEmulationControlRequestedEventParams::to_json(
   self : SmartCardEmulationControlRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   fields["controlCode"] = Json::number(self.control_code.to_double())
@@ -1326,7 +1326,7 @@ pub(all) struct SmartCardEmulationDisconnectRequestedEventParams {
 pub fn SmartCardEmulationDisconnectRequestedEventParams::to_json(
   self : SmartCardEmulationDisconnectRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   fields["disposition"] = self.disposition.to_json()
@@ -1401,7 +1401,7 @@ pub(all) struct SmartCardEmulationEndTransactionRequestedEventParams {
 pub fn SmartCardEmulationEndTransactionRequestedEventParams::to_json(
   self : SmartCardEmulationEndTransactionRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   fields["disposition"] = self.disposition.to_json()
@@ -1474,7 +1474,7 @@ pub(all) struct SmartCardEmulationEstablishContextRequestedEventParams {
 pub fn SmartCardEmulationEstablishContextRequestedEventParams::to_json(
   self : SmartCardEmulationEstablishContextRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   Json::object(fields)
 }
@@ -1543,7 +1543,7 @@ pub(all) struct SmartCardEmulationGetAttribRequestedEventParams {
 pub fn SmartCardEmulationGetAttribRequestedEventParams::to_json(
   self : SmartCardEmulationGetAttribRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   fields["attribId"] = Json::number(self.attrib_id.to_double())
@@ -1617,7 +1617,7 @@ pub(all) struct SmartCardEmulationGetStatusChangeRequestedEventParams {
 pub fn SmartCardEmulationGetStatusChangeRequestedEventParams::to_json(
   self : SmartCardEmulationGetStatusChangeRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["contextId"] = Json::number(self.context_id.to_double())
   fields["readerStates"] = Json::array(
@@ -1700,7 +1700,7 @@ pub(all) struct SmartCardEmulationListReadersRequestedEventParams {
 pub fn SmartCardEmulationListReadersRequestedEventParams::to_json(
   self : SmartCardEmulationListReadersRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["contextId"] = Json::number(self.context_id.to_double())
   Json::object(fields)
@@ -1770,7 +1770,7 @@ pub(all) struct SmartCardEmulationReleaseContextRequestedEventParams {
 pub fn SmartCardEmulationReleaseContextRequestedEventParams::to_json(
   self : SmartCardEmulationReleaseContextRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["contextId"] = Json::number(self.context_id.to_double())
   Json::object(fields)
@@ -1842,7 +1842,7 @@ pub(all) struct SmartCardEmulationSetAttribRequestedEventParams {
 pub fn SmartCardEmulationSetAttribRequestedEventParams::to_json(
   self : SmartCardEmulationSetAttribRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   fields["attribId"] = Json::number(self.attrib_id.to_double())
@@ -1916,7 +1916,7 @@ pub(all) struct SmartCardEmulationStatusRequestedEventParams {
 pub fn SmartCardEmulationStatusRequestedEventParams::to_json(
   self : SmartCardEmulationStatusRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   Json::object(fields)
@@ -1985,7 +1985,7 @@ pub(all) struct SmartCardEmulationTransmitRequestedEventParams {
 pub fn SmartCardEmulationTransmitRequestedEventParams::to_json(
   self : SmartCardEmulationTransmitRequestedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = Json::string(self.request_id)
   fields["handle"] = Json::number(self.handle.to_double())
   fields["data"] = Json::string(self.data)

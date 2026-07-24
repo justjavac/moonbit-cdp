@@ -57,7 +57,7 @@ pub(all) struct DOMSnapshotComputedStyle {
 pub fn DOMSnapshotComputedStyle::to_json(
   self : DOMSnapshotComputedStyle,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["properties"] = Json::array(
     self.properties.map(item => item.to_json()),
   )
@@ -116,7 +116,7 @@ pub(all) struct DOMSnapshotDocumentSnapshot {
 pub fn DOMSnapshotDocumentSnapshot::to_json(
   self : DOMSnapshotDocumentSnapshot,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["documentURL"] = self.document_url.to_json()
   fields["title"] = self.title.to_json()
   fields["baseURL"] = self.base_url.to_json()
@@ -245,7 +245,7 @@ pub(all) struct DOMSnapshotDOMNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMSnapshotDOMNode::to_json(self : DOMSnapshotDOMNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeType"] = Json::number(self.node_type.to_double())
   fields["nodeName"] = Json::string(self.node_name)
   fields["nodeValue"] = Json::string(self.node_value)
@@ -473,7 +473,7 @@ pub(all) struct DOMSnapshotInlineTextBox {
 pub fn DOMSnapshotInlineTextBox::to_json(
   self : DOMSnapshotInlineTextBox,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["boundingBox"] = self.bounding_box.to_json()
   fields["startCharacterIndex"] = Json::number(
     self.start_character_index.to_double(),
@@ -529,7 +529,7 @@ pub(all) struct DOMSnapshotLayoutTreeNode {
 pub fn DOMSnapshotLayoutTreeNode::to_json(
   self : DOMSnapshotLayoutTreeNode,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["domNodeIndex"] = Json::number(self.dom_node_index.to_double())
   fields["boundingBox"] = self.bounding_box.to_json()
   if self.layout_text is Some(value) {
@@ -619,7 +619,7 @@ pub(all) struct DOMSnapshotLayoutTreeSnapshot {
 pub fn DOMSnapshotLayoutTreeSnapshot::to_json(
   self : DOMSnapshotLayoutTreeSnapshot,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeIndex"] = Json::array(
     self.node_index.map(item => Json::number(item.to_double())),
   )
@@ -777,7 +777,7 @@ pub(all) struct DOMSnapshotNameValue {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DOMSnapshotNameValue::to_json(self : DOMSnapshotNameValue) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -833,7 +833,7 @@ pub(all) struct DOMSnapshotNodeTreeSnapshot {
 pub fn DOMSnapshotNodeTreeSnapshot::to_json(
   self : DOMSnapshotNodeTreeSnapshot,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.parent_index is Some(value) {
     fields["parentIndex"] = Json::array(
       value.map(item => Json::number(item.to_double())),
@@ -1027,7 +1027,7 @@ pub(all) struct DOMSnapshotRareBooleanData {
 pub fn DOMSnapshotRareBooleanData::to_json(
   self : DOMSnapshotRareBooleanData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["index"] = Json::array(
     self.index.map(item => Json::number(item.to_double())),
   )
@@ -1073,7 +1073,7 @@ pub(all) struct DOMSnapshotRareIntegerData {
 pub fn DOMSnapshotRareIntegerData::to_json(
   self : DOMSnapshotRareIntegerData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["index"] = Json::array(
     self.index.map(item => Json::number(item.to_double())),
   )
@@ -1128,7 +1128,7 @@ pub(all) struct DOMSnapshotRareStringData {
 pub fn DOMSnapshotRareStringData::to_json(
   self : DOMSnapshotRareStringData,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["index"] = Json::array(
     self.index.map(item => Json::number(item.to_double())),
   )
@@ -1259,7 +1259,7 @@ pub(all) struct DOMSnapshotTextBoxSnapshot {
 pub fn DOMSnapshotTextBoxSnapshot::to_json(
   self : DOMSnapshotTextBoxSnapshot,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["layoutIndex"] = Json::array(
     self.layout_index.map(item => Json::number(item.to_double())),
   )
@@ -1335,7 +1335,7 @@ pub(all) struct DOMSnapshotCaptureSnapshotParams {
 pub fn DOMSnapshotCaptureSnapshotParams::to_json(
   self : DOMSnapshotCaptureSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["computedStyles"] = Json::array(
     self.computed_styles.map(item => Json::string(item)),
   )
@@ -1494,7 +1494,7 @@ pub(all) struct DOMSnapshotGetSnapshotParams {
 pub fn DOMSnapshotGetSnapshotParams::to_json(
   self : DOMSnapshotGetSnapshotParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["computedStyleWhitelist"] = Json::array(
     self.computed_style_whitelist.map(item => Json::string(item)),
   )

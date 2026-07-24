@@ -56,7 +56,7 @@ pub(all) struct PreloadPreloadingAttemptKey {
 pub fn PreloadPreloadingAttemptKey::to_json(
   self : PreloadPreloadingAttemptKey,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["loaderId"] = self.loader_id.to_json()
   fields["action"] = self.action.to_json()
   fields["url"] = Json::string(self.url)
@@ -111,7 +111,7 @@ pub(all) struct PreloadPreloadingAttemptSource {
 pub fn PreloadPreloadingAttemptSource::to_json(
   self : PreloadPreloadingAttemptSource,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = self.key.to_json()
   fields["ruleSetIds"] = Json::array(
     self.rule_set_ids.map(item => item.to_json()),
@@ -275,7 +275,7 @@ pub(all) struct PreloadPrerenderMismatchedHeaders {
 pub fn PreloadPrerenderMismatchedHeaders::to_json(
   self : PreloadPrerenderMismatchedHeaders,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["headerName"] = Json::string(self.header_name)
   if self.initial_value is Some(value) {
     fields["initialValue"] = Json::string(value)
@@ -333,7 +333,7 @@ pub(all) struct PreloadRuleSet {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn PreloadRuleSet::to_json(self : PreloadRuleSet) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   fields["loaderId"] = self.loader_id.to_json()
   fields["sourceText"] = Json::string(self.source_text)
@@ -598,7 +598,7 @@ pub(all) struct PreloadPrefetchStatusUpdatedEventParams {
 pub fn PreloadPrefetchStatusUpdatedEventParams::to_json(
   self : PreloadPrefetchStatusUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = self.key.to_json()
   fields["pipelineId"] = self.pipeline_id.to_json()
   fields["initiatingFrameId"] = self.initiating_frame_id.to_json()
@@ -690,7 +690,7 @@ pub(all) struct PreloadPreloadEnabledStateUpdatedEventParams {
 pub fn PreloadPreloadEnabledStateUpdatedEventParams::to_json(
   self : PreloadPreloadEnabledStateUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["disabledByPreference"] = Json::boolean(self.disabled_by_preference)
   fields["disabledByDataSaver"] = Json::boolean(self.disabled_by_data_saver)
   fields["disabledByBatterySaver"] = Json::boolean(
@@ -777,7 +777,7 @@ pub(all) struct PreloadPreloadingAttemptSourcesUpdatedEventParams {
 pub fn PreloadPreloadingAttemptSourcesUpdatedEventParams::to_json(
   self : PreloadPreloadingAttemptSourcesUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["loaderId"] = self.loader_id.to_json()
   fields["preloadingAttemptSources"] = Json::array(
     self.preloading_attempt_sources.map(item => item.to_json()),
@@ -858,7 +858,7 @@ pub(all) struct PreloadPrerenderStatusUpdatedEventParams {
 pub fn PreloadPrerenderStatusUpdatedEventParams::to_json(
   self : PreloadPrerenderStatusUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = self.key.to_json()
   fields["pipelineId"] = self.pipeline_id.to_json()
   fields["status"] = self.status.to_json()
@@ -955,7 +955,7 @@ pub(all) struct PreloadRuleSetRemovedEventParams {
 pub fn PreloadRuleSetRemovedEventParams::to_json(
   self : PreloadRuleSetRemovedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   Json::object(fields)
 }
@@ -1019,7 +1019,7 @@ pub(all) struct PreloadRuleSetUpdatedEventParams {
 pub fn PreloadRuleSetUpdatedEventParams::to_json(
   self : PreloadRuleSetUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ruleSet"] = self.rule_set.to_json()
   Json::object(fields)
 }

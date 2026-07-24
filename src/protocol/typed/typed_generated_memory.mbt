@@ -18,7 +18,7 @@ pub(all) struct MemoryDOMCounter {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MemoryDOMCounter::to_json(self : MemoryDOMCounter) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["count"] = Json::number(self.count.to_double())
   Json::object(fields)
@@ -59,7 +59,7 @@ pub(all) struct MemoryModule {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MemoryModule::to_json(self : MemoryModule) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["uuid"] = Json::string(self.uuid)
   fields["baseAddress"] = Json::string(self.base_address)
@@ -138,7 +138,7 @@ pub(all) struct MemorySamplingProfile {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn MemorySamplingProfile::to_json(self : MemorySamplingProfile) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["samples"] = Json::array(self.samples.map(item => item.to_json()))
   fields["modules"] = Json::array(self.modules.map(item => item.to_json()))
   Json::object(fields)
@@ -190,7 +190,7 @@ pub(all) struct MemorySamplingProfileNode {
 pub fn MemorySamplingProfileNode::to_json(
   self : MemorySamplingProfileNode,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["size"] = Json::number(self.size)
   fields["total"] = Json::number(self.total)
   fields["stack"] = Json::array(self.stack.map(item => Json::string(item)))
@@ -586,7 +586,7 @@ pub(all) struct MemorySetPressureNotificationsSuppressedParams {
 pub fn MemorySetPressureNotificationsSuppressedParams::to_json(
   self : MemorySetPressureNotificationsSuppressedParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["suppressed"] = Json::boolean(self.suppressed)
   Json::object(fields)
 }
@@ -637,7 +637,7 @@ pub(all) struct MemorySimulatePressureNotificationParams {
 pub fn MemorySimulatePressureNotificationParams::to_json(
   self : MemorySimulatePressureNotificationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["level"] = self.level.to_json()
   Json::object(fields)
 }
@@ -689,7 +689,7 @@ pub(all) struct MemoryStartSamplingParams {
 pub fn MemoryStartSamplingParams::to_json(
   self : MemoryStartSamplingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.sampling_interval is Some(value) {
     fields["samplingInterval"] = Json::number(value.to_double())
   }

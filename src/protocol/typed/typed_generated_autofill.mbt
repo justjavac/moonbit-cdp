@@ -17,7 +17,7 @@ pub(all) struct AutofillAddress {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillAddress::to_json(self : AutofillAddress) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fields"] = Json::array(self.fields.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -59,7 +59,7 @@ pub(all) struct AutofillAddressField {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillAddressField::to_json(self : AutofillAddressField) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -97,7 +97,7 @@ pub(all) struct AutofillAddressFields {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillAddressFields::to_json(self : AutofillAddressFields) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fields"] = Json::array(self.fields.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -138,7 +138,7 @@ pub(all) struct AutofillAddressUI {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillAddressUI::to_json(self : AutofillAddressUI) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["addressFields"] = Json::array(
     self.address_fields.map(item => item.to_json()),
   )
@@ -185,7 +185,7 @@ pub(all) struct AutofillCreditCard {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillCreditCard::to_json(self : AutofillCreditCard) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["number"] = Json::string(self.number)
   fields["name"] = Json::string(self.name)
   fields["expiryMonth"] = Json::string(self.expiry_month)
@@ -240,7 +240,7 @@ pub(all) struct AutofillFilledField {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillFilledField::to_json(self : AutofillFilledField) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["htmlType"] = Json::string(self.html_type)
   fields["id"] = Json::string(self.id)
   fields["name"] = Json::string(self.name)
@@ -370,7 +370,7 @@ pub(all) struct AutofillSetAddressesParams {
 pub fn AutofillSetAddressesParams::to_json(
   self : AutofillSetAddressesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["addresses"] = Json::array(self.addresses.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -418,7 +418,7 @@ pub(all) struct AutofillTriggerParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AutofillTriggerParams::to_json(self : AutofillTriggerParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["fieldId"] = self.field_id.to_json()
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
@@ -475,7 +475,7 @@ pub(all) struct AutofillAddressFormFilledEventParams {
 pub fn AutofillAddressFormFilledEventParams::to_json(
   self : AutofillAddressFormFilledEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["filledFields"] = Json::array(
     self.filled_fields.map(item => item.to_json()),
   )

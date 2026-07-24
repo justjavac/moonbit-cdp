@@ -22,7 +22,7 @@ pub(all) struct ConsoleConsoleMessage {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn ConsoleConsoleMessage::to_json(self : ConsoleConsoleMessage) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["source"] = Json::string(self.source)
   fields["level"] = Json::string(self.level)
   fields["text"] = Json::string(self.text)
@@ -134,7 +134,7 @@ pub(all) struct ConsoleMessageAddedEventParams {
 pub fn ConsoleMessageAddedEventParams::to_json(
   self : ConsoleMessageAddedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["message"] = self.message.to_json()
   Json::object(fields)
 }

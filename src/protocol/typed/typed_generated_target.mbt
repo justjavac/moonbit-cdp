@@ -18,7 +18,7 @@ pub(all) struct TargetFilterEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TargetFilterEntry::to_json(self : TargetFilterEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.exclude is Some(value) {
     fields["exclude"] = Json::boolean(value)
   }
@@ -61,7 +61,7 @@ pub(all) struct TargetRemoteLocation {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TargetRemoteLocation::to_json(self : TargetRemoteLocation) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["host"] = Json::string(self.host)
   fields["port"] = Json::number(self.port.to_double())
   Json::object(fields)
@@ -213,7 +213,7 @@ pub(all) struct TargetTargetInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TargetTargetInfo::to_json(self : TargetTargetInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   fields["type"] = Json::string(self.type_)
   fields["title"] = Json::string(self.title)
@@ -331,7 +331,7 @@ pub(all) struct TargetActivateTargetParams {
 pub fn TargetActivateTargetParams::to_json(
   self : TargetActivateTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   Json::object(fields)
 }
@@ -436,7 +436,7 @@ pub(all) struct TargetAttachToTargetParams {
 pub fn TargetAttachToTargetParams::to_json(
   self : TargetAttachToTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   if self.flatten is Some(value) {
     fields["flatten"] = Json::boolean(value)
@@ -523,7 +523,7 @@ pub(all) struct TargetAutoAttachRelatedParams {
 pub fn TargetAutoAttachRelatedParams::to_json(
   self : TargetAutoAttachRelatedParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   fields["waitForDebuggerOnStart"] = Json::boolean(
     self.wait_for_debugger_on_start,
@@ -574,7 +574,7 @@ pub(all) struct TargetCloseTargetParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TargetCloseTargetParams::to_json(self : TargetCloseTargetParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   Json::object(fields)
 }
@@ -659,7 +659,7 @@ pub(all) struct TargetCreateBrowserContextParams {
 pub fn TargetCreateBrowserContextParams::to_json(
   self : TargetCreateBrowserContextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.dispose_on_detach is Some(value) {
     fields["disposeOnDetach"] = Json::boolean(value)
   }
@@ -770,7 +770,7 @@ pub(all) struct TargetCreateTargetParams {
 pub fn TargetCreateTargetParams::to_json(
   self : TargetCreateTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   if self.left is Some(value) {
     fields["left"] = Json::number(value.to_double())
@@ -889,7 +889,7 @@ pub(all) struct TargetDetachFromTargetParams {
 pub fn TargetDetachFromTargetParams::to_json(
   self : TargetDetachFromTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.session_id is Some(value) {
     fields["sessionId"] = value.to_json()
   }
@@ -941,7 +941,7 @@ pub(all) struct TargetDisposeBrowserContextParams {
 pub fn TargetDisposeBrowserContextParams::to_json(
   self : TargetDisposeBrowserContextParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["browserContextId"] = self.browser_context_id.to_json()
   Json::object(fields)
 }
@@ -994,7 +994,7 @@ pub(all) struct TargetExposeDevToolsProtocolParams {
 pub fn TargetExposeDevToolsProtocolParams::to_json(
   self : TargetExposeDevToolsProtocolParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   if self.binding_name is Some(value) {
     fields["bindingName"] = Json::string(value)
@@ -1117,7 +1117,7 @@ pub(all) struct TargetGetDevToolsTargetParams {
 pub fn TargetGetDevToolsTargetParams::to_json(
   self : TargetGetDevToolsTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   Json::object(fields)
 }
@@ -1200,7 +1200,7 @@ pub(all) struct TargetGetTargetInfoParams {
 pub fn TargetGetTargetInfoParams::to_json(
   self : TargetGetTargetInfoParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.target_id is Some(value) {
     fields["targetId"] = value.to_json()
   }
@@ -1282,7 +1282,7 @@ pub(all) struct TargetGetTargetsParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TargetGetTargetsParams::to_json(self : TargetGetTargetsParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.filter is Some(value) {
     fields["filter"] = value.to_json()
   }
@@ -1370,7 +1370,7 @@ pub(all) struct TargetOpenDevToolsParams {
 pub fn TargetOpenDevToolsParams::to_json(
   self : TargetOpenDevToolsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   if self.panel_id is Some(value) {
     fields["panelId"] = Json::string(value)
@@ -1457,7 +1457,7 @@ pub(all) struct TargetSendMessageToTargetParams {
 pub fn TargetSendMessageToTargetParams::to_json(
   self : TargetSendMessageToTargetParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["message"] = Json::string(self.message)
   if self.session_id is Some(value) {
     fields["sessionId"] = value.to_json()
@@ -1517,7 +1517,7 @@ pub(all) struct TargetSetAutoAttachParams {
 pub fn TargetSetAutoAttachParams::to_json(
   self : TargetSetAutoAttachParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["autoAttach"] = Json::boolean(self.auto_attach)
   fields["waitForDebuggerOnStart"] = Json::boolean(
     self.wait_for_debugger_on_start,
@@ -1574,7 +1574,7 @@ pub(all) struct TargetSetDiscoverTargetsParams {
 pub fn TargetSetDiscoverTargetsParams::to_json(
   self : TargetSetDiscoverTargetsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["discover"] = Json::boolean(self.discover)
   if self.filter is Some(value) {
     fields["filter"] = value.to_json()
@@ -1624,7 +1624,7 @@ pub(all) struct TargetSetRemoteLocationsParams {
 pub fn TargetSetRemoteLocationsParams::to_json(
   self : TargetSetRemoteLocationsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["locations"] = Json::array(self.locations.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -1673,7 +1673,7 @@ pub(all) struct TargetAttachedToTargetEventParams {
 pub fn TargetAttachedToTargetEventParams::to_json(
   self : TargetAttachedToTargetEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sessionId"] = self.session_id.to_json()
   fields["targetInfo"] = self.target_info.to_json()
   fields["waitingForDebugger"] = Json::boolean(self.waiting_for_debugger)
@@ -1746,7 +1746,7 @@ pub(all) struct TargetDetachedFromTargetEventParams {
 pub fn TargetDetachedFromTargetEventParams::to_json(
   self : TargetDetachedFromTargetEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sessionId"] = self.session_id.to_json()
   if self.target_id is Some(value) {
     fields["targetId"] = value.to_json()
@@ -1819,7 +1819,7 @@ pub(all) struct TargetReceivedMessageFromTargetEventParams {
 pub fn TargetReceivedMessageFromTargetEventParams::to_json(
   self : TargetReceivedMessageFromTargetEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["sessionId"] = self.session_id.to_json()
   fields["message"] = Json::string(self.message)
   if self.target_id is Some(value) {
@@ -1894,7 +1894,7 @@ pub(all) struct TargetTargetCrashedEventParams {
 pub fn TargetTargetCrashedEventParams::to_json(
   self : TargetTargetCrashedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   fields["status"] = Json::string(self.status)
   fields["errorCode"] = Json::number(self.error_code.to_double())
@@ -1962,7 +1962,7 @@ pub(all) struct TargetTargetCreatedEventParams {
 pub fn TargetTargetCreatedEventParams::to_json(
   self : TargetTargetCreatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetInfo"] = self.target_info.to_json()
   Json::object(fields)
 }
@@ -2026,7 +2026,7 @@ pub(all) struct TargetTargetDestroyedEventParams {
 pub fn TargetTargetDestroyedEventParams::to_json(
   self : TargetTargetDestroyedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetId"] = self.target_id.to_json()
   Json::object(fields)
 }
@@ -2090,7 +2090,7 @@ pub(all) struct TargetTargetInfoChangedEventParams {
 pub fn TargetTargetInfoChangedEventParams::to_json(
   self : TargetTargetInfoChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["targetInfo"] = self.target_info.to_json()
   Json::object(fields)
 }

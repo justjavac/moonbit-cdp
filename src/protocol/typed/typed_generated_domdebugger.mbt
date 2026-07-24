@@ -100,7 +100,7 @@ pub(all) struct DOMDebuggerEventListener {
 pub fn DOMDebuggerEventListener::to_json(
   self : DOMDebuggerEventListener,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["useCapture"] = Json::boolean(self.use_capture)
   fields["passive"] = Json::boolean(self.passive)
@@ -181,7 +181,7 @@ pub(all) struct DOMDebuggerGetEventListenersParams {
 pub fn DOMDebuggerGetEventListenersParams::to_json(
   self : DOMDebuggerGetEventListenersParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   if self.depth is Some(value) {
     fields["depth"] = Json::number(value.to_double())
@@ -277,7 +277,7 @@ pub(all) struct DOMDebuggerRemoveDOMBreakpointParams {
 pub fn DOMDebuggerRemoveDOMBreakpointParams::to_json(
   self : DOMDebuggerRemoveDOMBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["type"] = self.type_.to_json()
   Json::object(fields)
@@ -330,7 +330,7 @@ pub(all) struct DOMDebuggerRemoveEventListenerBreakpointParams {
 pub fn DOMDebuggerRemoveEventListenerBreakpointParams::to_json(
   self : DOMDebuggerRemoveEventListenerBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventName"] = Json::string(self.event_name)
   if self.target_name is Some(value) {
     fields["targetName"] = Json::string(value)
@@ -384,7 +384,7 @@ pub(all) struct DOMDebuggerRemoveInstrumentationBreakpointParams {
 pub fn DOMDebuggerRemoveInstrumentationBreakpointParams::to_json(
   self : DOMDebuggerRemoveInstrumentationBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventName"] = Json::string(self.event_name)
   Json::object(fields)
 }
@@ -435,7 +435,7 @@ pub(all) struct DOMDebuggerRemoveXHRBreakpointParams {
 pub fn DOMDebuggerRemoveXHRBreakpointParams::to_json(
   self : DOMDebuggerRemoveXHRBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   Json::object(fields)
 }
@@ -486,7 +486,7 @@ pub(all) struct DOMDebuggerSetBreakOnCSPViolationParams {
 pub fn DOMDebuggerSetBreakOnCSPViolationParams::to_json(
   self : DOMDebuggerSetBreakOnCSPViolationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["violationTypes"] = Json::array(
     self.violation_types.map(item => item.to_json()),
   )
@@ -540,7 +540,7 @@ pub(all) struct DOMDebuggerSetDOMBreakpointParams {
 pub fn DOMDebuggerSetDOMBreakpointParams::to_json(
   self : DOMDebuggerSetDOMBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["type"] = self.type_.to_json()
   Json::object(fields)
@@ -593,7 +593,7 @@ pub(all) struct DOMDebuggerSetEventListenerBreakpointParams {
 pub fn DOMDebuggerSetEventListenerBreakpointParams::to_json(
   self : DOMDebuggerSetEventListenerBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventName"] = Json::string(self.event_name)
   if self.target_name is Some(value) {
     fields["targetName"] = Json::string(value)
@@ -647,7 +647,7 @@ pub(all) struct DOMDebuggerSetInstrumentationBreakpointParams {
 pub fn DOMDebuggerSetInstrumentationBreakpointParams::to_json(
   self : DOMDebuggerSetInstrumentationBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventName"] = Json::string(self.event_name)
   Json::object(fields)
 }
@@ -698,7 +698,7 @@ pub(all) struct DOMDebuggerSetXHRBreakpointParams {
 pub fn DOMDebuggerSetXHRBreakpointParams::to_json(
   self : DOMDebuggerSetXHRBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["url"] = Json::string(self.url)
   Json::object(fields)
 }

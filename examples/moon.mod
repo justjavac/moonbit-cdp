@@ -5,7 +5,7 @@ version = "0.1.4"
 readme = "README.mbt.md"
 
 import {
-  "moonbitlang/async@0.20.0",
+  "moonbitlang/async@0.20.3",
   "justjavac/cdp@0.1.8",
 }
 
@@ -19,6 +19,4 @@ description = "Examples for justjavac/cdp"
 
 preferred_target = "native"
 
-options(
-  source: "cmd",
-)
+source = "cmd"

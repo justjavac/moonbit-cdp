@@ -161,7 +161,7 @@ pub(all) struct TracingTraceConfig {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TracingTraceConfig::to_json(self : TracingTraceConfig) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.record_mode is Some(value) {
     fields["recordMode"] = Json::string(value)
   }
@@ -463,7 +463,7 @@ pub(all) struct TracingRecordClockSyncMarkerParams {
 pub fn TracingRecordClockSyncMarkerParams::to_json(
   self : TracingRecordClockSyncMarkerParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["syncId"] = Json::string(self.sync_id)
   Json::object(fields)
 }
@@ -515,7 +515,7 @@ pub(all) struct TracingRequestMemoryDumpParams {
 pub fn TracingRequestMemoryDumpParams::to_json(
   self : TracingRequestMemoryDumpParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.deterministic is Some(value) {
     fields["deterministic"] = Json::boolean(value)
   }
@@ -612,7 +612,7 @@ pub(all) struct TracingStartParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn TracingStartParams::to_json(self : TracingStartParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.categories is Some(value) {
     fields["categories"] = Json::string(value)
   }
@@ -687,7 +687,7 @@ pub(all) struct TracingBufferUsageEventParams {
 pub fn TracingBufferUsageEventParams::to_json(
   self : TracingBufferUsageEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.percent_full is Some(value) {
     fields["percentFull"] = Json::number(value)
   }
@@ -788,7 +788,7 @@ pub(all) struct TracingDataCollectedEventParams {
 pub fn TracingDataCollectedEventParams::to_json(
   self : TracingDataCollectedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["value"] = Json::array(self.value.map(item => item.to_json()))
   Json::object(fields)
 }
@@ -858,7 +858,7 @@ pub(all) struct TracingTracingCompleteEventParams {
 pub fn TracingTracingCompleteEventParams::to_json(
   self : TracingTracingCompleteEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["dataLossOccurred"] = Json::boolean(self.data_loss_occurred)
   if self.stream is Some(value) {
     fields["stream"] = value.to_json()

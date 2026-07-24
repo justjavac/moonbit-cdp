@@ -29,7 +29,7 @@ pub(all) struct AccessibilityAXNode {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AccessibilityAXNode::to_json(self : AccessibilityAXNode) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodeId"] = self.node_id.to_json()
   fields["ignored"] = Json::boolean(self.ignored)
   if self.ignored_reasons is Some(value) {
@@ -197,7 +197,7 @@ pub(all) struct AccessibilityAXProperty {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AccessibilityAXProperty::to_json(self : AccessibilityAXProperty) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = self.name.to_json()
   fields["value"] = self.value.to_json()
   Json::object(fields)
@@ -279,7 +279,7 @@ pub(all) struct AccessibilityAXRelatedNode {
 pub fn AccessibilityAXRelatedNode::to_json(
   self : AccessibilityAXRelatedNode,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["backendDOMNodeId"] = self.backend_domnode_id.to_json()
   if self.idref is Some(value) {
     fields["idref"] = Json::string(value)
@@ -328,7 +328,7 @@ pub(all) struct AccessibilityAXValue {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn AccessibilityAXValue::to_json(self : AccessibilityAXValue) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = self.type_.to_json()
   if self.value is Some(value) {
     fields["value"] = value
@@ -440,7 +440,7 @@ pub(all) struct AccessibilityAXValueSource {
 pub fn AccessibilityAXValueSource::to_json(
   self : AccessibilityAXValueSource,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = self.type_.to_json()
   if self.value is Some(value) {
     fields["value"] = value.to_json()
@@ -648,7 +648,7 @@ pub(all) struct AccessibilityGetAXNodeAndAncestorsParams {
 pub fn AccessibilityGetAXNodeAndAncestorsParams::to_json(
   self : AccessibilityGetAXNodeAndAncestorsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -746,7 +746,7 @@ pub(all) struct AccessibilityGetChildAXNodesParams {
 pub fn AccessibilityGetChildAXNodesParams::to_json(
   self : AccessibilityGetChildAXNodesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["id"] = self.id.to_json()
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
@@ -839,7 +839,7 @@ pub(all) struct AccessibilityGetFullAXTreeParams {
 pub fn AccessibilityGetFullAXTreeParams::to_json(
   self : AccessibilityGetFullAXTreeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.depth is Some(value) {
     fields["depth"] = Json::number(value.to_double())
   }
@@ -936,7 +936,7 @@ pub(all) struct AccessibilityGetPartialAXTreeParams {
 pub fn AccessibilityGetPartialAXTreeParams::to_json(
   self : AccessibilityGetPartialAXTreeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -1036,7 +1036,7 @@ pub(all) struct AccessibilityGetRootAXNodeParams {
 pub fn AccessibilityGetRootAXNodeParams::to_json(
   self : AccessibilityGetRootAXNodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.frame_id is Some(value) {
     fields["frameId"] = value.to_json()
   }
@@ -1128,7 +1128,7 @@ pub(all) struct AccessibilityQueryAXTreeParams {
 pub fn AccessibilityQueryAXTreeParams::to_json(
   self : AccessibilityQueryAXTreeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.node_id is Some(value) {
     fields["nodeId"] = value.to_json()
   }
@@ -1227,7 +1227,7 @@ pub(all) struct AccessibilityLoadCompleteEventParams {
 pub fn AccessibilityLoadCompleteEventParams::to_json(
   self : AccessibilityLoadCompleteEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["root"] = self.root.to_json()
   Json::object(fields)
 }
@@ -1291,7 +1291,7 @@ pub(all) struct AccessibilityNodesUpdatedEventParams {
 pub fn AccessibilityNodesUpdatedEventParams::to_json(
   self : AccessibilityNodesUpdatedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["nodes"] = Json::array(self.nodes.map(item => item.to_json()))
   Json::object(fields)
 }

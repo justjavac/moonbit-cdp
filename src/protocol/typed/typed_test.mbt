@@ -269,7 +269,7 @@ test "generated typed command result decoders parse schema-aware results" {
   inspect(styles.extra_fields.is_appearance_base, content="false")
 
   let missing : Result[@typed.PageNavigateResult, Error] = try_result_protocol_typed_typed_test(() => {
-      @typed.PageNavigateResult::from_json({})
+      @typed.PageNavigateResult::from_json(Json::empty_object())
     },
   )
   guard missing

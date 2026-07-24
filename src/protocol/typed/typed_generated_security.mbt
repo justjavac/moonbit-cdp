@@ -113,7 +113,7 @@ pub(all) struct SecurityCertificateSecurityState {
 pub fn SecurityCertificateSecurityState::to_json(
   self : SecurityCertificateSecurityState,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["protocol"] = Json::string(self.protocol)
   fields["keyExchange"] = Json::string(self.key_exchange)
   if self.key_exchange_group is Some(value) {
@@ -236,7 +236,7 @@ pub(all) struct SecurityInsecureContentStatus {
 pub fn SecurityInsecureContentStatus::to_json(
   self : SecurityInsecureContentStatus,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ranMixedContent"] = Json::boolean(self.ran_mixed_content)
   fields["displayedMixedContent"] = Json::boolean(self.displayed_mixed_content)
   fields["containedMixedForm"] = Json::boolean(self.contained_mixed_form)
@@ -339,7 +339,7 @@ pub(all) struct SecuritySafetyTipInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn SecuritySafetyTipInfo::to_json(self : SecuritySafetyTipInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["safetyTipStatus"] = self.safety_tip_status.to_json()
   if self.safe_url is Some(value) {
     fields["safeUrl"] = Json::string(value)
@@ -457,7 +457,7 @@ pub(all) struct SecuritySecurityStateExplanation {
 pub fn SecuritySecurityStateExplanation::to_json(
   self : SecuritySecurityStateExplanation,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["securityState"] = self.security_state.to_json()
   fields["title"] = Json::string(self.title)
   fields["summary"] = Json::string(self.summary)
@@ -541,7 +541,7 @@ pub(all) struct SecurityVisibleSecurityState {
 pub fn SecurityVisibleSecurityState::to_json(
   self : SecurityVisibleSecurityState,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["securityState"] = self.security_state.to_json()
   if self.certificate_security_state is Some(value) {
     fields["certificateSecurityState"] = value.to_json()
@@ -646,7 +646,7 @@ pub(all) struct SecurityHandleCertificateErrorParams {
 pub fn SecurityHandleCertificateErrorParams::to_json(
   self : SecurityHandleCertificateErrorParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventId"] = Json::number(self.event_id.to_double())
   fields["action"] = self.action.to_json()
   Json::object(fields)
@@ -698,7 +698,7 @@ pub(all) struct SecuritySetIgnoreCertificateErrorsParams {
 pub fn SecuritySetIgnoreCertificateErrorsParams::to_json(
   self : SecuritySetIgnoreCertificateErrorsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["ignore"] = Json::boolean(self.ignore)
   Json::object(fields)
 }
@@ -749,7 +749,7 @@ pub(all) struct SecuritySetOverrideCertificateErrorsParams {
 pub fn SecuritySetOverrideCertificateErrorsParams::to_json(
   self : SecuritySetOverrideCertificateErrorsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["override"] = Json::boolean(self.override_)
   Json::object(fields)
 }
@@ -802,7 +802,7 @@ pub(all) struct SecurityCertificateErrorEventParams {
 pub fn SecurityCertificateErrorEventParams::to_json(
   self : SecurityCertificateErrorEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["eventId"] = Json::number(self.event_id.to_double())
   fields["errorType"] = Json::string(self.error_type)
   fields["requestURL"] = Json::string(self.request_url)
@@ -876,7 +876,7 @@ pub(all) struct SecuritySecurityStateChangedEventParams {
 pub fn SecuritySecurityStateChangedEventParams::to_json(
   self : SecuritySecurityStateChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["securityState"] = self.security_state.to_json()
   fields["schemeIsCryptographic"] = Json::boolean(self.scheme_is_cryptographic)
   fields["explanations"] = Json::array(
@@ -961,7 +961,7 @@ pub(all) struct SecurityVisibleSecurityStateChangedEventParams {
 pub fn SecurityVisibleSecurityStateChangedEventParams::to_json(
   self : SecurityVisibleSecurityStateChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["visibleSecurityState"] = self.visible_security_state.to_json()
   Json::object(fields)
 }

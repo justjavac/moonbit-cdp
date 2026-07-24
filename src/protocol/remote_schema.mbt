@@ -536,7 +536,7 @@ fn missing_domains(
 ///|
 // Index bundled commands by CDP method.
 fn protocol_command_index() -> Map[String, ProtocolCommand] {
-  let index : Map[String, ProtocolCommand] = {}
+  let index : Map[String, ProtocolCommand] = Map([])
   for command in protocol_commands() {
     index[command.cdp_method] = command
   }
@@ -548,7 +548,7 @@ fn protocol_command_index() -> Map[String, ProtocolCommand] {
 fn remote_command_index(
   commands : Array[ProtocolCommand],
 ) -> Map[String, ProtocolCommand] {
-  let index : Map[String, ProtocolCommand] = {}
+  let index : Map[String, ProtocolCommand] = Map([])
   for command in commands {
     index[command.cdp_method] = command
   }
@@ -558,7 +558,7 @@ fn remote_command_index(
 ///|
 // Index bundled events by CDP method.
 fn protocol_event_index() -> Map[String, ProtocolEvent] {
-  let index : Map[String, ProtocolEvent] = {}
+  let index : Map[String, ProtocolEvent] = Map([])
   for event in protocol_events() {
     index[event.cdp_method] = event
   }
@@ -570,7 +570,7 @@ fn protocol_event_index() -> Map[String, ProtocolEvent] {
 fn remote_event_index(
   events : Array[ProtocolEvent],
 ) -> Map[String, ProtocolEvent] {
-  let index : Map[String, ProtocolEvent] = {}
+  let index : Map[String, ProtocolEvent] = Map([])
   for event in events {
     index[event.cdp_method] = event
   }
@@ -580,7 +580,7 @@ fn remote_event_index(
 ///|
 // Index bundled types by fully-qualified type name.
 fn protocol_type_index() -> Map[String, ProtocolType] {
-  let index : Map[String, ProtocolType] = {}
+  let index : Map[String, ProtocolType] = Map([])
   for type_ in protocol_types() {
     index[protocol_type_name(type_)] = type_
   }
@@ -590,7 +590,7 @@ fn protocol_type_index() -> Map[String, ProtocolType] {
 ///|
 // Index remote types by fully-qualified type name.
 fn remote_type_index(types : Array[ProtocolType]) -> Map[String, ProtocolType] {
-  let index : Map[String, ProtocolType] = {}
+  let index : Map[String, ProtocolType] = Map([])
   for type_ in types {
     index[protocol_type_name(type_)] = type_
   }

@@ -24,7 +24,7 @@ pub(all) struct SystemInfoGPUDevice {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn SystemInfoGPUDevice::to_json(self : SystemInfoGPUDevice) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["vendorId"] = Json::number(self.vendor_id)
   fields["deviceId"] = Json::number(self.device_id)
   if self.sub_sys_id is Some(value) {
@@ -91,7 +91,7 @@ pub(all) struct SystemInfoGPUInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn SystemInfoGPUInfo::to_json(self : SystemInfoGPUInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["devices"] = Json::array(self.devices.map(item => item.to_json()))
   if self.aux_attributes is Some(value) {
     fields["auxAttributes"] = value
@@ -207,7 +207,7 @@ pub(all) struct SystemInfoProcessInfo {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn SystemInfoProcessInfo::to_json(self : SystemInfoProcessInfo) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["id"] = Json::number(self.id.to_double())
   fields["cpuTime"] = Json::number(self.cpu_time)
@@ -248,7 +248,7 @@ pub(all) struct SystemInfoSize {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn SystemInfoSize::to_json(self : SystemInfoSize) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["width"] = Json::number(self.width.to_double())
   fields["height"] = Json::number(self.height.to_double())
   Json::object(fields)
@@ -326,7 +326,7 @@ pub(all) struct SystemInfoVideoDecodeAcceleratorCapability {
 pub fn SystemInfoVideoDecodeAcceleratorCapability::to_json(
   self : SystemInfoVideoDecodeAcceleratorCapability,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["profile"] = Json::string(self.profile)
   fields["maxResolution"] = self.max_resolution.to_json()
   fields["minResolution"] = self.min_resolution.to_json()
@@ -375,7 +375,7 @@ pub(all) struct SystemInfoVideoEncodeAcceleratorCapability {
 pub fn SystemInfoVideoEncodeAcceleratorCapability::to_json(
   self : SystemInfoVideoEncodeAcceleratorCapability,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["profile"] = Json::string(self.profile)
   fields["maxResolution"] = self.max_resolution.to_json()
   fields["maxFramerateNumerator"] = Json::number(
@@ -429,7 +429,7 @@ pub(all) struct SystemInfoGetFeatureStateParams {
 pub fn SystemInfoGetFeatureStateParams::to_json(
   self : SystemInfoGetFeatureStateParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["featureState"] = Json::string(self.feature_state)
   Json::object(fields)
 }

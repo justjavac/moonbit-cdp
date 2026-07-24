@@ -266,15 +266,15 @@ fn CdpClient::from_websocket(ws : @websocket.Conn) -> CdpClient {
     ws,
     next_id: 1,
     next_event_handler_id: 1,
-    pending_responses: {},
-    command_contexts: {},
+    pending_responses: Map([]),
+    command_contexts: Map([]),
     last_command_failure: None,
     cdp_events: [],
     cdp_event_handlers: [],
     last_cdp_request: None,
     last_cdp_response: None,
     last_cdp_event: None,
-    attached_targets: {},
+    attached_targets: Map([]),
   }
 }
 

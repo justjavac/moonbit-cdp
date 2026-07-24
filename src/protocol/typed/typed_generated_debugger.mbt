@@ -20,7 +20,7 @@ pub(all) struct DebuggerBreakLocation {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerBreakLocation::to_json(self : DebuggerBreakLocation) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["lineNumber"] = Json::number(self.line_number.to_double())
   if self.column_number is Some(value) {
@@ -114,7 +114,7 @@ pub(all) struct DebuggerCallFrame {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerCallFrame::to_json(self : DebuggerCallFrame) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["callFrameId"] = self.call_frame_id.to_json()
   fields["functionName"] = Json::string(self.function_name)
   if self.function_location is Some(value) {
@@ -230,7 +230,7 @@ pub(all) struct DebuggerDebugSymbols {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerDebugSymbols::to_json(self : DebuggerDebugSymbols) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   if self.external_url is Some(value) {
     fields["externalURL"] = Json::string(value)
@@ -274,7 +274,7 @@ pub(all) struct DebuggerLocation {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerLocation::to_json(self : DebuggerLocation) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["lineNumber"] = Json::number(self.line_number.to_double())
   if self.column_number is Some(value) {
@@ -324,7 +324,7 @@ pub(all) struct DebuggerLocationRange {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerLocationRange::to_json(self : DebuggerLocationRange) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["start"] = self.start.to_json()
   fields["end"] = self.end.to_json()
@@ -373,7 +373,7 @@ pub(all) struct DebuggerResolvedBreakpoint {
 pub fn DebuggerResolvedBreakpoint::to_json(
   self : DebuggerResolvedBreakpoint,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["breakpointId"] = self.breakpoint_id.to_json()
   fields["location"] = self.location.to_json()
   Json::object(fields)
@@ -419,7 +419,7 @@ pub(all) struct DebuggerScope {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerScope::to_json(self : DebuggerScope) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["type"] = Json::string(self.type_)
   fields["object"] = self.object.to_json()
   if self.name is Some(value) {
@@ -512,7 +512,7 @@ pub(all) struct DebuggerScriptPosition {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerScriptPosition::to_json(self : DebuggerScriptPosition) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["lineNumber"] = Json::number(self.line_number.to_double())
   fields["columnNumber"] = Json::number(self.column_number.to_double())
   Json::object(fields)
@@ -555,7 +555,7 @@ pub(all) struct DebuggerSearchMatch {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerSearchMatch::to_json(self : DebuggerSearchMatch) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["lineNumber"] = Json::number(self.line_number)
   fields["lineContent"] = Json::string(self.line_content)
   Json::object(fields)
@@ -600,7 +600,7 @@ pub(all) struct DebuggerWasmDisassemblyChunk {
 pub fn DebuggerWasmDisassemblyChunk::to_json(
   self : DebuggerWasmDisassemblyChunk,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["lines"] = Json::array(self.lines.map(item => Json::string(item)))
   fields["bytecodeOffsets"] = Json::array(
     self.bytecode_offsets.map(item => Json::number(item.to_double())),
@@ -657,7 +657,7 @@ pub(all) struct DebuggerContinueToLocationParams {
 pub fn DebuggerContinueToLocationParams::to_json(
   self : DebuggerContinueToLocationParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["location"] = self.location.to_json()
   if self.target_call_frames is Some(value) {
     fields["targetCallFrames"] = Json::string(value)
@@ -729,7 +729,7 @@ pub(all) struct DebuggerDisassembleWasmModuleParams {
 pub fn DebuggerDisassembleWasmModuleParams::to_json(
   self : DebuggerDisassembleWasmModuleParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   Json::object(fields)
 }
@@ -832,7 +832,7 @@ pub(all) struct DebuggerEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerEnableParams::to_json(self : DebuggerEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.max_scripts_cache_size is Some(value) {
     fields["maxScriptsCacheSize"] = Json::number(value)
   }
@@ -924,7 +924,7 @@ pub(all) struct DebuggerEvaluateOnCallFrameParams {
 pub fn DebuggerEvaluateOnCallFrameParams::to_json(
   self : DebuggerEvaluateOnCallFrameParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["callFrameId"] = self.call_frame_id.to_json()
   fields["expression"] = Json::string(self.expression)
   if self.object_group is Some(value) {
@@ -1040,7 +1040,7 @@ pub(all) struct DebuggerGetPossibleBreakpointsParams {
 pub fn DebuggerGetPossibleBreakpointsParams::to_json(
   self : DebuggerGetPossibleBreakpointsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["start"] = self.start.to_json()
   if self.end is Some(value) {
     fields["end"] = value.to_json()
@@ -1135,7 +1135,7 @@ pub(all) struct DebuggerGetScriptSourceParams {
 pub fn DebuggerGetScriptSourceParams::to_json(
   self : DebuggerGetScriptSourceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   Json::object(fields)
 }
@@ -1221,7 +1221,7 @@ pub(all) struct DebuggerGetStackTraceParams {
 pub fn DebuggerGetStackTraceParams::to_json(
   self : DebuggerGetStackTraceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["stackTraceId"] = self.stack_trace_id.to_json()
   Json::object(fields)
 }
@@ -1303,7 +1303,7 @@ pub(all) struct DebuggerGetWasmBytecodeParams {
 pub fn DebuggerGetWasmBytecodeParams::to_json(
   self : DebuggerGetWasmBytecodeParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   Json::object(fields)
 }
@@ -1385,7 +1385,7 @@ pub(all) struct DebuggerNextWasmDisassemblyChunkParams {
 pub fn DebuggerNextWasmDisassemblyChunkParams::to_json(
   self : DebuggerNextWasmDisassemblyChunkParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["streamId"] = Json::string(self.stream_id)
   Json::object(fields)
 }
@@ -1489,7 +1489,7 @@ pub(all) struct DebuggerPauseOnAsyncCallParams {
 pub fn DebuggerPauseOnAsyncCallParams::to_json(
   self : DebuggerPauseOnAsyncCallParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["parentStackTraceId"] = self.parent_stack_trace_id.to_json()
   Json::object(fields)
 }
@@ -1540,7 +1540,7 @@ pub(all) struct DebuggerRemoveBreakpointParams {
 pub fn DebuggerRemoveBreakpointParams::to_json(
   self : DebuggerRemoveBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["breakpointId"] = self.breakpoint_id.to_json()
   Json::object(fields)
 }
@@ -1588,7 +1588,7 @@ pub(all) struct DebuggerRestartFrameParams {
 pub fn DebuggerRestartFrameParams::to_json(
   self : DebuggerRestartFrameParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["callFrameId"] = self.call_frame_id.to_json()
   if self.mode is Some(value) {
     fields["mode"] = Json::string(value)
@@ -1686,7 +1686,7 @@ pub(all) struct DebuggerResumeParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerResumeParams::to_json(self : DebuggerResumeParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.terminate_on_resume is Some(value) {
     fields["terminateOnResume"] = Json::boolean(value)
   }
@@ -1738,7 +1738,7 @@ pub(all) struct DebuggerSearchInContentParams {
 pub fn DebuggerSearchInContentParams::to_json(
   self : DebuggerSearchInContentParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["query"] = Json::string(self.query)
   if self.case_sensitive is Some(value) {
@@ -1830,7 +1830,7 @@ pub(all) struct DebuggerSetAsyncCallStackDepthParams {
 pub fn DebuggerSetAsyncCallStackDepthParams::to_json(
   self : DebuggerSetAsyncCallStackDepthParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["maxDepth"] = Json::number(self.max_depth.to_double())
   Json::object(fields)
 }
@@ -1882,7 +1882,7 @@ pub(all) struct DebuggerSetBlackboxedRangesParams {
 pub fn DebuggerSetBlackboxedRangesParams::to_json(
   self : DebuggerSetBlackboxedRangesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["positions"] = Json::array(self.positions.map(item => item.to_json()))
   Json::object(fields)
@@ -1934,7 +1934,7 @@ pub(all) struct DebuggerSetBlackboxExecutionContextsParams {
 pub fn DebuggerSetBlackboxExecutionContextsParams::to_json(
   self : DebuggerSetBlackboxExecutionContextsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["uniqueIds"] = Json::array(
     self.unique_ids.map(item => Json::string(item)),
   )
@@ -1988,7 +1988,7 @@ pub(all) struct DebuggerSetBlackboxPatternsParams {
 pub fn DebuggerSetBlackboxPatternsParams::to_json(
   self : DebuggerSetBlackboxPatternsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["patterns"] = Json::array(
     self.patterns.map(item => Json::string(item)),
   )
@@ -2045,7 +2045,7 @@ pub(all) struct DebuggerSetBreakpointParams {
 pub fn DebuggerSetBreakpointParams::to_json(
   self : DebuggerSetBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["location"] = self.location.to_json()
   if self.condition is Some(value) {
     fields["condition"] = Json::string(value)
@@ -2139,7 +2139,7 @@ pub(all) struct DebuggerSetBreakpointByUrlParams {
 pub fn DebuggerSetBreakpointByUrlParams::to_json(
   self : DebuggerSetBreakpointByUrlParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["lineNumber"] = Json::number(self.line_number.to_double())
   if self.url is Some(value) {
     fields["url"] = Json::string(value)
@@ -2248,7 +2248,7 @@ pub(all) struct DebuggerSetBreakpointOnFunctionCallParams {
 pub fn DebuggerSetBreakpointOnFunctionCallParams::to_json(
   self : DebuggerSetBreakpointOnFunctionCallParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["objectId"] = self.object_id.to_json()
   if self.condition is Some(value) {
     fields["condition"] = Json::string(value)
@@ -2337,7 +2337,7 @@ pub(all) struct DebuggerSetBreakpointsActiveParams {
 pub fn DebuggerSetBreakpointsActiveParams::to_json(
   self : DebuggerSetBreakpointsActiveParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["active"] = Json::boolean(self.active)
   Json::object(fields)
 }
@@ -2388,7 +2388,7 @@ pub(all) struct DebuggerSetInstrumentationBreakpointParams {
 pub fn DebuggerSetInstrumentationBreakpointParams::to_json(
   self : DebuggerSetInstrumentationBreakpointParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["instrumentation"] = Json::string(self.instrumentation)
   Json::object(fields)
 }
@@ -2474,7 +2474,7 @@ pub(all) struct DebuggerSetPauseOnExceptionsParams {
 pub fn DebuggerSetPauseOnExceptionsParams::to_json(
   self : DebuggerSetPauseOnExceptionsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["state"] = Json::string(self.state)
   Json::object(fields)
 }
@@ -2525,7 +2525,7 @@ pub(all) struct DebuggerSetReturnValueParams {
 pub fn DebuggerSetReturnValueParams::to_json(
   self : DebuggerSetReturnValueParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["newValue"] = self.new_value.to_json()
   Json::object(fields)
 }
@@ -2575,7 +2575,7 @@ pub(all) struct DebuggerSetScriptSourceParams {
 pub fn DebuggerSetScriptSourceParams::to_json(
   self : DebuggerSetScriptSourceParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["scriptSource"] = Json::string(self.script_source)
   if self.dry_run is Some(value) {
@@ -2696,7 +2696,7 @@ pub(all) struct DebuggerSetSkipAllPausesParams {
 pub fn DebuggerSetSkipAllPausesParams::to_json(
   self : DebuggerSetSkipAllPausesParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["skip"] = Json::boolean(self.skip)
   Json::object(fields)
 }
@@ -2750,7 +2750,7 @@ pub(all) struct DebuggerSetVariableValueParams {
 pub fn DebuggerSetVariableValueParams::to_json(
   self : DebuggerSetVariableValueParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scopeNumber"] = Json::number(self.scope_number.to_double())
   fields["variableName"] = Json::string(self.variable_name)
   fields["newValue"] = self.new_value.to_json()
@@ -2799,7 +2799,7 @@ pub(all) struct DebuggerStepIntoParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerStepIntoParams::to_json(self : DebuggerStepIntoParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.break_on_async_call is Some(value) {
     fields["breakOnAsyncCall"] = Json::boolean(value)
   }
@@ -2867,7 +2867,7 @@ pub(all) struct DebuggerStepOverParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn DebuggerStepOverParams::to_json(self : DebuggerStepOverParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.skip_list is Some(value) {
     fields["skipList"] = Json::array(value.map(item => item.to_json()))
   }
@@ -2917,7 +2917,7 @@ pub(all) struct DebuggerBreakpointResolvedEventParams {
 pub fn DebuggerBreakpointResolvedEventParams::to_json(
   self : DebuggerBreakpointResolvedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["breakpointId"] = self.breakpoint_id.to_json()
   fields["location"] = self.location.to_json()
   Json::object(fields)
@@ -2991,7 +2991,7 @@ pub(all) struct DebuggerPausedEventParams {
 pub fn DebuggerPausedEventParams::to_json(
   self : DebuggerPausedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["callFrames"] = Json::array(
     self.call_frames.map(item => item.to_json()),
   )
@@ -3140,7 +3140,7 @@ pub(all) struct DebuggerScriptFailedToParseEventParams {
 pub fn DebuggerScriptFailedToParseEventParams::to_json(
   self : DebuggerScriptFailedToParseEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["startLine"] = Json::number(self.start_line.to_double())
@@ -3296,7 +3296,7 @@ pub(all) struct DebuggerScriptParsedEventParams {
 pub fn DebuggerScriptParsedEventParams::to_json(
   self : DebuggerScriptParsedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["scriptId"] = self.script_id.to_json()
   fields["url"] = Json::string(self.url)
   fields["startLine"] = Json::number(self.start_line.to_double())

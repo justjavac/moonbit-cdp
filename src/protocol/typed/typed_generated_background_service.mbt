@@ -26,7 +26,7 @@ pub(all) struct BackgroundServiceBackgroundServiceEvent {
 pub fn BackgroundServiceBackgroundServiceEvent::to_json(
   self : BackgroundServiceBackgroundServiceEvent,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["timestamp"] = self.timestamp.to_json()
   fields["origin"] = Json::string(self.origin)
   fields["serviceWorkerRegistrationId"] = self.service_worker_registration_id.to_json()
@@ -98,7 +98,7 @@ pub(all) struct BackgroundServiceEventMetadata {
 pub fn BackgroundServiceEventMetadata::to_json(
   self : BackgroundServiceEventMetadata,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["key"] = Json::string(self.key)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -174,7 +174,7 @@ pub(all) struct BackgroundServiceClearEventsParams {
 pub fn BackgroundServiceClearEventsParams::to_json(
   self : BackgroundServiceClearEventsParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["service"] = self.service.to_json()
   Json::object(fields)
 }
@@ -226,7 +226,7 @@ pub(all) struct BackgroundServiceSetRecordingParams {
 pub fn BackgroundServiceSetRecordingParams::to_json(
   self : BackgroundServiceSetRecordingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["shouldRecord"] = Json::boolean(self.should_record)
   fields["service"] = self.service.to_json()
   Json::object(fields)
@@ -278,7 +278,7 @@ pub(all) struct BackgroundServiceStartObservingParams {
 pub fn BackgroundServiceStartObservingParams::to_json(
   self : BackgroundServiceStartObservingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["service"] = self.service.to_json()
   Json::object(fields)
 }
@@ -329,7 +329,7 @@ pub(all) struct BackgroundServiceStopObservingParams {
 pub fn BackgroundServiceStopObservingParams::to_json(
   self : BackgroundServiceStopObservingParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["service"] = self.service.to_json()
   Json::object(fields)
 }
@@ -380,7 +380,7 @@ pub(all) struct BackgroundServiceBackgroundServiceEventReceivedEventParams {
 pub fn BackgroundServiceBackgroundServiceEventReceivedEventParams::to_json(
   self : BackgroundServiceBackgroundServiceEventReceivedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["backgroundServiceEvent"] = self.background_service_event.to_json()
   Json::object(fields)
 }
@@ -448,7 +448,7 @@ pub(all) struct BackgroundServiceRecordingStateChangedEventParams {
 pub fn BackgroundServiceRecordingStateChangedEventParams::to_json(
   self : BackgroundServiceRecordingStateChangedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["isRecording"] = Json::boolean(self.is_recording)
   fields["service"] = self.service.to_json()
   Json::object(fields)

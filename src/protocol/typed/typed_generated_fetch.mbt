@@ -20,7 +20,7 @@ pub(all) struct FetchAuthChallenge {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FetchAuthChallenge::to_json(self : FetchAuthChallenge) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.source is Some(value) {
     fields["source"] = Json::string(value)
   }
@@ -68,7 +68,7 @@ pub(all) struct FetchAuthChallengeResponse {
 pub fn FetchAuthChallengeResponse::to_json(
   self : FetchAuthChallengeResponse,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["response"] = Json::string(self.response)
   if self.username is Some(value) {
     fields["username"] = Json::string(value)
@@ -113,7 +113,7 @@ pub(all) struct FetchHeaderEntry {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FetchHeaderEntry::to_json(self : FetchHeaderEntry) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["name"] = Json::string(self.name)
   fields["value"] = Json::string(self.value)
   Json::object(fields)
@@ -187,7 +187,7 @@ pub(all) struct FetchRequestPattern {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FetchRequestPattern::to_json(self : FetchRequestPattern) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.url_pattern is Some(value) {
     fields["urlPattern"] = Json::string(value)
   }
@@ -282,7 +282,7 @@ pub(all) struct FetchContinueRequestParams {
 pub fn FetchContinueRequestParams::to_json(
   self : FetchContinueRequestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   if self.url is Some(value) {
     fields["url"] = Json::string(value)
@@ -348,7 +348,7 @@ pub(all) struct FetchContinueResponseParams {
 pub fn FetchContinueResponseParams::to_json(
   self : FetchContinueResponseParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   if self.response_code is Some(value) {
     fields["responseCode"] = Json::number(value.to_double())
@@ -408,7 +408,7 @@ pub(all) struct FetchContinueWithAuthParams {
 pub fn FetchContinueWithAuthParams::to_json(
   self : FetchContinueWithAuthParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["authChallengeResponse"] = self.auth_challenge_response.to_json()
   Json::object(fields)
@@ -473,7 +473,7 @@ pub(all) struct FetchEnableParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FetchEnableParams::to_json(self : FetchEnableParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   if self.patterns is Some(value) {
     fields["patterns"] = Json::array(value.map(item => item.to_json()))
   }
@@ -524,7 +524,7 @@ pub(all) struct FetchFailRequestParams {
 /// Use this when passing generated parameter objects to lower-level command
 /// builders or when inspecting the exact wire payload sent to Chrome.
 pub fn FetchFailRequestParams::to_json(self : FetchFailRequestParams) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["errorReason"] = self.error_reason.to_json()
   Json::object(fields)
@@ -577,7 +577,7 @@ pub(all) struct FetchFulfillRequestParams {
 pub fn FetchFulfillRequestParams::to_json(
   self : FetchFulfillRequestParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["responseCode"] = Json::number(self.response_code.to_double())
   if self.response_headers is Some(value) {
@@ -637,7 +637,7 @@ pub(all) struct FetchGetResponseBodyParams {
 pub fn FetchGetResponseBodyParams::to_json(
   self : FetchGetResponseBodyParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -721,7 +721,7 @@ pub(all) struct FetchTakeResponseBodyAsStreamParams {
 pub fn FetchTakeResponseBodyAsStreamParams::to_json(
   self : FetchTakeResponseBodyAsStreamParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   Json::object(fields)
 }
@@ -811,7 +811,7 @@ pub(all) struct FetchAuthRequiredEventParams {
 pub fn FetchAuthRequiredEventParams::to_json(
   self : FetchAuthRequiredEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["request"] = self.request.to_json()
   fields["frameId"] = self.frame_id.to_json()
@@ -900,7 +900,7 @@ pub(all) struct FetchRequestPausedEventParams {
 pub fn FetchRequestPausedEventParams::to_json(
   self : FetchRequestPausedEventParams,
 ) -> Json {
-  let fields : Map[String, Json] = {}
+  let fields : Map[String, Json] = Map([])
   fields["requestId"] = self.request_id.to_json()
   fields["request"] = self.request.to_json()
   fields["frameId"] = self.frame_id.to_json()
